@@ -40,6 +40,9 @@ const DEFAULTS: AdaptiveState = {
     prospective: 2,
     paired: 2,
     change: 2,
+    search: 2,
+    symbol: 2,
+    digit: 2,
   },
   log: [],
 };

@@ -39,6 +39,25 @@ export function SafetyScreen({ onComplete }: SafetyScreenProps) {
         Noesis is a practice tool, not medical care. These questions decide which exercises
         are appropriate and what warnings the app shows.
       </p>
+      <p className="privacy-chip">
+        <span aria-hidden="true">✓</span> Answers stay on this device
+      </p>
+      <p className="fine" data-testid="safety-evidence">
+        <strong>Why we ask:</strong> photosensitive seizure risk is a hard design constraint in the
+        consensus literature, and multidomain trials report more adverse events in exercise arms.{" "}
+        <a href="https://pubmed.ncbi.nlm.nih.gov/16146438/" target="_blank" rel="noreferrer">
+          Epilepsy Foundation consensus
+        </a>{" "}
+        <span className="pmid">PMID 16146438</span> ·{" "}
+        <a href="https://pubmed.ncbi.nlm.nih.gov/25771249/" target="_blank" rel="noreferrer">
+          FINGER trial
+        </a>{" "}
+        <span className="pmid">PMID 25771249</span> ·{" "}
+        <a href="https://pubmed.ncbi.nlm.nih.gov/37486487/" target="_blank" rel="noreferrer">
+          Epilepsy VR review
+        </a>{" "}
+        <span className="pmid">PMID 37486487</span>
+      </p>
 
       <form
         className="card form"

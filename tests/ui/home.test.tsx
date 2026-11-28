@@ -127,6 +127,10 @@ describe("HomeScreen", () => {
     renderHome({ onSaveIntention });
     const form = screen.getByTestId("practice-plan");
     expect(form.textContent).toMatch(/morning sessions form stronger habits/i);
+    const evidence = screen.getByTestId("plan-evidence");
+    expect(evidence.textContent).toMatch(/specific plan can quiet/i);
+    expect(evidence.querySelector('a[href*="21688924"]')).toBeTruthy();
+    expect(evidence.querySelector('a[href*="25843979"]')).toBeTruthy();
     fireEvent.change(form.querySelectorAll("input")[0]!, {
       target: { value: "tomorrow at 9am" },
     });
@@ -237,6 +241,10 @@ describe("HomeScreen", () => {
     fireEvent.click(focusButtons[0]!);
     expect(props.onFocusMechanic).toHaveBeenCalledWith("reasoning");
     expect(screen.getByTestId("weakest-link").textContent).toMatch(/wobbliest lately/i);
+    const evidence = screen.getByTestId("weakest-link-evidence");
+    expect(evidence.textContent).toMatch(/testing yourself beats restudying/i);
+    expect(evidence.querySelector('a[href*="25150680"]')).toBeTruthy();
+    expect(evidence.querySelector('a[href*="16719566"]')).toBeTruthy();
     fireEvent.click(focusButtons[1]!);
     expect(props.onFocusMechanic).toHaveBeenCalledTimes(2);
     cleanup();
@@ -261,6 +269,11 @@ describe("HomeScreen", () => {
     const onStartFarCheck = vi.fn();
     renderHome({ farChecks: [], onStartFarCheck });
     expect(screen.getByTestId("far-check-card").textContent).toMatch(/monthly far check/i);
+    const evidence = screen.getByTestId("far-check-evidence");
+    expect(evidence.textContent).toMatch(/no convincing far transfer/i);
+    expect(evidence.querySelector("a")?.getAttribute("href")).toBe(
+      "https://pubmed.ncbi.nlm.nih.gov/22612437/",
+    );
     fireEvent.click(screen.getByRole("button", { name: "Start far check" }));
     expect(onStartFarCheck).toHaveBeenCalledTimes(1);
     cleanup();

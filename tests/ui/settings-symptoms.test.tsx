@@ -34,7 +34,7 @@ const BASE = {
   weeklyGoal: 3,
   onWeeklyGoal: () => {},
   adaptiveEnabled: false,
-  adaptiveLevels: { nback: 2, gonogo: 2, reasoning: 2, speed: 2, switching: 2, flanker: 2, spatial: 2, rotation: 2, prospective: 2, paired: 2, change: 2 } as const,
+  adaptiveLevels: { nback: 2, gonogo: 2, reasoning: 2, speed: 2, switching: 2, flanker: 2, spatial: 2, rotation: 2, prospective: 2, paired: 2, change: 2, search: 2, symbol: 2, digit: 2 } as const,
   onAdaptiveToggle: () => {},
   study: { enrolled: false, studyId: null, arm: null, consentedAt: null },
   onEnrollStudy: () => {},
@@ -166,7 +166,7 @@ describe("SettingsScreen adaptive difficulty", () => {
         onAdaptiveToggle={onToggle}
       />,
     );
-    expect(screen.getAllByText("Level 2")).toHaveLength(11);
+    expect(screen.getAllByText("Level 2")).toHaveLength(14);
   });
 });
 
@@ -289,5 +289,26 @@ describe("SettingsScreen study enrollment", () => {  it("requires an id and cons
     await screen.findByRole("button", { name: "Copied week summary" });
     expect(written).toHaveLength(1);
     expect(written[0]).toMatch(/noesis practice week of/i);
+  });
+
+  it("shows an evidence-linked note beside the clock option", () => {
+    render(
+      <SettingsScreen
+        {...BASE}
+        adverseEvents={[]}
+        onClearAdverseEvents={() => {}}
+      />,
+    );
+    const note = screen.getByTestId("clock-evidence");
+    expect(note.textContent).toMatch(/15 trials/i);
+    expect(note.textContent).toMatch(/non-time-pressure/i);
+    expect(note.textContent).toMatch(/not a personal prescription/i);
+    expect(note.querySelector("a")?.getAttribute("href")).toBe(
+      "https://pubmed.ncbi.nlm.nih.gov/32980574/",
+    );
+    expect(note.querySelector('a[href*="25405755"]')).toBeTruthy();
+    expect(note.querySelector('a[href*="30707947"]')).toBeTruthy();
+    expect(note.textContent).toMatch(/no advantage for unsupervised home practice/i);
+    expect(note.textContent).toMatch(/cognitive activities alone did not beat controls/i);
   });
 });

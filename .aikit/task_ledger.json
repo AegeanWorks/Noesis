@@ -1,266 +1,414 @@
 {
   "version": 1,
   "active_task": {
-    "task_id": "noesis-gonogo-dprime",
+    "task_id": "noesis-nf-specificity-boundary",
     "last_phase": "phase 4",
     "active_phase": 5,
     "status": "completed",
-    "updated_at": 1794152798.664439,
-    "owner": "opencode:gonogodprime",
-    "started_by": "opencode:gonogodprime",
+    "updated_at": 1795530572.3109744,
+    "owner": "opencode:hy4-flash-free",
+    "lease_until": 1795537772.3109744,
+    "started_by": "opencode:hy4-flash-free",
     "continuations": [],
-    "completed_at": 1794152805.2025173
+    "workspaces": [
+      {
+        "name": "noesis",
+        "path": "projects/noesis"
+      }
+    ],
+    "completed_at": 1795530694.6744578,
+    "completed_head": "91549ec7fb14bbbe732574fa5a8326f91b3e7ab7",
+    "completed_tree": "65509c9dd2b4bf42a5f5a44c154cf4f3ccf90f6b"
   },
   "checkpoints": [
     {
-      "task_id": "noesis-change-trend",
-      "phase": "phase 2",
-      "phase_num": 2,
-      "description": "[1/3] Plan: add a Change Detection reload/resume proof, level-aware accuracy/set-size/RT trends in Choose and History, and same-level result deltas",
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 223/488 records, 489 tests, gates 7/7, no-binaural-beats boundary verified in Edge, ADR-160",
       "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794150657.1549773,
-      "timestamp_str": "2026-11-08 18:10:57",
-      "agent": "opencode:changetrend",
-      "impact_assessment": {
-        "why": "The new mechanic had only a storage round-trip test, and neither Choose nor History aggregated its metrics; the result card did not compare same-level blocks",
-        "benefits": "Verified save/resume plus consistent same-level comparison across Choose, History and Results",
-        "risks": "contract: Menu/results UI and proof scripts; engine/storage unchanged; dependency: none; concurrency: none; state: none",
-        "mitigation": "failing-first menu and result-delta tests, exact mid/stored/resumed comparison, seeded before/after screenshots, real level-2 played run, full gates"
-      },
-      "plan_digest": "4363c24605c6008cd828d3db3b5a5dce84e23ea7a169317c812b217e1ba8e9c4"
-    },
-    {
-      "task_id": "noesis-change-trend",
-      "phase": "phase 3",
-      "phase_num": 3,
-      "description": "[2/3] Impl: changeLevels/ChangeTrendCard with set size; Choose line; change accuracy/RT result deltas; change-resume-proof.mjs and change-trend-proof.mjs",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794150657.50368,
-      "timestamp_str": "2026-11-08 18:10:57",
-      "agent": "opencode:changetrend"
-    },
-    {
-      "task_id": "noesis-change-trend",
       "phase": "phase 4",
       "phase_num": 4,
-      "description": "[3/3] Verified: mid/stored/resumed identical seed2721744568 block0/3 level2 trial3 test; seeded L3 100/set6/400, L2 90/set5/500, L1 70/set4/700; played L2 100/set5/416 gave +10pp/84ms then unchanged; consoleErrors []; 29 Python + 440 Vitest, 1100 sims, 6/6 gates; checklists: passed",
-      "files_affected": [],
       "status": "in_progress",
-      "timestamp": 1794150657.8323994,
-      "timestamp_str": "2026-11-08 18:10:57",
-      "agent": "opencode:changetrend"
+      "task_id": "noesis-binaural-cognition-boundary",
+      "timestamp": 1795512973.2607994,
+      "timestamp_str": "2026-11-24 12:36:13",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-change-trend",
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-binaural-cognition-boundary' completed successfully.",
+      "head": "4c5768eba236df738a95d0cc3fa0f6f0c455d34e",
       "phase": "completed",
       "phase_num": 5,
-      "description": "Task 'noesis-change-trend' completed successfully.",
       "status": "completed",
-      "timestamp": 1794150662.0478718,
-      "timestamp_str": "2026-11-08 18:11:02",
-      "agent": "opencode:changetrend"
+      "task_id": "noesis-binaural-cognition-boundary",
+      "timestamp": 1795514732.584865,
+      "timestamp_str": "2026-11-24 13:05:32"
     },
     {
-      "task_id": "noesis-jol-confidence",
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Chan 2018 computerized-vs-paper diagnostic accuracy review as context and cite it on the no-diagnostic-claim boundary",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds a formal diagnostic-accuracy source to the screening boundary and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2018 meta-analysis of 58 diagnostic studies found validated computerized memory tests reach only ~0.8-0.9 sensitivity/specificity with wide confidence intervals, grounding the app's no-diagnostic-claim boundary."
+      },
       "phase": "phase 2",
       "phase_num": 2,
-      "description": "[1/3] Plan: verify judgments-of-learning evidence, add it as a context record, and state the confidence-check claim boundary with weak-predictor caveats",
-      "files_affected": [],
+      "plan_digest": "ebc8f6343f2f408e1ab24e09174b3cc38cbc318e04d0bad442096a448bb44808",
       "status": "in_progress",
-      "timestamp": 1794151081.5961657,
-      "timestamp_str": "2026-11-08 18:18:01",
-      "agent": "opencode:jolconfidence",
-      "impact_assessment": {
-        "why": "The new 2025 meta-analysis shows item-level JOL reactivity and weak monitoring accuracy, but the app's block-level confidence prompt made no explicit evidence statement",
-        "benefits": "A literature-grounded, claim-bounded confidence prompt and a clearer history summary",
-        "risks": "contract: evidence table, counts/version and confidence copy; scoring unchanged; dependency: none; concurrency: none; state: none",
-        "mitigation": "failing-first briefing/results/history tests, before/after screenshots, full review and gate checks"
-      },
-      "plan_digest": "265403857022b0177149991d4836e8dc242d4ab561d5c12d70b03217e93f1f72"
+      "task_id": "noesis-diagnostic-test-accuracy",
+      "timestamp": 1795519759.2455509,
+      "timestamp_str": "2026-11-24 14:29:19",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-jol-confidence",
-      "phase": "phase 3",
-      "phase_num": 3,
-      "description": "[2/3] Impl: evidence record 40875340; confidence-evidence note with PubMed link; weak-predictor caveats in result and History summary; counts 123/285 v1.7; ADR-056",
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 224/490 records, 489 tests, gates 7/7, diagnostic accuracy citation verified in Edge, ADR-162",
       "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794151082.0220232,
-      "timestamp_str": "2026-11-08 18:18:02",
-      "agent": "opencode:jolconfidence"
-    },
-    {
-      "task_id": "noesis-jol-confidence",
       "phase": "phase 4",
       "phase_num": 4,
-      "description": "[3/3] Verified: before/after briefing-results-history screenshots; High persisted; 3 Paired blocks; caveat on all notes and summary; consoleErrors []; 29 Python + 442 Vitest, 1100 sims, 6/6 gates; checklists: passed",
-      "files_affected": [],
       "status": "in_progress",
-      "timestamp": 1794151082.490627,
-      "timestamp_str": "2026-11-08 18:18:02",
-      "agent": "opencode:jolconfidence"
+      "task_id": "noesis-diagnostic-test-accuracy",
+      "timestamp": 1795520955.7252457,
+      "timestamp_str": "2026-11-24 14:49:15",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-jol-confidence",
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-diagnostic-test-accuracy' completed successfully.",
+      "head": "6ddc82bb4f7b7bbab24b4bfb3f2c063b423791c7",
       "phase": "completed",
       "phase_num": 5,
-      "description": "Task 'noesis-jol-confidence' completed successfully.",
       "status": "completed",
-      "timestamp": 1794151087.1677206,
-      "timestamp_str": "2026-11-08 18:18:07",
-      "agent": "opencode:jolconfidence"
+      "task_id": "noesis-diagnostic-test-accuracy",
+      "timestamp": 1795521686.83888,
+      "timestamp_str": "2026-11-24 15:01:26"
     },
     {
-      "task_id": "noesis-nback-evidence",
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Chen 2025 gamified mHealth review as context and cite it on the Motivation-mode adherence boundary",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds an engagement context record to the Motivation-mode boundary and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2025 systematic review found gamified mHealth interventions increase physical-activity behavior but with small samples and no long-term follow-up, grounding the app's boundary that motivation mechanics support adherence, not cognitive or durable outcomes."
+      },
       "phase": "phase 2",
       "phase_num": 2,
-      "description": "[1/3] Plan: verify the task-specific N-back training meta-analysis and tighten the core mechanic's brief, claim and primary citation",
-      "files_affected": [],
+      "plan_digest": "17926933835c969d8e75fd0127433a8c1258334e0050630ab4bd960ec1fb0396",
       "status": "in_progress",
-      "timestamp": 1794151773.2614496,
-      "timestamp_str": "2026-11-08 18:29:33",
-      "agent": "opencode:nbackevidence",
-      "impact_assessment": {
-        "why": "The N-back mechanic cited broad WM reviews but not the 2017 task-specific meta-analysis; its claim said 'closely related working-memory tasks' even though those effects were very small",
-        "benefits": "A task-specific evidence base for a core mechanic and a more precise near-transfer claim",
-        "risks": "contract: evidence table, counts/version and N-back copy; scoring unchanged; dependency: none; concurrency: none; state: none",
-        "mitigation": "failing-first citation/claim test, before/after briefing proof, real three-block played run, full gates"
-      },
-      "plan_digest": "087993830d2774f4e19b2a987a8553244e26b52641d5f62a2c9a1d887240b250"
+      "task_id": "noesis-gamification-adherence",
+      "timestamp": 1795523395.8151898,
+      "timestamp_str": "2026-11-24 15:29:55",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-nback-evidence",
-      "phase": "phase 3",
-      "phase_num": 3,
-      "description": "[2/3] Impl: evidence record 28116702; N-back brief/claim/qualifier and citation order; references; counts 124/286 v1.8; ADR-057; updated existing copy tests",
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 225/492 records, 489 tests, gates 7/7, gamification adherence citation verified in Edge, ADR-163",
       "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794151773.7580268,
-      "timestamp_str": "2026-11-08 18:29:33",
-      "agent": "opencode:nbackevidence"
-    },
-    {
-      "task_id": "noesis-nback-evidence",
       "phase": "phase 4",
       "phase_num": 4,
-      "description": "[3/3] Verified: before briefing old copy/42711482; after 33 randomized/untrained n-back/28116702; three level-2 blocks 100% 6/6 0 false alarms; consoleErrors []; 29 Python + 444 Vitest, 1100 sims, 6/6 gates; checklists: passed",
-      "files_affected": [],
       "status": "in_progress",
-      "timestamp": 1794151774.1977131,
-      "timestamp_str": "2026-11-08 18:29:34",
-      "agent": "opencode:nbackevidence"
+      "task_id": "noesis-gamification-adherence",
+      "timestamp": 1795525400.030931,
+      "timestamp_str": "2026-11-24 16:03:20",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-nback-evidence",
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-gamification-adherence' completed successfully.",
+      "head": "3ebde650750c2cf7cef9680a63fbba2b44c32bbd",
       "phase": "completed",
       "phase_num": 5,
-      "description": "Task 'noesis-nback-evidence' completed successfully.",
       "status": "completed",
-      "timestamp": 1794151778.8018901,
-      "timestamp_str": "2026-11-08 18:29:38",
-      "agent": "opencode:nbackevidence"
+      "task_id": "noesis-gamification-adherence",
+      "timestamp": 1795525739.4547486,
+      "timestamp_str": "2026-11-24 16:08:59"
     },
     {
-      "task_id": "noesis-menu-domain-filter",
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Mowszowski 2016 strategy-based cognitive training review as context and cite it on the near-transfer/task-specific claim",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds a 13-study strategy-training source to the transfer-support section and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2016 systematic review found strategy-based training improved the trained executive functions in 11/13 trials but had sparse far-transfer and everyday-function evidence, grounding the app's task-specific near-transfer claim with a far-transfer boundary."
+      },
       "phase": "phase 2",
       "phase_num": 2,
-      "description": "[1/3] Plan: scan complex-span and sustained-attention training, record the scope decision, and add a domain filter to the Choose-a-test page",
-      "files_affected": [],
+      "plan_digest": "9b5dc4a3251fd76bfba66b9a49814af533fd8bdcae6f104fbf1bb8377e6ba8b1",
       "status": "in_progress",
-      "timestamp": 1794152298.3007853,
-      "timestamp_str": "2026-11-08 18:38:18",
-      "agent": "opencode:menufilter",
-      "impact_assessment": {
-        "why": "Neither candidate had an eligible training meta-analysis; the Choose page now lists eleven tests and is slower to scan",
-        "benefits": "A researched scope boundary plus a navigational aid that preserves explicit choice",
-        "risks": "contract: Menu UI only; scoring/claims unchanged; dependency: none; concurrency: none; state: session-local filter",
-        "mitigation": "failing-first filter tests, before/after screenshots, real filtered played run, full gates"
-      },
-      "plan_digest": "69eec93466956cf52177d02863a053f409bb23e8c649c55e4c5a81ada6907f2a"
+      "task_id": "noesis-strategy-training-boundary",
+      "timestamp": 1795526366.8873253,
+      "timestamp_str": "2026-11-24 16:19:26",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-menu-domain-filter",
-      "phase": "phase 3",
-      "phase_num": 3,
-      "description": "[2/3] Impl: DOMAIN_ORDER/LABELS, domain-filter select, menu-filter-count, visible mechanics, CSS; scope section 6.6/ADR-058/search log/practice-menu note",
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 226/494 records, 489 tests, gates 7/7, strategy-training near-transfer citation verified in Edge, ADR-164",
       "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794152299.9388652,
-      "timestamp_str": "2026-11-08 18:38:19",
-      "agent": "opencode:menufilter"
-    },
-    {
-      "task_id": "noesis-menu-domain-filter",
       "phase": "phase 4",
       "phase_num": 4,
-      "description": "[3/3] Verified: before no filter 11 cards; after All 11/11 and Working memory 3/11 with only N-back/Spatial Span/Change Detection; played Change Detection 3 blocks 100% 12/12; consoleErrors []; 29 Python + 446 Vitest, 1100 sims, 6/6 gates; checklists: passed",
-      "files_affected": [],
       "status": "in_progress",
-      "timestamp": 1794152301.4608104,
-      "timestamp_str": "2026-11-08 18:38:21",
-      "agent": "opencode:menufilter"
+      "task_id": "noesis-strategy-training-boundary",
+      "timestamp": 1795527253.5619946,
+      "timestamp_str": "2026-11-24 16:34:13",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-menu-domain-filter",
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-strategy-training-boundary' completed successfully.",
+      "head": "018e3e51097b2f32032a2fc8f6f3b61e53548fb2",
       "phase": "completed",
       "phase_num": 5,
-      "description": "Task 'noesis-menu-domain-filter' completed successfully.",
       "status": "completed",
-      "timestamp": 1794152308.5381944,
-      "timestamp_str": "2026-11-08 18:38:28",
-      "agent": "opencode:menufilter"
+      "task_id": "noesis-strategy-training-boundary",
+      "timestamp": 1795527603.989106,
+      "timestamp_str": "2026-11-24 16:40:03"
     },
     {
-      "task_id": "noesis-gonogo-dprime",
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Hitchcock 2017 autobiographical memory training review as context and cite it on the no-mood-treatment boundary",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds a clinical mood-intervention source to the boundary and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2017 meta-analysis found even targeted autobiographical memory training for depression had small, highly variable effects (d=0.32, range -0.18 to 1.91) with anxiety/stress evidence too sparse, grounding the app's no-mood-treatment boundary."
+      },
       "phase": "phase 2",
       "phase_num": 2,
-      "description": "[1/3] Plan: scan Go/No-Go and processing-speed training evidence, record the scope decision, and add bias-corrected sensitivity (d\u2032) to Go/No-Go results",
-      "files_affected": [],
+      "plan_digest": "3670d777278659478f380a3905432b558c1f4f9effe2cc16a27ddc33605814a7",
       "status": "in_progress",
-      "timestamp": 1794152796.8415022,
-      "timestamp_str": "2026-11-08 18:46:36",
-      "agent": "opencode:gonogodprime",
-      "impact_assessment": {
-        "why": "No eligible task-specific training meta-analysis exists for either candidate; Go/No-Go already records signal-detection counts but reports only raw accuracy and impulse errors",
-        "benefits": "A standard bias-corrected sensitivity measure and clearer result interpretation without a new efficacy claim",
-        "risks": "contract: Go/No-Go metrics and result card; scoring/trials unchanged; dependency: none; concurrency: none; state: additive metric",
-        "mitigation": "failing-first engine and UI tests, before/after results proof, real three-block played run, full gates"
-      },
-      "plan_digest": "fd4312b0c2f4062c5366e37a49b9ca992b86872ba6955f3c6091aa5cd92b8210"
+      "task_id": "noesis-mood-treatment-boundary",
+      "timestamp": 1795528446.932167,
+      "timestamp_str": "2026-11-24 16:54:06",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-gonogo-dprime",
-      "phase": "phase 3",
-      "phase_num": 3,
-      "description": "[2/3] Impl: dPrime import and metric; d_prime primary metric; gonogo-dprime-note; CSS; scope section 6.7/ADR-059/search log/README",
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 227/496 records, 489 tests, gates 7/7, mood-treatment citation verified in Edge, ADR-165",
       "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1794152797.5459116,
-      "timestamp_str": "2026-11-08 18:46:37",
-      "agent": "opencode:gonogodprime"
-    },
-    {
-      "task_id": "noesis-gonogo-dprime",
       "phase": "phase 4",
       "phase_num": 4,
-      "description": "[3/3] Verified: before no tile/note d_prime null; after Sensitivity 3.744/3.151/3.744 with commissions 0/1/0; note on every card; consoleErrors []; 29 Python + 449 Vitest, 1100 sims, 6/6 gates; checklists: passed",
-      "files_affected": [],
       "status": "in_progress",
-      "timestamp": 1794152798.664439,
-      "timestamp_str": "2026-11-08 18:46:38",
-      "agent": "opencode:gonogodprime"
+      "task_id": "noesis-mood-treatment-boundary",
+      "timestamp": 1795528902.8650837,
+      "timestamp_str": "2026-11-24 17:01:42",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
     },
     {
-      "task_id": "noesis-gonogo-dprime",
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-mood-treatment-boundary' completed successfully.",
+      "head": "ba564dc945cdeb6c1e3389df2fbc1d3f3da37e12",
       "phase": "completed",
       "phase_num": 5,
-      "description": "Task 'noesis-gonogo-dprime' completed successfully.",
       "status": "completed",
-      "timestamp": 1794152805.2025206,
-      "timestamp_str": "2026-11-08 18:46:45",
-      "agent": "opencode:gonogodprime"
+      "task_id": "noesis-mood-treatment-boundary",
+      "timestamp": 1795529104.985787,
+      "timestamp_str": "2026-11-24 17:05:04"
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Tulliani 2022 ADL cognitive-remediation meta-analysis as context and cite it on the no-everyday-function boundary",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds a clinical ADL source to the everyday-function boundary and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2022 meta-analysis found cognitive remediation produced only a small immediate ADL gain (SMD 0.17) with insufficient evidence of any lasting effect, grounding the app's no-everyday-function boundary with a durability limit."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "5fca2fb5bb6b3ee48b1c736eb8970a291f56b23424e1c3a9244dc384c954ef44",
+      "status": "in_progress",
+      "task_id": "noesis-adl-durability-boundary",
+      "timestamp": 1795529303.0985768,
+      "timestamp_str": "2026-11-24 17:08:23",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 228/498 records, 489 tests, gates 7/7, ADL durability citation verified in Edge, ADR-166",
+      "files_affected": [],
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-adl-durability-boundary",
+      "timestamp": 1795529714.4447262,
+      "timestamp_str": "2026-11-24 17:15:14",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-adl-durability-boundary' completed successfully.",
+      "head": "e222bbd34a57e329eaa0aaafe36bbca4c279c34c",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-adl-durability-boundary",
+      "timestamp": 1795529823.8641317,
+      "timestamp_str": "2026-11-24 17:17:03"
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "description": "[1/2] Plan: add Perez 2022 closed-loop brain training specificity review as context and cite it in the neurofeedback mechanism section",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Adds a sham-controlled methodological-caution source to the neurofeedback boundary and reduces D7.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "A verified 2022 review of only randomized double-blind sham-controlled trials found EEG-neurofeedback effects for internalizing disorders had wide CIs spanning the null and no quantitative synthesis was possible, grounding the app's conservative neurofeedback boundary."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "d5ed774574b5672f0e24766e2f15e729259625a4d0216588e2658414c03d5973",
+      "status": "in_progress",
+      "task_id": "noesis-nf-specificity-boundary",
+      "timestamp": 1795530149.7772224,
+      "timestamp_str": "2026-11-24 17:22:29",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 229/500 records, 489 tests, gates 7/7, NF specificity citation verified in Edge, ADR-167",
+      "files_affected": [],
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-nf-specificity-boundary",
+      "timestamp": 1795530572.3109744,
+      "timestamp_str": "2026-11-24 17:29:32",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "opencode:hy4-flash-free",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          "."
+        ]
+      },
+      "description": "Task 'noesis-nf-specificity-boundary' completed successfully.",
+      "head": "91549ec7fb14bbbe732574fa5a8326f91b3e7ab7",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-nf-specificity-boundary",
+      "timestamp": 1795530694.7477114,
+      "timestamp_str": "2026-11-24 17:31:34"
     }
   ]
 }

@@ -46,6 +46,7 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
     citations: [
       { pmid: "40398202", label: "Inhibitory-control network meta-analysis (2025)" },
       { pmid: "37450981", label: "Executive-function review in ADHD (2023)" },
+      { pmid: "38309625", label: "Go/No-Go appetitive-behaviour meta-analysis (2024)" },
     ],
     safety: "Rapid shape changes. No flashing.",
   },
@@ -191,6 +192,7 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
     ],
     citations: [
       { pmid: "22663761", label: "Spatial skills training meta-analysis (2013)" },
+      { pmid: "35073120", label: "Spatial training and mathematics meta-analysis (2022)" },
     ],
     safety: "Static block figures; no flashing.",
   },
@@ -202,7 +204,7 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
     instructions:
       "Sort each letter as a vowel or consonant. If the letter is Q, choose Remember instead. Keys 1, 2 and 3 work too.",
     brief:
-      "Prospective-memory practice: hold a delayed intention while an ongoing letter task continues. A 2023 meta-analysis of 29 randomized trials found a moderate immediate training effect (g=0.54) in older adults, but the long-term effect (g=0.20) was not significant. This is an experimental focus test, not a validated protocol or an everyday-function claim.",
+      "Prospective-memory practice: hold a delayed intention while an ongoing letter task continues. A 2023 meta-analysis of 29 randomized trials found a moderate immediate training effect (g=0.54) in older adults, but the long-term effect (g=0.20) was not significant. A 2022 systematic review found strategy-based training promising but process-based evidence, the type used here, still preliminary. A 2021 meta-analysis found training gains on lab tasks, with high ecological validity in only 20% of cognitive-training studies. This is an experimental focus test, not a validated protocol or an everyday-function claim.",
     claimLevel: "experimental",
     claim:
       "Practices remembering to carry out a delayed intention while an ongoing task continues.",
@@ -217,6 +219,8 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
     ],
     citations: [
       { pmid: "35543836", label: "Prospective-memory training meta-analysis (2023)" },
+      { pmid: "34275411", label: "Prospective-memory training systematic review (2022)" },
+      { pmid: "33393806", label: "Prospective-memory intervention meta-analysis (2021)" },
     ],
     safety: "Static letters; no flashing.",
   },
@@ -244,6 +248,7 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
     ],
     citations: [
       { pmid: "36301274", label: "Mnemonic memory-training meta-analysis (2022)" },
+      { pmid: "35967680", label: "Episodic-memory training review (2022)" },
     ],
     safety: "Static words; no flashing.",
   },
@@ -272,6 +277,92 @@ export const MECHANIC_META: Record<MechanicId, MechanicMeta> = {
       { pmid: "32011155", label: "Cognitive training modules meta-analysis (2020)" },
     ],
     safety: "Static coloured squares; one brief change, no flashing.",
+  },
+  search: {
+    id: "search",
+    name: "Visual Search",
+    domain: "executive_function",
+    tagline: "Conjunction attention",
+    instructions:
+      "Find the red circle among the red squares and blue circles. Tap it as quickly as you can. Smaller and larger grids alternate so the app can compare search times.",
+    brief:
+      "Conjunction visual search: the target shares one feature with each distractor, so you must combine colour and shape to find it. Training studies show faster and more efficient search for the trained target, but no pooled healthy-adult effect estimate supports a transfer claim. This is an experimental focus test, not an attention diagnostic or a general-attention claim.",
+    claimLevel: "experimental",
+    claim: "Practices efficient conjunction search within a static grid.",
+    qualifier:
+      "Task practice only. Accuracy and the within-session set-size cost are descriptive measures; this is not a diagnostic test and does not claim improved general attention or everyday function.",
+    notClaimed: [
+      "General attention",
+      "Everyday function",
+      "General intelligence",
+      "ADHD treatment",
+      "Reading improvement",
+    ],
+    citations: [
+      { pmid: "35838486", label: "Conjunction visual-search training study (2022)" },
+      { pmid: "36922549", label: "Symbol-search serious game for readers (2023)" },
+      { pmid: "30859709", label: "Visual-search training connectivity study (2019)" },
+      { pmid: "29270605", label: "UFOV construct-purity meta-analysis (2017)" },
+      { pmid: "29175362", label: "UFOV training meta-analysis (2018)" },
+    ],
+    safety: "Static coloured shapes; no flicker, no rapid presentation.",
+  },
+  symbol: {
+    id: "symbol",
+    name: "Digit Symbol",
+    domain: "processing_speed",
+    tagline: "Symbol association speed",
+    instructions:
+      "Learn the four digit-to-shape pairs in the legend, then tap the digit that matches each shape. Work steadily; accuracy and response time are both reported.",
+    brief:
+      "Digit-symbol association: link a visual symbol to its digit and respond under a time limit. Broad cognitive-training meta-analyses find small processing-speed near-transfer effects, but no task-specific digit-symbol training meta-analysis was located. This is an experimental focus test, not a processing-speed diagnostic or a general-speed claim.",
+    claimLevel: "experimental",
+    claim: "Practices a learned digit-to-symbol association under a time limit.",
+    qualifier:
+      "Task practice only. Accuracy, response time and the within-block change are descriptive measures; this is not a diagnostic test and does not claim faster thinking, intelligence or everyday benefit.",
+    notClaimed: [
+      "General processing speed",
+      "General intelligence",
+      "Academic achievement",
+      "Everyday function",
+      "Dementia prevention",
+    ],
+    citations: [
+      { pmid: "32011155", label: "Cognitive training modules meta-analysis (2020)" },
+      { pmid: "32980574", label: "Game-based training meta-regression (2021)" },
+      { pmid: "30998045", label: "Executive-function training meta-analysis (2019)" },
+    ],
+    safety: "Static shapes and digits; no flicker, no audio.",
+  },
+  digit: {
+    id: "digit",
+    name: "Digit Span",
+    domain: "working_memory",
+    tagline: "Verbal sequence recall",
+    instructions:
+      "Watch each digit appear one at a time, then tap the digits back in order. Later trials ask you to repeat them backwards. The span grows after a correct trial and shrinks after a miss.",
+    brief:
+      "Digit span: hold a short digit sequence in mind and reproduce it forward or backward. Working-memory training reviews find trained-task and near-transfer gains with much smaller far transfer, and no task-specific digit-span training meta-analysis was located. This is an experimental focus test, not a memory diagnostic or a general-memory claim.",
+    strategyHint:
+      "Group digits into small chunks or rehearse them quietly; both are ordinary memory strategies, not test-specific tricks.",
+    claimLevel: "experimental",
+    claim: "Practices holding and reproducing short digit sequences.",
+    qualifier:
+      "Task practice only. Span, accuracy and the forward/backward split are descriptive measures; this is not a diagnostic test and does not claim better memory, intelligence, academic performance or everyday benefit.",
+    notClaimed: [
+      "General memory improvement",
+      "General intelligence",
+      "Academic achievement",
+      "Everyday function",
+      "Dementia prevention",
+    ],
+    citations: [
+      { pmid: "25793607", label: "Working-memory training transfer meta-analysis (2015)" },
+      { pmid: "32507890", label: "Working-memory durability meta-analysis (2020)" },
+      { pmid: "30998045", label: "Executive-function training meta-analysis (2019)" },
+      { pmid: "35432071", label: "Working-memory training neural meta-analysis (2022)" },
+    ],
+    safety: "Static digits shown one at a time at a slow pace; no flicker, no audio.",
   },
 };
 

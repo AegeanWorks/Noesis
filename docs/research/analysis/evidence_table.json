@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "review_id": "noesis-evidence-2026-10",
- "search_date": "2026-10-31",
+ "search_date": "2026-11-23",
  "pmid_is_canonical": true,
  "doi_status_legend": {
   "verified": "Crossref title match >= 0.90 and container consistent",
@@ -7462,6 +7462,6116 @@
    ],
    "synthesis_role": "context",
    "product_use": "Grounds the core N-back mechanic: near transfer to untrained n-back tasks is medium-sized, but transfer to other working-memory tasks, fluid intelligence and cognitive control is very small."
+  },
+  {
+   "pmid": "32507890",
+   "doi": "10.1093/geronb/gbaa077",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Journals of Gerontology: Series B",
+   "title": "The Long-Term Efficacy of Working Memory Training in Healthy Older Adults: A Systematic Review and Meta-Analysis of 22 Randomized Controlled Trials",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 22,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": 0.45,
+     "ci_low": 0.253,
+     "ci_high": 0.648,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Long-term updating; >=6 months 0.641 (0.223-1.058)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": 0.447,
+     "ci_low": 0.246,
+     "ci_high": 0.648,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Shifting; >=6 months 0.446 (0.176-0.716)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": 0.387,
+     "ci_low": 0.228,
+     "ci_high": 0.547,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Inhibition; >=6 months 0.504 (0.288-0.712)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": 0.486,
+     "ci_low": 0.352,
+     "ci_high": 0.62,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Maintenance; >=6 months 0.471 (0.310-0.630)"
+    },
+    {
+     "domain": "processing_speed",
+     "transfer": "far",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Discussion reports improved processing speed; no effect size in abstract"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "far",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Discussion reports improved reasoning; no effect size in abstract"
+    }
+   ],
+   "findings": [
+    "WM training produced robust long-term gains on all four WM subdomains in adults aged 63.8-80.1",
+    "Effects persisted at >=6 months for updating, shifting, inhibition and maintenance",
+    "Authors note the need for ecological daily-life tasks to improve external validity"
+   ],
+   "limitations": [
+    "Older-adult sample only",
+    "No effect size reported for the outside-WM domains in the abstract"
+   ],
+   "flags": [
+    "maintenance_gap"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Supports a durable near-transfer claim for WM subdomains in older adults; never extend it to reasoning without a measured estimate."
+  },
+  {
+   "pmid": "25298292",
+   "doi": "10.1177/0956797614548725",
+   "doi_status": "verified",
+   "year": 2014,
+   "journal": "Psychological Science",
+   "title": "Making working memory work: a meta-analysis of executive-control and working memory training in older adults",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults"
+   ],
+   "k": 49,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Significant trained-task and near-transfer net gains versus active and passive controls; 49 articles, 61 samples"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "far",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Far transfer smaller than near; significant for net pretest-posttest gain vs passive and net posttest vs active and passive"
+    }
+   ],
+   "findings": [
+    "No difference between adaptive and nonadaptive training",
+    "Gains did not vary with total training time",
+    "Training effects in older adults did not differ from younger adults"
+   ],
+   "limitations": [
+    "Effect magnitudes not given in the abstract",
+    "Executive-control and WM training pooled"
+   ],
+   "flags": [
+    "intervention_mixing",
+    "dose_null"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Backs near-transfer-first claims and the choice not to market adaptivity as a superior mechanism in older adults."
+  },
+  {
+   "pmid": "31939109",
+   "doi": "10.3758/s13423-019-01681-y",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Psychonomic Bulletin & Review",
+   "title": "Working memory training in typically developing children: A multilevel meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children"
+   ],
+   "k": 41,
+   "n": 2375,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Small-to-medium memory-task effects, proportional to training-outcome similarity; k=393 effect sizes"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.001,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "moderate",
+     "note": "Active-control far-transfer subgroup: g=0.001, SE=0.055, p=.982, tau2=0.000"
+    },
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "moderate",
+     "note": "Mathematics and language achievement essentially unaffected"
+    }
+   ],
+   "findings": [
+    "Near transfer scales with task similarity, not with general capacity",
+    "Null or low true heterogeneity once control type and artifacts are modelled"
+   ],
+   "limitations": [
+    "Effect magnitudes for near transfer given qualitatively in the abstract",
+    "Typically developing children only"
+   ],
+   "flags": [
+    "far_transfer_null",
+    "null_meta",
+    "domain_null"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Do not claim intelligence or school-attainment gains from WM training in children; near-transfer wording only."
+  },
+  {
+   "pmid": "36958492",
+   "doi": "10.1016/j.jad.2023.03.045",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Journal of Affective Disorders",
+   "title": "Anxiety-reducing effects of working memory training: A systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "mixed_adults"
+   ],
+   "k": 19,
+   "n": 1051,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "anxiety",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": -0.392,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Post-training anxiety reduced, p=.009; negative value = symptom reduction; no CI in abstract"
+    }
+   ],
+   "findings": [
+    "Subgroup effects of anxiety type, anxiety measure and training environment were significant",
+    "19 randomised trials from 477 records; low-to-moderate risk of bias"
+   ],
+   "limitations": [
+    "Heterogeneous training paradigms and anxiety measures",
+    "Comparator type not specified beyond 'control condition' in the abstract"
+   ],
+   "flags": [
+    "heterogeneity",
+    "subjective_outcomes"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Context only: a small anxiety signal exists but Noesis makes no treatment claim; route distress to support resources."
+  },
+  {
+   "pmid": "33173503",
+   "doi": "10.3389/fnagi.2020.575804",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Frontiers in Aging Neuroscience",
+   "title": "A Systematic Review on Predictors of Working Memory Training Responsiveness in Healthy Older Adults: Methodological Challenges and Future Directions",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 16,
+   "n": 675,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "prognostic_factor_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "16 studies, 675 adults aged 55+; age, education, intelligence and baseline WM most studied; no clear conclusions"
+    }
+   ],
+   "findings": [
+    "Five prognostic-model and 18 single-factor approaches reported, often with conflicting results",
+    "Attrition, confounding and statistical reporting information missing in many studies"
+   ],
+   "limitations": [
+    "QUIPS risk-of-bias concerns",
+    "No validated responder profile"
+   ],
+   "flags": [
+    "reporting_gap",
+    "risk_of_bias",
+    "contradictory_findings"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Do not personalise training dose or task assignment by baseline profile; no validated predictor exists."
+  },
+  {
+   "pmid": "32738262",
+   "doi": "10.1016/j.neubiorev.2020.07.027",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "Working memory updating training promotes plasticity & behavioural gains: A systematic review & meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Large training effect and moderate same-domain near transfer; magnitudes not in abstract"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Far transfer to other cognitive domains non-significant"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "Consistent frontoparietal activity decreases; subcortical changes both up and down"
+    }
+   ],
+   "findings": [
+    "Behavioural gains and frontoparietal plasticity co-occur after updating training",
+    "Generalisation beyond the trained domain remains unsupported"
+   ],
+   "limitations": [
+    "Imaging studies only",
+    "No pooled numeric estimates in the abstract"
+   ],
+   "flags": [
+    "mechanism_gap",
+    "neural_behaviour_gap"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Supports mechanism-and-measurement framing; do not show neural change as proof of everyday benefit."
+  },
+  {
+   "pmid": "25793607",
+   "doi": "10.1371/journal.pone.0119522",
+   "doi_status": "verified",
+   "year": 2015,
+   "journal": "PLOS ONE",
+   "title": "Benefits of a working memory training program for inattention in daily life: a systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adults",
+    "clinical:adhd"
+   ],
+   "k": 12,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": -0.47,
+     "ci_low": -0.65,
+     "ci_high": -0.29,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Inattention in daily life; 13 comparisons; negative = fewer symptoms"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": -0.33,
+     "ci_low": -0.57,
+     "ci_high": -0.09,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Follow-up in 7 studies"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.66,
+     "ci_low": 0.43,
+     "ci_high": 0.89,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Visuospatial WM"
+    },
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.4,
+     "ci_low": 0.18,
+     "ci_high": 0.62,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Verbal WM"
+    }
+   ],
+   "findings": [
+    "Effect present in children and adults, with and without ADHD, and against active and passive controls",
+    "One author had previously consulted for Cogmed (declared)"
+   ],
+   "limitations": [
+    "Single commercial programme (Cogmed) only",
+    "2 of 7 follow-up studies drive the persistence estimate"
+   ],
+   "flags": [
+    "commercial_program",
+    "small_trials"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Supports a narrow daily-inattention near-transfer statement for one named programme, not a general Noesis claim."
+  },
+  {
+   "pmid": "30652908",
+   "doi": "10.1037/bul0000180",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Psychological Bulletin",
+   "title": "A meta-analysis of the experimental evidence on the near- and far-transfer effects among children's executive function skills",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children"
+   ],
+   "k": 43,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.44,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "moderate",
+     "note": "Near transfer to the trained component, k=43, p<.001"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.11,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "moderate",
+     "note": "Far transfer to untrained components, k=17, p=.11; not convincing"
+    }
+   ],
+   "findings": [
+    "Training a component does not significantly improve untrained executive components",
+    "Helps explain absent WM-training transfer to academic skills"
+   ],
+   "limitations": [
+    "Comparator detail not reported in the abstract",
+    "Children only"
+   ],
+   "flags": [
+    "far_transfer_null",
+    "domain_null"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Reinforces training-the-component, measure-the-component product rule and forbids cross-component transfer claims."
+  },
+  {
+   "pmid": "35838486",
+   "doi": "10.1167/jov.22.8.7",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Journal of Vision",
+   "title": "Visual search training benefits from the integrative effect of enhanced covert attention and optimized overt eye movements",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": 5,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "descriptive",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Conjunction-search training improved search behaviour, reduced saccade count and total scan time; no pooled effect size in abstract"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Larger N2pc to the trained target; neural mechanism, not an everyday benefit"
+    }
+   ],
+   "findings": [
+    "Training improved conjunction search and produced larger, more efficient scanning",
+    "N2pc results were read as enhanced covert attention to the trained target"
+   ],
+   "limitations": [
+    "No pooled effect estimate reported in the abstract",
+    "Laboratory conjunction-search protocol, not the shipped app task"
+   ],
+   "flags": [
+    "mechanism_gap",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the experimental conjunction-search focus test and its task-practice-only claim; no general attention benefit is claimed."
+  },
+  {
+   "pmid": "38266127",
+   "doi": "10.1093/ageing/afad247",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Age and Ageing",
+   "title": "Effects of engagement, persistence and adherence on cognitive training outcomes in older adults with and without cognitive impairment: a systematic review and meta-analysis of randomised controlled trials",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "mci",
+    "dementia"
+   ],
+   "k": 55,
+   "n": 4455,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.286,
+     "ci_low": 0.224,
+     "ci_high": 0.348,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Cross-domain effect over 55 RCTs; mean age 73.9 years; normal cognition, MCI and dementia pooled"
+    },
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "subgroup_threshold",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Effects significant when engagement or persistence exceeded 60% or adherence exceeded 80%; subgroup moderator, not a causal threshold"
+    }
+   ],
+   "findings": [
+    "Higher persistence was needed for memory, visuospatial and reasoning gains than for executive function, attention and language",
+    "Older adults with normal cognition required higher persistence for gains than those with impairment"
+   ],
+   "limitations": [
+    "Subgroup thresholds are observational moderators, not dose targets",
+    "Heterogeneous cognitive conditions pooled across normal cognition, MCI and dementia"
+   ],
+   "flags": [
+    "subgroup_dependent",
+    "certainty_collapse"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Grounds an evidence-linked adherence note: trial benefits appeared above study-level engagement/adherence thresholds, which are context and not a personal target or guarantee."
+  },
+  {
+   "pmid": "24607830",
+   "doi": "10.1016/j.arr.2014.02.004",
+   "doi_status": "verified",
+   "year": 2014,
+   "journal": "Ageing Research Reviews",
+   "title": "The impact of cognitive training and mental stimulation on cognitive and everyday functioning of healthy older adults: a systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 31,
+   "n": 2192,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "p value",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Versus active controls: working memory p=0.04, processing speed p<0.0001, composite cognition p=0.001; 31 RCTs, 1806 training plus 386 mental-stimulation participants"
+    },
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "p value",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Versus no intervention: face-name recall p=0.02, immediate recall p=0.02, paired associates p=0.001"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Impact on everyday functioning largely under-investigated; no pooled estimate reported"
+    }
+   ],
+   "findings": [
+    "Transfer and maintenance were most commonly reported with adaptive training, at least ten sessions and long-term follow-up",
+    "Everyday-function effects remain under-studied in cognitively healthy older adults"
+   ],
+   "limitations": [
+    "P values reported instead of effect sizes in the abstract",
+    "General mental stimulation evidence remains limited"
+   ],
+   "flags": [
+    "maintenance_gap",
+    "reporting_gap"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Grounds the result-view note that everyday-function transfer is not established; trained-task and near-transfer gains are the defensible claim."
+  },
+  {
+   "pmid": "27632385",
+   "doi": "10.1007/s11065-016-9330-4",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Neuropsychology Review",
+   "title": "Everyday Impact of Cognitive Interventions in Mild Cognitive Impairment: a Systematic Review and Meta-Analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "mci"
+   ],
+   "k": 30,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "Cohen d",
+     "value": 0.23,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Small significant median effect on activities of daily living; 30 controlled studies in MCI"
+    },
+    {
+     "domain": "depression",
+     "transfer": "far",
+     "measure": "Cohen d",
+     "value": 0.16,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Mood median effect; computerized studies benefited mood most"
+    },
+    {
+     "domain": "mindfulness",
+     "transfer": "na",
+     "measure": "Cohen d",
+     "value": 0.3,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Metacognitive outcomes median effect"
+    },
+    {
+     "domain": "quality_of_life",
+     "transfer": "far",
+     "measure": "Cohen d",
+     "value": 0.1,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Quality of life not significant"
+    }
+   ],
+   "findings": [
+    "Therapist-based and multimodal interventions affected ADLs and metacognition more than controls; computerized studies mainly helped mood",
+    "Everyday generalization in MCI is encouraging but small and limited by database and language restrictions"
+   ],
+   "limitations": [
+    "MCI population, not healthy adults",
+    "Only MEDLINE and PsycINFO searched; published data only"
+   ],
+   "flags": [
+    "small_effect",
+    "clinical_specific"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Context for the claim boundary: small everyday effects appear in MCI interventions, but they are not a basis for an app claim in healthy users."
+  },
+  {
+   "pmid": "36977764",
+   "doi": "10.1038/s41380-023-02000-7",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Molecular Psychiatry",
+   "title": "Computerized cognitive training in attention-deficit/hyperactivity disorder (ADHD): a meta-analysis of randomized controlled trials with blinded and objective outcomes",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:adhd",
+    "children",
+    "adults"
+   ],
+   "k": 36,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": 0.12,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "moderate",
+     "note": "Probably-blinded ADHD total and hyperactivity/impulsivity post-treatment; abstract prints intervals with reversed signs, so CI omitted and magnitude retained"
+    },
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": 0.17,
+     "ci_low": 0.02,
+     "ci_high": 0.31,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Small inattention effect; doubled in the intervention delivery setting (SMD 0.40, 0.09-0.71), suggesting setting specificity"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.38,
+     "ci_low": 0.24,
+     "ci_high": 0.53,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Verbal working memory, 15 trials"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.49,
+     "ci_low": 0.31,
+     "ci_high": 0.67,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Visuospatial working memory, 9 trials"
+    },
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No effect on reading or arithmetic outcomes"
+    }
+   ],
+   "findings": [
+    "36 RCTs, 17 on working-memory training; no probably-blinded effect on total or hyperactivity symptoms",
+    "Working-memory gains were short-term; longer-term verbal WM, reading comprehension and executive-function ratings rest on 5-7 trials"
+   ],
+   "limitations": [
+    "Setting-specific inattention effect",
+    "Clinical ADHD population, not the app's audience"
+   ],
+   "flags": [
+    "attenuation_with_blinding",
+    "clinical_specific",
+    "source_sign_inconsistency"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Grounds the app's no-ADHD-treatment claim: blinded outcomes show no clinical symptom effect, only task-near working-memory gains."
+  },
+  {
+   "pmid": "32980574",
+   "doi": "10.1016/j.archger.2020.104260",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Archives of Gerontology and Geriatrics",
+   "title": "Game-based brain training for improving cognitive function in community-dwelling older adults: A systematic review and meta-regression",
+   "modality": "engagement",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 15,
+   "n": 759,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "processing_speed",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.23,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Game-based training versus control, 15 RCTs, 759 community-dwelling older adults"
+    },
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.4,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Selective attention"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.35,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Short-term memory"
+    },
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "subgroup_design",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Preferable design features: non-time-pressure games, multiplayer, computer platform, provider support, sessions <=3/week and <=60 min; game design moderated processing speed (beta=0.211, p=0.008)"
+    }
+   ],
+   "findings": [
+    "Small near-domain gains in processing speed, selective attention and short-term memory",
+    "Meta-regression linked game design to processing-speed effects; no publication bias detected"
+   ],
+   "limitations": [
+    "Subgroup design preferences are observational, not a dose prescription",
+    "Confidence intervals not printed in the abstract"
+   ],
+   "flags": [
+    "subgroup_dependent",
+    "reporting_gap"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Grounds the clock-option note: non-time-pressure formats were among preferable features in the older-adult game-training literature, as group-level context rather than a personal rule."
+  },
+  {
+   "pmid": "37065695",
+   "doi": "10.7717/peerj.15108",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "PeerJ",
+   "title": "Does the combination of exercise and cognitive training improve working memory in older adults? A systematic review and meta-analysis",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 21,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.29,
+     "ci_low": 0.14,
+     "ci_high": 0.44,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Combined exercise and cognitive training versus no intervention, 21 RCTs"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.16,
+     "ci_low": -0.04,
+     "ci_high": 0.35,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Combined training versus exercise alone; not significant"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.08,
+     "ci_low": -0.13,
+     "ci_high": 0.3,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Combined training versus cognitive training alone; not significant"
+    }
+   ],
+   "findings": [
+    "Combined training beats no intervention on working memory but not either component alone",
+    "Effects were moderated by intervention frequency and baseline cognitive state"
+   ],
+   "limitations": [
+    "No evidence of synergy over single components",
+    "Comparison estimates imprecise"
+   ],
+   "flags": [
+    "synergy_unproven",
+    "small_effect"
+   ],
+   "synthesis_role": "primary",
+   "product_use": "Grounds the no-synergy claim boundary: combined programmes can help versus no intervention, but adding exercise to cognitive training has not shown a reliable extra working-memory benefit."
+  },
+  {
+   "pmid": "38230719",
+   "doi": "10.14283/jpad.2023.62",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Journal of Prevention of Alzheimer's Disease",
+   "title": "Expectancy Does Not Predict 18-month Treatment Outcomes with Cognitive Training in Mild Cognitive Impairment",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "mci",
+    "older_adults"
+   ],
+   "k": 1,
+   "n": 107,
+   "comparators": [
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "association_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Baseline expectancy not associated with change in global cognition, everyday function or hippocampus volume to week 78; no expectancy-by-treatment interaction"
+    },
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "association_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Participants expected more benefit from computerized training than from crossword puzzles; lower expectancy related to older age and lower baseline global cognition"
+    }
+   ],
+   "findings": [
+    "Expectancy ratings were higher for computerized training than for the crossword control",
+    "Expectancy did not predict 78-week response and did not modify treatment effect"
+   ],
+   "limitations": [
+    "MCI population",
+    "Single two-site RCT, not a pooled estimate"
+   ],
+   "flags": [
+    "clinical_specific",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the expectancy boundary: baseline optimism is not a validated responder predictor, so the app does not personalise assignment by self-expectancy."
+  },
+  {
+   "pmid": "33913064",
+   "doi": "10.1007/s11065-021-09487-3",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Neuropsychology Review",
+   "title": "A Systematic Review and Meta-Analysis of Cognitive Training in Adults with Major Depressive Disorder",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:depression",
+    "adults"
+   ],
+   "k": 9,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Moderate pooled cognitive and affective effects after cognitive training in diagnosed MDD; magnitudes not printed in abstract"
+    },
+    {
+     "domain": "depression",
+     "transfer": "far",
+     "measure": "effect size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Affective outcomes improved in the clinical MDD sample; not a consumer-app or healthy-user result"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Very few studies examined far transfer to everyday functioning"
+    }
+   ],
+   "findings": [
+    "Nine controlled studies from 448 identified; heterogeneous but moderate pooled effects",
+    "Everyday-function transfer rarely measured"
+   ],
+   "limitations": [
+    "Diagnosed MDD population only",
+    "Small heterogeneous evidence base"
+   ],
+   "flags": [
+    "clinical_specific",
+    "small_trials"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mood-treatment boundary: clinical affective effects in diagnosed MDD do not license a consumer-app treatment or wellbeing claim."
+  },
+  {
+   "pmid": "37043277",
+   "doi": "10.2196/43607",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Journal of Medical Internet Research",
+   "title": "Serious Games for Learning Among Older Adults With Cognitive Impairment: Systematic Review and Meta-analysis",
+   "modality": "engagement",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "mci",
+    "dementia"
+   ],
+   "k": 11,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "p value",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "5 of 11 RCTs: serious games improved verbal learning versus no/sham (P=.04); equal to conventional exercise (2 RCTs, P=.98)"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "p value",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "4 of 11 RCTs versus no/sham (P=.03) and 2 versus conventional cognitive training (P<.001) for nonverbal learning"
+    }
+   ],
+   "findings": [
+    "Serious games improved verbal and nonverbal learning in impaired older adults, but meta-analyses used only 2-5 of 11 trials",
+    "Authors conclude games should supplement, not replace, established interventions"
+   ],
+   "limitations": [
+    "Low evidence quality",
+    "Small samples in 6 of 8 pooled studies",
+    "Clinical populations, not healthy users"
+   ],
+   "flags": [
+    "low_quality_evidence",
+    "small_samples",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the game rationale: serious-game learning effects in impaired older adults are low-certainty, so Noesis games are task practice and never a replacement for care."
+  },
+  {
+   "pmid": "26978244",
+   "doi": "10.1038/sdata.2016.18",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Scientific Data",
+   "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "consensus_principles",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "not_reported",
+     "note": "Findable, Accessible, Interoperable, Reusable principles for scholarly data; a guideline, not an effect estimate"
+    }
+   ],
+   "findings": [
+    "FAIR principles emphasise machine-readable metadata and explicit reuse conditions"
+   ],
+   "limitations": [
+    "Consensus principles, not empirical outcome evidence"
+   ],
+   "flags": [
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the research export manifest and data dictionary: local CSV/JSON exports carry field documentation and explicit consent metadata."
+  },
+  {
+   "pmid": "41813053",
+   "doi": "10.1136/bmjopen-2025-100314",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "BMJ Open",
+   "title": "How do we measure data sharing in the biomedical sciences? A measurement systematic review of biomedical data sharing-related knowledge, attitudes and practices across stakeholder groups, data types and geographies",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults"
+   ],
+   "k": 60,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "measurement_review",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "60 surveys from 72 publications; fewer than one-third pilot tested, only 3 reported measurement properties, indicating low certainty in data-sharing attitude measurement"
+    }
+   ],
+   "findings": [
+    "Data-sharing KAP surveys are heterogeneous and weakly validated"
+   ],
+   "limitations": [
+    "Most surveys used once and from high-income settings"
+   ],
+   "flags": [
+    "low_quality_evidence",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for consent design: data-sharing attitudes are not measured reliably, so Noesis uses explicit, revocable consent rather than inferred willingness."
+  },
+  {
+   "pmid": "29276344",
+   "doi": "10.1177/0963721417712760",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Current Directions in Psychological Science",
+   "title": "Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "healthy_adults"
+   ],
+   "k": 3,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "meta_analysis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Three meta-analyses (chess, music, working-memory training) found small-to-moderate effects inversely related to design quality; far transfer rarely observed"
+    }
+   ],
+   "findings": [
+    "Effect sizes shrink as experimental quality rises, notably with active controls",
+    "Chess, music and working-memory training all fail to show robust far transfer"
+   ],
+   "limitations": [
+    "Narrative review of three meta-analyses",
+    "No pooled estimate printed in abstract"
+   ],
+   "flags": [
+    "far_transfer_null",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the Evidence screen's near-versus-far gradient: the app reports near transfer and treats far transfer as a research question."
+  },
+  {
+   "pmid": "36218025",
+   "doi": "10.1080/13607863.2022.2122931",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Aging & Mental Health",
+   "title": "Efficacy of memory training interventions targeting metacognition for older adults: a systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 25,
+   "n": 1768,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "Cohen d",
+     "value": 0.52,
+     "ci_low": 0.19,
+     "ci_high": 0.84,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Metacognitive training on memory; 25 studies, 1768 older adults"
+    },
+    {
+     "domain": "mindfulness",
+     "transfer": "na",
+     "measure": "Cohen d",
+     "value": 0.58,
+     "ci_low": 0.23,
+     "ci_high": 0.93,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Metacognitive beliefs; strategic training d=0.48 (0.28-0.69)"
+    }
+   ],
+   "findings": [
+    "Strategy use improved most (d=0.98 metacognitive, d=0.87 strategic)",
+    "Methodological quality of most studies was limited; well-designed confirmation needed"
+   ],
+   "limitations": [
+    "Limited study quality",
+    "Training protocols are structured interventions, not a single reflection prompt"
+   ],
+   "flags": [
+    "low_quality_evidence",
+    "intervention_mixing"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the confidence-check caveat: structured metacognitive training shows benefits in trials but with limited study quality; the app's prompt is reflection, not that intervention."
+  },
+  {
+   "pmid": "36922549",
+   "doi": "10.1038/s41598-023-31037-5",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Scientific Reports",
+   "title": "Enhancing reading accuracy through visual search training using symbols",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "children",
+    "clinical"
+   ],
+   "k": 1,
+   "n": 21,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Reading accuracy improved in the session after a month of daily symbol-search game training, without a speed-accuracy trade-off; correlated with time spent training"
+    }
+   ],
+   "findings": [
+    "Symbol search practice transferred to reading accuracy in 21 children with reading disorders"
+   ],
+   "limitations": [
+    "Single small sample",
+    "Clinical population",
+    "Training periods introduced within-subject, no parallel control group"
+   ],
+   "flags": [
+    "small_sample_bias",
+    "clinical_specific",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Visual Search: a clinical single-group study of symbol search shows a reading-accuracy signal, but it is not a basis for an academic or general-attention claim."
+  },
+  {
+   "pmid": "29161973",
+   "doi": "10.1080/09658211.2017.1404111",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "Memory",
+   "title": "A meta-analysis and systematic review of reactivity to judgements of learning",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": 0.054,
+     "ci_low": -0.027,
+     "ci_high": 0.135,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Overall JOL reactivity is not significant; the app's block-level prompt is descriptive"
+    },
+    {
+     "domain": "verbal_memory",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": 0.323,
+     "ci_low": 0.083,
+     "ci_high": 0.563,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Related word pairs; word lists g=0.384 (0.146-0.622); no reactivity for unrelated or mixed pairs"
+    }
+   ],
+   "findings": [
+    "Eliciting judgements of learning does not reliably change memory overall",
+    "Reactivity depends on material: related pairs and word lists show moderate effects, unrelated pairs none"
+   ],
+   "limitations": [
+    "Item-level judgements, not a block-level reflection prompt",
+    "Material-dependent effects"
+   ],
+   "flags": [
+    "domain_null",
+    "subgroup_dependent"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the briefing confidence caveat: JOL reactivity is near zero overall and material-dependent, so the app's reflection prompt is not presented as a memory intervention."
+  },
+  {
+   "pmid": "35989930",
+   "doi": "10.3389/fneur.2022.903673",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Frontiers in Neurology",
+   "title": "The role of motivation factors in exergame interventions for fall prevention in older adults: A systematic review and meta-analysis",
+   "modality": "engagement",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Motivation and capability components influence exergame outcomes; exergames promising versus traditional exercise but may not improve fall risk or cognitive performance"
+    }
+   ],
+   "findings": [
+    "COM-B motivation and capability components influence intervention outcome",
+    "Exergame training alone may not improve fall risk or cognitive performance"
+   ],
+   "limitations": [
+    "Motor/fall-prevention population, not cognitive training",
+    "Motivation components analysed narratively"
+   ],
+   "flags": [
+    "clinical_specific",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Motivation mode: motivation supports adherence processes, but a game format alone does not establish cognitive or safety outcomes; rewards stay cosmetic."
+  },
+  {
+   "pmid": "37531408",
+   "doi": "10.1371/journal.pone.0285925",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "PLOS ONE",
+   "title": "A game-factors approach to cognitive benefits from video-game training: A meta-analysis",
+   "modality": "engagement",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "children",
+    "healthy_adults"
+   ],
+   "k": 63,
+   "n": 2079,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.25,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "63 studies, 118 investigations, N=2079; overall cognitive gain g=0.25 (p<.001)"
+    },
+    {
+     "domain": "attention",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Transfer to attention/perception and higher-order cognition; gameplay features, not genre labels ('action', 'strategy', 'casual'), predicted outcomes"
+    }
+   ],
+   "findings": [
+    "Small overall cognitive benefit from video-game training",
+    "Genre labels are not predictive; individual gameplay features are"
+   ],
+   "limitations": [
+    "Heterogeneous games and outcomes",
+    "No confidence interval printed in abstract"
+   ],
+   "flags": [
+    "heterogeneity",
+    "reporting_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the game mechanics: small overall effects and feature-level (not genre-level) prediction justify claim-bounded games rather than genre-based promises."
+  },
+  {
+   "pmid": "35073120",
+   "doi": "10.1037/dev0001281",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Developmental Psychology",
+   "title": "Effects of spatial training on mathematics performance: A meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adults"
+   ],
+   "k": 29,
+   "n": 3765,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.28,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "29 controlled studies, N=3765, k=89; math transfer g=0.28 (SE=0.07), larger for near outcomes"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.49,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Spatial thinking improved g=0.49 (SE=0.09); concrete manipulatives outperformed computerized training"
+    }
+   ],
+   "findings": [
+    "Spatial training improves spatial thinking and yields smaller math transfer",
+    "Concrete materials beat computerized paradigms; near transfer exceeds distal transfer"
+   ],
+   "limitations": [
+    "Mechanisms of transfer poorly understood",
+    "Computerized training was the weaker paradigm"
+   ],
+   "flags": [
+    "transfer_gradient",
+    "modality_dependent"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Mental Rotation: a screen-based spatial game can practice spatial thinking but has no academic claim, especially given weaker computerized effects."
+  },
+  {
+   "pmid": "29172564",
+   "doi": "10.1037/bul0000130",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "Psychological Bulletin",
+   "title": "Meta-analysis of action video game impact on perceptual, attentional, and cognitive skills",
+   "modality": "engagement",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "children",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "attention",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.34,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Long-term intervention studies versus other commercial game genres; cross-sectional player difference g=0.55"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Top-down attention and spatial cognition most robustly enhanced; perception encouraging"
+    }
+   ],
+   "findings": [
+    "Intervention effects (g=0.34) are smaller than habitual-player differences (g=0.55)",
+    "Publication bias estimated to inflate published effects by about 30 percent"
+   ],
+   "limitations": [
+    "Action-game genre excluded from Noesis on safety grounds",
+    "Publication bias",
+    "Few interventions above 30 hours"
+   ],
+   "flags": [
+    "publication_bias_suspected",
+    "genre_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the game-format boundary: action games show small causal effects with substantial bias, and are excluded from Noesis for flashing/fast-presentation safety reasons."
+  },
+  {
+   "pmid": "38309625",
+   "doi": "10.1016/j.appet.2024.107215",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Appetite",
+   "title": "The effectiveness of Go/No-Go and Stop-Signal training in reducing food consumption and choice: A systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": 32,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": -0.21,
+     "ci_low": -0.31,
+     "ci_high": -0.11,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Small reduction in food consumption/choice after Go/No-Go or Stop-Signal training with food cues; single-session Go/No-Go g=-0.31 (-0.45,-0.18)"
+    }
+   ],
+   "findings": [
+    "Small effect on food-related behaviour, not on cognitive transfer",
+    "Go/No-Go effect robust across moderators; stop-signal parameters varied"
+   ],
+   "limitations": [
+    "Appetitive-behaviour outcome, not cognitive transfer",
+    "Food-cue paradigm"
+   ],
+   "flags": [
+    "domain_null",
+    "paradigm_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Go/No-Go: the inhibition literature outside cognitive training targets appetitive behaviour, so the app does not claim Stop-Signal or eating-behaviour benefits."
+  },
+  {
+   "pmid": "30859709",
+   "doi": "10.1002/hbm.24560",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Human Brain Mapping",
+   "title": "Resting-state fMRI detects the effects of learning in short term: A visual search training study",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": 1,
+   "n": 42,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Trained group showed enhanced resting-state connectivity in visual-search regions after 30 minutes of training; whole-brain networks unchanged"
+    },
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "Connectivity change tracked individual learning; no everyday-function outcome"
+    }
+   ],
+   "findings": [
+    "Short-term training altered task-relevant resting connectivity",
+    "No whole-network change; neural mechanism only"
+   ],
+   "limitations": [
+    "Single small sample",
+    "Neural outcome, not user benefit"
+   ],
+   "flags": [
+    "neural_behaviour_gap",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Visual Search: neural adaptation after short training is a mechanism finding, not evidence of cognitive or everyday benefit."
+  },
+  {
+   "pmid": "36201384",
+   "doi": "10.2196/38339",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Journal of Medical Internet Research",
+   "title": "Investigating Rewards and Deposit Contract Financial Incentives for Physical Activity Behavior Change Using a Smartphone App: Randomized Controlled Trial",
+   "modality": "engagement",
+   "design": "rct",
+   "populations": [
+    "healthy_adults",
+    "young_adults"
+   ],
+   "k": 1,
+   "n": 126,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "physical_activity",
+     "transfer": "far",
+     "measure": "days_goal_achieved",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Incentive arms 13.10 days vs control 8.00 days achieved (P=.002); deposit 14.88 vs reward 12.13 not significant (P=.17)"
+    },
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "uptake",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Deposit-contract uptake 62% versus reward 100%; loss frames 10.50 days vs gain frames 14.67 (P=.007), favouring gain framing"
+    }
+   ],
+   "findings": [
+    "Financial incentives beat no incentive, but deposit contracts were not superior and had lower uptake",
+    "Loss framing was less effective than gain framing"
+   ],
+   "limitations": [
+    "Physical-activity outcome, not cognition",
+    "Limited power for some comparisons"
+   ],
+   "flags": [
+    "clinical_specific",
+    "small_sample"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds Motivation mode's cosmetic-only rewards and gain framing: real stakes reduced uptake, loss framing underperformed, and Noesis uses no money or loss frames."
+  },
+  {
+   "pmid": "37469930",
+   "doi": "10.3389/frai.2023.1216340",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Frontiers in Artificial Intelligence",
+   "title": "Persuasive Technology and computational manipulation: hypernudging out of mental self-determination",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "conceptual_analysis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Unperceived AI persuasion via dark patterns can undermine autonomy and mental self-determination; no empirical effect estimate"
+    }
+   ],
+   "findings": [
+    "Computational manipulation targets automatic processes without awareness",
+    "Autonomy and informational self-determination are the affected rights"
+   ],
+   "limitations": [
+    "Conceptual legal paper, not an empirical trial"
+   ],
+   "flags": [
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds Noesis's autonomy posture: no push channel, no hidden incentives, and conspicuous cosmetic rewards that the user can switch off."
+  },
+  {
+   "pmid": "26657967",
+   "doi": "10.1016/j.neubiorev.2015.11.015",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "Influence of reward motivation on human declarative memory",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "not_reported",
+     "note": "Reward value can prioritise encoding and consolidation and generalise to related items, altering memory structure; no pooled estimate"
+    }
+   ],
+   "findings": [
+    "Reward guides attention and memory consolidation",
+    "Learned reward values can generalise to related representations"
+   ],
+   "limitations": [
+    "Narrative neuroscience review",
+    "Reward paradigms are not app momentum"
+   ],
+   "flags": [
+    "narrative_only",
+    "mechanism_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Motivation mode: cosmetic rewards can still bias what is learned, so they never change scores, content or claims."
+  },
+  {
+   "pmid": "30881315",
+   "doi": "10.3389/fpsyt.2019.00062",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Frontiers in Psychiatry",
+   "title": "Computer-Based Executive Function Training for Combat Veterans With PTSD: A Pilot Clinical Trial Assessing Feasibility and Predictors of Dropout",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "clinical:ptsd",
+    "adults"
+   ],
+   "k": 1,
+   "n": 40,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "dropout_pct",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Home-based training dropout 38.5% (executive function) and 57.1% (word-game placebo) over six weeks; completers reported liking the programme"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Improved on trained tasks but not traditional neuropsychological assessments"
+    }
+   ],
+   "findings": [
+    "Dropout is common in home-based training even in supervised trials",
+    "Trained-task gains did not generalise to standard tests"
+   ],
+   "limitations": [
+    "Pilot with 20 patients and 20 controls",
+    "Clinical PTSD population"
+   ],
+   "flags": [
+    "attrition",
+    "small_trials",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the adherence card: early endings are common and non-judgemental logging is appropriate; the app makes no treatment claim."
+  },
+  {
+   "pmid": "29270605",
+   "doi": "10.1167/17.14.11",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Journal of Vision",
+   "title": "A meta-analysis of perceptual and cognitive functions involved in useful-field-of-view test performance",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": 18,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "attention",
+     "transfer": "na",
+     "measure": "correlation_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "116 correlations from 18 articles; every domain correlated with every UFOV subtest and no subtest was selectively sensitive to one domain"
+    }
+   ],
+   "findings": [
+    "UFOV scores show high ecological validity but none of the three subtests measures one clear construct",
+    "A range of visual and cognitive functions contributes to each subtest"
+   ],
+   "limitations": [
+    "Correlational synthesis, not training evidence",
+    "UFOV is proprietary and brief by design"
+   ],
+   "flags": [
+    "construct_impurity",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the choice of single-construct focus tests: a composite score would hide which function changed, so Noesis reports block-level measures separately."
+  },
+  {
+   "pmid": "42443473",
+   "doi": "10.1038/s44277-026-00066-z",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "npj Digital Medicine",
+   "title": "Building the foundations for global data banking in digital phenotyping for mental health",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "consensus_principles",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Priorities: harmonised data standards, hybrid broad-plus-dynamic consent, governance co-designed with lived experience, privacy-preserving reuse"
+    }
+   ],
+   "findings": [
+    "Hybrid consent models preserve participant control as analytics evolve",
+    "Standardisation and co-designed governance are prerequisites for trustworthy reuse"
+   ],
+   "limitations": [
+    "Perspective article, not empirical evidence",
+    "Digital-phenotyping context"
+   ],
+   "flags": [
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for research export: Noesis uses a versioned, revocable consent and a documented field dictionary so participation stays controllable and data stay interpretable."
+  },
+  {
+   "pmid": "40845062",
+   "doi": "10.1177/09567976251358838",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Psychological Science",
+   "title": "Good Learners Are Poor Monitors: A Negative Relation Between Learning Ability and Monitoring Accuracy",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": 2406,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "mindfulness",
+     "transfer": "na",
+     "measure": "meta_analysis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Meta-analysis N=2406 found slightly poorer JOL monitoring resolution among stronger learners; two controlled replications supported the negative association"
+    }
+   ],
+   "findings": [
+    "Learning ability and monitoring accuracy were negatively related",
+    "Expert learners showed underconfidence for items they later recalled"
+   ],
+   "limitations": [
+    "JOL resolution is a group-level index, not an individual diagnostic",
+    "No pooled effect size in abstract"
+   ],
+   "flags": [
+    "narrative_only",
+    "domain_null"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the confidence note: monitoring accuracy is not a reliable self-diagnostic even for strong learners, so the app's prompt stays descriptive."
+  },
+  {
+   "pmid": "29175362",
+   "doi": "10.1016/j.neubiorev.2017.11.004",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "Systematic review and meta-analyses of useful field of view cognitive training",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "adults"
+   ],
+   "k": 17,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "processing_speed",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "44 studies from 17 RCTs: UFOV training enhanced speed of processing, attention and neural outcomes; effects equivalent against active and no-contact controls"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Far transfer to everyday function and well-being reported, with gains enduring up to ten years; no transfer to other neuropsychological outcomes"
+    }
+   ],
+   "findings": [
+    "Functional transfer and long-term durability reported for proprietary UFOV training",
+    "Adaptive and community-based protocols produced larger effects"
+   ],
+   "limitations": [
+    "UFOV is a proprietary, brief composite protocol",
+    "Some trials had financial interests; construct purity is doubtful (PMID 29270605)"
+   ],
+   "flags": [
+    "commercial_program",
+    "construct_impurity"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Visual Search: UFOV has ecological evidence but is proprietary and not construct-pure, so Noesis uses transparent single-construct focus tests instead."
+  },
+  {
+   "pmid": "27590829",
+   "doi": "10.1016/j.neubiorev.2016.08.033",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "Integrating psychological and neurobiological considerations regarding the development and maintenance of specific Internet-use disorders: An Interaction of Person-Affect-Cognition-Execution (I-PACE) model",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults",
+    "adolescents"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "theoretical_model",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "I-PACE process model: predisposing factors, coping styles and cognitive biases interact with affective responses and reduced executive control to maintain excessive use"
+    }
+   ],
+   "findings": [
+    "Cue-reactivity and reduced executive control are proposed maintenance mechanisms",
+    "Model hypotheses still require empirical testing"
+   ],
+   "limitations": [
+    "Theoretical model, not an intervention trial",
+    "Clinical Internet-use disorder population"
+   ],
+   "flags": [
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Motivation safeguards: Noesis avoids variable-ratio stakes, losing and push cues because those are the cue-reactivity routes the model identifies."
+  },
+  {
+   "pmid": "34251578",
+   "doi": "10.1007/s11065-021-09515-2",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Neuropsychology Review",
+   "title": "A Game a Day Keeps Cognitive Decline Away? A Systematic Review and Meta-Analysis of Commercially-Available Brain Training Programs in Healthy and Cognitively Impaired Older Adults",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "mci"
+   ],
+   "k": 43,
+   "n": 2636,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "43 studies, 2636 participants across seven commercial programs; small significant near-transfer effects in healthy and MCI samples"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Far transfer absent in MCI; small subjective-only effect in healthy adults. After publication-bias adjustment only processing speed remained significant; no transfer to attention, everyday function, Gf or visuospatial"
+    }
+   ],
+   "findings": [
+    "Commercial programs show near transfer but no robust general or everyday benefit",
+    "Publication-bias adjustment removed most domain effects"
+   ],
+   "limitations": [
+    "Commercial programs heterogeneous",
+    "Mostly older-adult samples"
+   ],
+   "flags": [
+    "commercial_program",
+    "publication_bias_suspected",
+    "domain_null"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the no-general-gain boundary: the app offers enjoyment and task practice only, with no memory, intelligence or everyday-function claim."
+  },
+  {
+   "pmid": "40410069",
+   "doi": "10.1016/j.gerinurse.2025.05.005",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Geriatric Nursing",
+   "title": "Effectiveness of cognitive-motor dual task training in preventing falls in community older adults: A meta-analysis and systematic review",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "gait_balance",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Dual-task training improved gait, static/dynamic balance (>=12 weeks) and executive function and reduced fall risk versus traditional fall prevention"
+    },
+    {
+     "domain": "adverse_events",
+     "transfer": "na",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Effects on lower-limb strength and fear of falling remained controversial"
+    }
+   ],
+   "findings": [
+    "Motor+cognitive dual-task training improves balance, gait and executive function",
+    "Long-term effectiveness needs higher-quality trials"
+   ],
+   "limitations": [
+    "Requires physical movement, absent from Noesis",
+    "Fall-prevention outcome, not cognitive transfer"
+   ],
+   "flags": [
+    "clinical_specific",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the modality boundary: Noesis is screen-based with no motor component, so it makes no gait, balance or fall-prevention claim."
+  },
+  {
+   "pmid": "40304821",
+   "doi": "10.1007/s40520-025-03016-5",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Aging Clinical and Experimental Research",
+   "title": "Comparative effectiveness of different dual task mode interventions on cognitive function in older adults with mild cognitive impairment or dementia: a systematic review and network meta-analysis",
+   "modality": "multi_intervention",
+   "design": "nma",
+   "populations": [
+    "mci",
+    "dementia",
+    "older_adults"
+   ],
+   "k": 32,
+   "n": 2370,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "SUCRA",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Dual cognitive task training ranked best for global cognition (SUCRA 79.2%); motor-cognitive dual task was the only mode improving executive function (SMD 1.53, 95% CI 0.06-3.01)"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": 1.5,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Motor-cognitive dual task also improved activities of daily living (SMD 1.50) and quality of life (1.20)"
+    }
+   ],
+   "findings": [
+    "Dual cognitive task training ranked highest for global cognition",
+    "Motor-cognitive modes improved executive function and daily function in MCI/dementia"
+   ],
+   "limitations": [
+    "Clinical MCI/dementia populations only",
+    "Wide confidence intervals on executive-function estimate"
+   ],
+   "flags": [
+    "clinical_specific",
+    "wide_prediction_interval"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the modality boundary: dual-task cognitive gains are clinical-population, movement-based findings, not a claim for a screen-based consumer tool."
+  },
+  {
+   "pmid": "27325761",
+   "doi": "10.1073/pnas.1601243113",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "title": "Placebo effects in cognitive training",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "young_adults",
+    "healthy_adults"
+   ],
+   "k": 1,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Suggestive recruitment produced apparent fluid-intelligence gains after one hour of training (equivalent to 5-10 IQ points); nonsuggestive controls showed none"
+    }
+   ],
+   "findings": [
+    "Placebo expectancy can mimic large cognitive-training gains",
+    "Expectancy confounds can explain industry-style claims"
+   ],
+   "limitations": [
+    "Single experiment",
+    "Young-adult sample and suggestive recruitment paradigm"
+   ],
+   "flags": [
+    "expectancy_risk",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the no-intelligence-gain boundary and the neutral claim language: suggestive framing can manufacture apparent gains, so the app avoids such promises."
+  },
+  {
+   "pmid": "21688924",
+   "doi": "10.1037/a0024192",
+   "doi_status": "verified",
+   "year": 2011,
+   "journal": "Journal of Personality and Social Psychology",
+   "title": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": 6,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "experiment_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Forming specific plans for unfulfilled goals removed intrusive thoughts and freed cognitive resources; several lab studies"
+    }
+   ],
+   "findings": [
+    "Specific plans reduce goal-related intrusion",
+    "Effect mediated by earnestness of the plan"
+   ],
+   "limitations": [
+    "Laboratory studies",
+    "Not a cognitive-training outcome"
+   ],
+   "flags": [
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the optional when-and-where practice plan: making a concrete plan reduces the mental load of an unfulfilled intention."
+  },
+  {
+   "pmid": "20712818",
+   "doi": "10.1111/j.1360-0443.2010.03050.x",
+   "doi_status": "verified",
+   "year": 2010,
+   "journal": "Addiction",
+   "title": "Losses disguised as wins in modern multi-line video slot machines",
+   "modality": "engagement",
+   "design": "rct",
+   "populations": [
+    "young_adults",
+    "adults"
+   ],
+   "k": 1,
+   "n": 40,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "skin_conductance",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "40 novices: wins and losses-disguised-as-wins produced similarly elevated arousal, both above ordinary losses"
+    }
+   ],
+   "findings": [
+    "Reinforcing sights and sounds fire even when the player loses money",
+    "LDWs are as arousing as real wins"
+   ],
+   "limitations": [
+    "Novice players",
+    "Slot-machine paradigm"
+   ],
+   "flags": [
+    "expectancy_risk",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the no-fake-win safeguard: the near-best cue uses a real personal-best gap, never celebratory feedback for a worse outcome."
+  },
+  {
+   "pmid": "25843979",
+   "doi": "10.1287/mnsc.2013.1784",
+   "doi_status": "verified",
+   "year": 2014,
+   "journal": "Management Science",
+   "title": "Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling",
+   "modality": "engagement",
+   "design": "rct",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": 1,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "gym_visits",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Restricting tempting audiobooks to the gym raised gym visits 51% (full) and 29% (encouragement) initially; effects declined over time"
+    }
+   ],
+   "findings": [
+    "Bundling a want with a should raised the target behavior initially",
+    "The effect decayed over time"
+   ],
+   "limitations": [
+    "Exercise behavior, not cognition",
+    "Declining treatment effect"
+   ],
+   "flags": [
+    "maintenance_gap",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the practice plan's 'pair it with' field: coupling a pleasant activity with practice may help, but the effect is not guaranteed to last."
+  },
+  {
+   "pmid": "27069377",
+   "doi": "10.31887/DCNS.2016.18.1/wschultz",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Dialogues in Clinical Neuroscience",
+   "title": "Dopamine reward prediction error coding",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Dopamine neurons signal reward prediction error: more reward than predicted excites, expected reward is baseline, less depresses; addictive drugs hijack this signal"
+    }
+   ],
+   "findings": [
+    "Reward-prediction error drives striving for more reward",
+    "Nonlinear value coding and addiction hijack of the signal"
+   ],
+   "limitations": [
+    "Narrative neuroscience review",
+    "Mechanism, not a consumer-app outcome"
+   ],
+   "flags": [
+    "narrative_only",
+    "mechanism_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Mechanism rationale for cosmetic, capped rewards: variable rewards exploit prediction-error learning, so Noesis keeps stakes cosmetic and disclosed."
+  },
+  {
+   "pmid": "26063627",
+   "doi": "10.1007/s10899-015-9557-7",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Journal of Gambling Studies",
+   "title": "Jackpot Structural Features: Rollover Effect and Goal-Gradient Effect in EGM Gambling",
+   "modality": "engagement",
+   "design": "rct",
+   "populations": [
+    "adults"
+   ],
+   "k": 1,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "bet_size",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Large jackpots raised bets 20.3% (deterministic/goal-gradient) and 17.8% (progressive/rollover) above average; no effect for small jackpots"
+    }
+   ],
+   "findings": [
+    "Goal-gradient and rollover structures amplify betting on large prizes",
+    "Small jackpots did not produce the effect"
+   ],
+   "limitations": [
+    "Real-money gambling paradigm",
+    "Not a training context"
+   ],
+   "flags": [
+    "expectancy_risk",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the capped-momentum rule: goal-gradient and rollover structures intensify pursuit, so the app caps cosmetic bonuses and avoids growing jackpots."
+  },
+  {
+   "pmid": "31760581",
+   "doi": "10.1007/s10899-019-09913-5",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Journal of Gambling Studies",
+   "title": "Rare Loot Box Rewards Trigger Larger Arousal and Reward Responses, and Greater Urge to Open More Loot Boxes",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults",
+    "young_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "arousal",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Rarer loot-box items were more arousing, rewarding and urge-inducing, with larger skin conductance and anticipatory arousal"
+    }
+   ],
+   "findings": [
+    "Rare rewards amplify arousal and the urge for more",
+    "Loot boxes parallel slot-machine reward reactivity"
+   ],
+   "limitations": [
+    "Video-game loot-box paradigm",
+    "Not a learning outcome"
+   ],
+   "flags": [
+    "expectancy_risk",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-loot-box rule: rare random rewards drive arousal and urge, so the app's bonuses are small, cosmetic and never randomized prize drops."
+  },
+  {
+   "pmid": "19217383",
+   "doi": "10.1016/j.neuron.2008.12.031",
+   "doi_status": "verified",
+   "year": 2009,
+   "journal": "Neuron",
+   "title": "Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry",
+   "modality": "engagement",
+   "design": "rct",
+   "populations": [
+    "adults",
+    "young_adults"
+   ],
+   "k": 1,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "behaviour",
+     "transfer": "na",
+     "measure": "experimental_task",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Near-misses were less pleasant than full misses yet increased desire to play; effect required personal control"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "fMRI",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Near-misses recruited striatal and insula circuitry also responding to monetary wins"
+    }
+   ],
+   "findings": [
+    "Near-misses invigorate play despite no monetary reinforcement",
+    "Reward circuitry is recruited anomalously by near-outcomes"
+   ],
+   "limitations": [
+    "Simplified slot-machine task",
+    "Mechanism study, not a consumer-app outcome"
+   ],
+   "flags": [
+    "near_miss",
+    "mechanism_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the near-best cue safeguard: near-out recruit reward circuitry, so Noesis uses an honest personal-best gap and never a fabricated near-win."
+  },
+  {
+   "pmid": "19840052",
+   "doi": "10.1111/j.1467-7687.2009.00846.x",
+   "doi_status": "verified",
+   "year": 2009,
+   "journal": "Developmental Science",
+   "title": "How useful is executive control training? Age differences in near and far transfer of task-switching training",
+   "modality": "cct",
+   "design": "rct",
+   "populations": [
+    "children",
+    "young_adults",
+    "older_adults"
+   ],
+   "k": 1,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "pretest_posttest",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Near transfer to structurally similar tasks in all three age groups, strongest in children and older adults"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "far",
+     "measure": "pretest_posttest",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Far transfer to dissimilar executive tasks and fluid-intelligence measures reported, with variable-training effects differing by age"
+    }
+   ],
+   "findings": [
+    "Task-switching practice transfers reliably to similar tasks",
+    "Far transfer is less robust and depends on training variability and age"
+   ],
+   "limitations": [
+    "Single pretest-training-posttest study",
+    "Transfer pattern differs across age groups"
+   ],
+   "flags": [
+    "transfer_gradient",
+    "single_trial"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Supports the near/far gradient framing: task-switching practice gave near transfer across the lifespan with less robust far transfer."
+  },
+  {
+   "pmid": "22423647",
+   "doi": "10.1080/13607863.2012.667783",
+   "doi_status": "verified",
+   "year": 2012,
+   "journal": "Aging & Mental Health",
+   "title": "Memory training interventions for older adults: a meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 35,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.31,
+     "ci_low": 0.22,
+     "ci_high": 0.39,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "35 studies: trained groups gained 0.31 SD (95% CI 0.22-0.39) more than controls in pre-post memory performance; multi-strategy training gave larger gains"
+    }
+   ],
+   "findings": [
+    "Memory strategy training produced modest gains on trained memory tasks",
+    "No single strategy or program characteristic explained gains"
+   ],
+   "limitations": [
+    "Community-dwelling older adults only",
+    "Near-transfer measure, not everyday function"
+   ],
+   "flags": [
+    "near_transfer_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for task-practice framing: strategy training improved the trained memory tasks modestly, which does not imply a general memory benefit."
+  },
+  {
+   "pmid": "41570544",
+   "doi": "10.1016/j.actpsy.2026.106260",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Acta Psychologica",
+   "title": "Neuropsychological rehabilitation of spatial memory: A systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "mci"
+   ],
+   "k": 8,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Eight studies: moderate-to-large effects (d=0.5-0.9) for allocentric and active navigation training, especially in immersive VR and multimodal programs"
+    }
+   ],
+   "findings": [
+    "Spatial rehabilitation improved trained recall, route learning and navigation",
+    "Effects broader in healthy older adults and compensatory in MCI"
+   ],
+   "limitations": [
+    "Eight studies only",
+    "Clinical and older-adult populations; immersive VR not available in Noesis"
+   ],
+   "flags": [
+    "clinical_specific",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the Corsi/spatial-span task family: spatial training improves trained spatial tasks, with clinical-population and modality caveats."
+  },
+  {
+   "pmid": "25405755",
+   "doi": "10.1371/journal.pmed.1001756",
+   "doi_status": "verified",
+   "year": 2014,
+   "journal": "PLoS Medicine",
+   "title": "Computerized cognitive training in cognitively healthy older adults: a systematic review and meta-analysis of effect modifiers",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 52,
+   "n": 4885,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.22,
+     "ci_low": 0.15,
+     "ci_high": 0.29,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "52 RCTs, 4,885 participants: overall effect g=0.22 (95% CI 0.15-0.29) vs control, small heterogeneity after removing one outlier, no publication-bias evidence"
+    },
+    {
+     "domain": "processing_speed",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.31,
+     "ci_low": 0.11,
+     "ci_high": 0.5,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Processing speed g=0.31; visuospatial skills g=0.30 (0.07-0.54) and nonverbal memory g=0.24 (0.09-0.38)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.22,
+     "ci_low": 0.09,
+     "ci_high": 0.35,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Working memory g=0.22, verbal memory g=0.08 (0.01-0.15)"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No significant effects for executive functions or attention"
+    }
+   ],
+   "findings": [
+    "Small overall CCT benefit in healthy older adults, driven by several domains but not executive function or attention",
+    "Unsupervised home administration and more than three sessions per week were ineffective"
+   ],
+   "limitations": [
+    "Healthy older adults only",
+    "Durability not addressed",
+    "Design moderators are group-level, not a personal dose prescription"
+   ],
+   "flags": [
+    "near_transfer_only",
+    "design_moderator"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the no-time-pressure settings note: small group-level gains, with no benefit from unsupervised home training or more than three sessions a week; not a personal prescription."
+  },
+  {
+   "pmid": "35157209",
+   "doi": "10.1007/s11065-022-09537-4",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Neuropsychology Review",
+   "title": "Behaviour Change Techniques in Computerized Cognitive Training for Cognitively Healthy Older Adults: A Systematic Review",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 90,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "median_adherence",
+     "value": 90,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "90 papers: median adherence 90% (IQR 81-95); self-monitoring of behaviour associated with higher adherence and graded tasks with lower adherence (p<0.001)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "difference_in_Hedges_g",
+     "value": -0.19,
+     "ci_low": -0.31,
+     "ci_high": -0.07,
+     "favors": "control",
+     "certainty": "low",
+     "note": "Feedback on behaviour delivered by a person and non-specific reward were each associated with lower efficacy (Delta g=-0.19); no technique significantly improved efficacy"
+    }
+   ],
+   "findings": [
+    "Behaviour-change techniques can influence adherence and efficacy",
+    "Person-delivered feedback and non-specific reward tracked lower efficacy; self-monitoring tracked higher adherence"
+   ],
+   "limitations": [
+    "Observational meta-regression across studies",
+    "One author declares a company interest"
+   ],
+   "flags": [
+    "behaviour_change_techniques",
+    "observational_moderator"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the adherence card: the app favours neutral self-monitoring and avoids person-delivered feedback or non-specific rewards, which tracked lower efficacy in this review."
+  },
+  {
+   "pmid": "32565174",
+   "doi": "10.1016/j.neubiorev.2020.06.019",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "Is cognitive training an effective tool for improving cognitive function and real-life behaviour in healthy children and adolescents? A systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "children",
+    "adolescents"
+   ],
+   "k": 16,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "16 RCTs in typically developing children and adolescents: near transfer to working memory"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Far transfer to other cognitive functions and real-life measures inconsistent; cue-related inhibitory-control and attention training produced transient effects"
+    }
+   ],
+   "findings": [
+    "Near transfer to working memory is more consistent than far transfer",
+    "Real-life and long-term effects remain uncertain"
+   ],
+   "limitations": [
+    "Children and adolescents only",
+    "16 trials",
+    "Far-transfer effects did not last"
+   ],
+   "flags": [
+    "transfer_gradient",
+    "maintenance_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Supports the transfer-gradient copy: near transfer to working memory with inconsistent, non-durable far transfer to other functions and real-life measures."
+  },
+  {
+   "pmid": "35432071",
+   "doi": "10.3389/fpsyg.2022.868001",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Frontiers in Psychology",
+   "title": "What Is Targeted When We Train Working Memory? Evidence From a Meta-Analysis of the Neural Correlates of Working Memory Training Using Activation Likelihood Estimation",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "activation_likelihood_estimation",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "WM training associated exclusively with decreased BOLD responses in frontoparietal clusters: bilateral inferior parietal lobule (BA 39/40), middle (BA 9) and superior (BA 6) frontal gyri, and medial frontal gyrus (BA 8/32)"
+    }
+   ],
+   "findings": [
+    "Training-related neural change is reduced frontoparietal activation",
+    "The pattern is consistent with more efficient processing rather than expanded capacity"
+   ],
+   "limitations": [
+    "Neural marker only",
+    "No behavioural or everyday-function outcome"
+   ],
+   "flags": [
+    "mechanism_only",
+    "neural_marker"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Mechanism context for the transfer copy: training-related neural changes are activation decreases in frontoparietal regions, not evidence of expanded capacity or everyday benefit."
+  },
+  {
+   "pmid": "42356174",
+   "doi": "10.3390/medicina62061162",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Medicina",
+   "title": "Comparing Digital Cognitive Interventions to Active Controls and Usual Care for Mild Cognitive Impairment and Dementia: A Systematic Review and Meta-Analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "mci",
+    "dementia",
+    "older_adults"
+   ],
+   "k": 37,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.44,
+     "ci_low": 0.18,
+     "ci_high": 0.69,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "37 studies: digital cognitive interventions improved global cognition versus all controls (SMD 0.44, 95% CI 0.18-0.69)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.24,
+     "ci_low": -0.35,
+     "ci_high": 0.82,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Against active controls the pooled effect was not significant (SMD 0.24, 95% CI -0.35-0.82); VR formats more inconsistent than computer-based ones"
+    }
+   ],
+   "findings": [
+    "Benefits versus usual care shrink to non-significance against active controls",
+    "Computer-based formats were more consistent than VR in this clinical population"
+   ],
+   "limitations": [
+    "MCI and dementia populations only",
+    "Wide interval on the active-control comparison"
+   ],
+   "flags": [
+    "active_control",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the active-control claim boundary: a 37-study clinical meta-analysis found a significant pooled gain overall but no significant advantage over active controls."
+  },
+  {
+   "pmid": "39822168",
+   "doi": "10.1111/aphw.12651",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Applied Psychology: Health and Well-Being",
+   "title": "The effectiveness of real-life cognitive and physical interventions on cognitive functioning in healthy older adults: A systematic review of the effects of education and training duration",
+   "modality": "multi_intervention",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "65% of studies across physical activity, cognitive training, cognitive stimulation and combined interventions reported post-intervention improvement; memory, executive and global functions most often improved"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "moderator_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Education and duration interacted with outcome: >20 sessions helped in physical/stimulation/combined categories, <20 sessions in cognitive training; group-level context, not a dose prescription"
+    }
+   ],
+   "findings": [
+    "Intervention type, duration and education jointly shape reported gains",
+    "No single dose or format is supported for all users"
+   ],
+   "limitations": [
+    "Narrative synthesis rather than pooled estimates",
+    "Healthy older adults only"
+   ],
+   "flags": [
+    "design_moderator",
+    "no_dose_prescription"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-dose-prescription copy: intervention type, duration and education interact with outcomes at group level, so the app avoids universal session-count advice."
+  },
+  {
+   "pmid": "21942932",
+   "doi": "10.1186/1471-2318-11-55",
+   "doi_status": "verified",
+   "year": 2011,
+   "journal": "BMC Geriatrics",
+   "title": "Cognitive and memory training in adults at risk of dementia: a systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "mci",
+    "older_adults"
+   ],
+   "k": 10,
+   "n": 305,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "narrative_effect_sizes",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "10 studies, 305 MCI participants; moderate effects on memory outcomes in seven trials; cognitive exercises relative effects .10-1.21"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only five RCTs; meta-analysis inappropriate due to heterogeneity; no dementia-prevention or disease-modification outcome established"
+    }
+   ],
+   "findings": [
+    "Cognitive exercises produced moderate memory gains in MCI samples",
+    "Few high-quality RCTs, so no prevention claim follows"
+   ],
+   "limitations": [
+    "Clinical MCI population",
+    "Heterogeneous interventions and only five RCTs"
+   ],
+   "flags": [
+    "clinical_specific",
+    "narrative_only",
+    "low_quality"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Grounds the no-dementia-prevention boundary: training in MCI improved memory outcomes with low evidence quality and no established prevention effect."
+  },
+  {
+   "pmid": "40299473",
+   "doi": "10.1080/13607863.2025.2495794",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Aging & Mental Health",
+   "title": "Diagnostic performance of self-administered unsupervised computerized cognitive tests for the identification of mild cognitive impairment (MCI) and dementia: a systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "mci",
+    "dementia"
+   ],
+   "k": 28,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "sensitivity",
+     "value": 0.84,
+     "ci_low": 0.81,
+     "ci_high": 0.87,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "28 articles, 21 in meta-analysis: pooled sensitivity 0.84 for unsupervised computerized MCI/dementia screening; tools under five minutes had sensitivity 0.85"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "specificity",
+     "value": 0.86,
+     "ci_low": 0.82,
+     "ci_high": 0.89,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Pooled specificity 0.86; only three studies assessed feasibility and usability in intended clinical settings"
+    }
+   ],
+   "findings": [
+    "Validated unsupervised computerized tests can screen for MCI and dementia in clinical samples",
+    "Usability was rarely evaluated and screening is not diagnosis"
+   ],
+   "limitations": [
+    "Clinical screening populations",
+    "Screening accuracy does not validate an unrelated consumer app"
+   ],
+   "flags": [
+    "diagnostic_context",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-diagnostic-claim boundary: validated screening tools exist but Noesis has not been validated as one and does not diagnose, screen or triage."
+  },
+  {
+   "pmid": "34275411",
+   "doi": "10.1080/07317115.2021.1950253",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Clinical Gerontologist",
+   "title": "Prospective Memory Training for Healthy Older Adults: A Systematic Review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 11,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "11 studies (six strategy-based, two process-based, three combined): strategy-based training appears to facilitate prospective memory in adults over 55"
+    },
+    {
+     "domain": "episodic_memory",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Conclusions impossible for process-based and combined training because the evidence is preliminary; transfer requires targeting multiple prospective-memory phases"
+    }
+   ],
+   "findings": [
+    "Strategy-based training shows promise for prospective memory in healthy older adults",
+    "Process-based and combined training evidence is too preliminary for conclusions"
+   ],
+   "limitations": [
+    "Only 11 studies",
+    "No pooled effect size in the abstract",
+    "Process-based evidence preliminary"
+   ],
+   "flags": [
+    "narrative_only",
+    "maintenance_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the Prospective Memory focus test: the app's cue-in-ongoing-task paradigm is process-based, an approach this review found too preliminary for a training claim."
+  },
+  {
+   "pmid": "42092905",
+   "doi": "10.1186/s12993-026-00338-w",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Behavioral and Brain Functions",
+   "title": "Domain-general behavioral gains and neural correlates of cognitive training in healthy populations: a neuroimaging meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": 67,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.546,
+     "ci_low": 0.414,
+     "ci_high": 0.678,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "67 neuroimaging studies: cognitive training improved cognitive task performance (g=0.546, 95% CI 0.414-0.678) across domains, paradigms and ages"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "activation_meta_analysis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Increased right superior parietal lobule and decreased bilateral anterior cingulate activation; changes associated with gains, training completion a key moderator"
+    }
+   ],
+   "findings": [
+    "Training-related activation changes accompany gains on trained cognitive tasks",
+    "Neural signatures are candidate plasticity markers, not everyday-function benefit"
+   ],
+   "limitations": [
+    "Imaging markers only",
+    "Behavioral outcome is trained-task performance, not transfer to daily life"
+   ],
+   "flags": [
+    "neural_marker",
+    "mechanism_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism-vs-benefit note: pooled imaging changes are neural markers accompanying trained-task gains, not evidence of general or everyday benefit."
+  },
+  {
+   "pmid": "39395643",
+   "doi": "10.1016/j.neuroimage.2024.120885",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "NeuroImage",
+   "title": "Neural correlates of working memory training: An fMRI meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "activation_meta_analysis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "WM training associated with neural changes in frontoparietal and subcortical regions (striatum, anterior cingulate, insula)"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "moderator_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Shorter training related to frontoparietal changes, longer training to subcortical changes; updating tasks changed more regions than maintenance tasks"
+    }
+   ],
+   "findings": [
+    "WM training changes frontoparietal and dopamine-related regions",
+    "Dose and task type moderate the neural pattern"
+   ],
+   "limitations": [
+    "Neural outcomes only",
+    "No behavioural transfer estimate in the abstract"
+   ],
+   "flags": [
+    "neural_marker",
+    "mechanism_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism-vs-benefit note: imaging meta-analyses of WM training describe activation changes, which are not a product efficacy or transfer claim."
+  },
+  {
+   "pmid": "35967680",
+   "doi": "10.3389/fpsyg.2022.947519",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Frontiers in Psychology",
+   "title": "Episodic memory training in elderly: A systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "dementia"
+   ],
+   "k": 23,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "23 of 572 articles included: different episodic-memory training protocols reported effectiveness in healthy and clinical older adults"
+    },
+    {
+     "domain": "episodic_memory",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Authors state further empirical studies are still needed in healthy and clinical elderly samples; no pooled transfer estimate in the abstract"
+    }
+   ],
+   "findings": [
+    "Episodic-memory training protocols reported benefits in older adults",
+    "Evidence base still needs more empirical studies"
+   ],
+   "limitations": [
+    "Narrative synthesis with heterogeneous protocols",
+    "Mixed healthy and clinical samples"
+   ],
+   "flags": [
+    "narrative_only",
+    "heterogeneous_protocols"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for Paired Associates: older-adult episodic-memory training shows reported benefits but a heterogeneous, still-developing evidence base, so the game remains task practice only."
+  },
+  {
+   "pmid": "28165253",
+   "doi": "10.1037/dev0000265",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Developmental Psychology",
+   "title": "Working memory training in typically developing children: A meta-analysis of the available evidence",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adolescents"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.46,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Typically developing children aged 3-16: WM training improved WM-related cognitive skills (g=0.46)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.12,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Little evidence for far transfer to non-WM cognitive skills (g=0.12); effect size inversely related to design quality"
+    },
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "No support for gains in fluid intelligence, mathematics or literacy in typically developing children"
+    }
+   ],
+   "findings": [
+    "WM training improves trained/near WM skills in children but far transfer is minimal",
+    "Stronger designs with active controls produce smaller effects; no academic gains"
+   ],
+   "limitations": [
+    "Typically developing children aged 3-16, not the app's adult evidence base",
+    "No pooled confidence intervals in the abstract"
+   ],
+   "flags": [
+    "far_transfer_null",
+    "age_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the child/academic claim boundary: more rigorous designs shrink effects and no academic or general cognitive gain was found in children."
+  },
+  {
+   "pmid": "37257469",
+   "doi": "10.1055/s-0043-1764413",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Arquivos de Neuro-Psiquiatria",
+   "title": "Effects of cognitive interventions with video games on cognition in healthy elderly people: a systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 9,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "processing_speed",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Nine included studies of game-based cognitive training in healthy older adults reported significant improvements in processing speed and working memory"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "No improvements in executive functions; few studies involved healthy older adults, with most focused on impairment"
+    }
+   ],
+   "findings": [
+    "Game-based training gains were domain-specific: speed and memory improved, executive function did not",
+    "Healthy older-adult evidence remains sparse"
+   ],
+   "limitations": [
+    "Only nine studies",
+    "Qualitative synthesis without pooled estimates"
+   ],
+   "flags": [
+    "domain_specific",
+    "narrative_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the task-practice framing: game-based gains are domain-specific and sparse in healthy older adults, so Noesis games make no general cognitive claim."
+  },
+  {
+   "pmid": "41765936",
+   "doi": "10.1038/s41398-026-03857-2",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Translational Psychiatry",
+   "title": "Effects of working memory training on depressive symptoms: a systematic review and meta-analysis of randomized controlled trials",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "adults",
+    "clinical_symptoms"
+   ],
+   "k": 27,
+   "n": 1692,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "depression",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.2,
+     "ci_low": 0.04,
+     "ci_high": 0.35,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "27 RCTs, 1692 participants: small post-training reduction in depressive symptoms (g=0.20, 95% CI 0.04-0.35)"
+    },
+    {
+     "domain": "depression",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Effect not maintained at follow-up; authors state clinical utility remains uncertain and larger RCTs are needed"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.61,
+     "ci_low": 0.24,
+     "ci_high": 0.98,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Moderate WM gains post-training (g=0.61) and at follow-up (g=0.72, 95% CI 0.07-1.38)"
+    }
+   ],
+   "findings": [
+    "Small post-training mood effect was not maintained at follow-up",
+    "Clinical utility of working-memory training for depression remains uncertain"
+   ],
+   "limitations": [
+    "Clinical depression-spectrum samples",
+    "Small effects and uncertain durability"
+   ],
+   "flags": [
+    "clinical_specific",
+    "maintenance_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: even in clinical RCTs the symptom effect was small and transient, with uncertain clinical utility, so a consumer app makes no treatment claim."
+  },
+  {
+   "pmid": "29721646",
+   "doi": "10.1007/s11065-018-9374-8",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "Neuropsychology Review",
+   "title": "Meta-Analysis of the Effects of Computerized Cognitive Training on Executive Functions: a Cross-Disciplinary Taxonomy for Classifying Outcome Cognitive Factors",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "reanalysis_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Reanalysis of Lampit 2014 under a CHC-M taxonomy produced substantively different statistical effects and interpretations"
+    },
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "taxonomy_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Common classification conflates executive function with fluid reasoning and retrieval fluency, and attention with sensory perception"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "na",
+     "measure": "taxonomy_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Differentiating attention and working memory into shifting, inhibition and updating narrow domains has theoretical and practical advantage"
+    }
+   ],
+   "findings": [
+    "Outcome taxonomy changes the conclusion of the same meta-analytic data",
+    "Component-level constructs should not be conflated with broad ability labels"
+   ],
+   "limitations": [
+    "Reanalysis of one prior meta-analysis",
+    "Taxonomy-level result without a new pooled effect size"
+   ],
+   "flags": [
+    "construct_purity",
+    "taxonomy"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for per-block reporting: because construct labels change conclusions, Noesis keeps single-construct focus tests and reports blocks separately instead of a composite."
+  },
+  {
+   "pmid": "33986652",
+   "doi": "10.3389/fnhum.2021.636355",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Frontiers in Human Neuroscience",
+   "title": "Prognostic Factors and Models for Changes in Cognitive Performance After Multi-Domain Cognitive Training in Healthy Older Adults: A Systematic Review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 23,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "prognostic_review",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "23 prognostic studies: high heterogeneity in interventions, predictors, outcomes and statistical approaches"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "predictor_narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Age and baseline neuropsychological performance were the most studied predictors but produced inconsistent results"
+    }
+   ],
+   "findings": [
+    "Prognostic evidence after multi-domain training is too rare and inconsistent for clear conclusions",
+    "No validated baseline profile for assigning users to training"
+   ],
+   "limitations": [
+    "Statistical shortcomings and low reporting quality",
+    "Healthy older adults with multi-domain interventions only"
+   ],
+   "flags": [
+    "no_predictor",
+    "heterogeneous"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-response-prediction boundary: systematic review evidence does not support personalising assignment by baseline age or performance."
+  },
+  {
+   "pmid": "38151879",
+   "doi": "10.1007/s12603-023-2046-2",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "The Journal of Nutrition, Health & Aging",
+   "title": "Multi-Domain Interventions for Dementia Prevention - A Systematic Review",
+   "modality": "multi_intervention",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "mci"
+   ],
+   "k": 15,
+   "n": 9439,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "15 trials in adults 49+ at higher dementia risk: 10 studies (9439 participants) reported cognitive improvement after multidomain lifestyle intervention, five reported none; outcome measures heterogeneous"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "design_limitation",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Trials were not designed to isolate the contribution of cognitive training, diet or physical activity individually"
+    }
+   ],
+   "findings": [
+    "Multidomain lifestyle programs showed mixed cognitive results in at-risk older adults",
+    "Individual domain contributions, including cognitive training, cannot be isolated"
+   ],
+   "limitations": [
+    "Heterogeneous cognitive outcomes",
+    "At-risk clinical populations, not healthy consumers"
+   ],
+   "flags": [
+    "clinical_specific",
+    "mixed_findings"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-dementia-prevention boundary: reported benefits came from multidomain lifestyle programs in at-risk adults, not from an isolated cognitive-training app."
+  },
+  {
+   "pmid": "33393806",
+   "doi": "10.1037/neu0000704",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Neuropsychology",
+   "title": "Preserving prospective memory in daily life: A systematic review and meta-analysis of mnemonic strategy, cognitive training, external memory aid, and combination interventions",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "mci"
+   ],
+   "k": 73,
+   "n": 3749,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.538,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "73 prospective-memory intervention studies (N=3749): cognitive training was efficacious (g=0.538); mnemonic strategies g=0.450, external aids g=0.805"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "ecological_validity_rating",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Prospective-memory assessments had high ecological validity in only 20% of cognitive-training studies versus 84% of external-aid studies; combination interventions mixed (g=0.254)"
+    }
+   ],
+   "findings": [
+    "Cognitive training improved prospective-memory task performance",
+    "Ecological validity of those tasks was low, so everyday benefit is not established"
+   ],
+   "limitations": [
+    "Ecological-validity ratings varied by intervention type",
+    "Larger trials needed for adherence and daily-life implementation"
+   ],
+   "flags": [
+    "ecological_validity_gap",
+    "task_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the Prospective Memory focus test: training gains were mostly on low-ecological-validity lab tasks, so the app describes this as task practice with no everyday-function claim."
+  },
+  {
+   "pmid": "31002885",
+   "doi": "10.1016/j.arr.2019.04.002",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Ageing Research Reviews",
+   "title": "The impact of behavioral interventions on cognitive function in healthy older adults: A systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 75,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "75 RCTs across 11 intervention types and 19 cognitive domains: process (n=26) and strategy (n=16) cognitive training improved trained domains"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Transfer to non-trained domains was weak; few studies examined action video games, leaving inconclusive results"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only nine studies examined everyday function; notable long-term transfer appeared in some process/strategy training studies but the evidence base is small"
+    }
+   ],
+   "findings": [
+    "Cognitive training improves trained domains with weak transfer to untrained domains",
+    "Everyday-function evidence is sparse, so no general benefit is established"
+   ],
+   "limitations": [
+    "Narrative synthesis across heterogeneous interventions",
+    "Only nine everyday-function studies"
+   ],
+   "flags": [
+    "near_transfer_only",
+    "sparse_everyday_evidence"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-everyday-function boundary: even across 75 RCTs, transfer beyond trained domains was weak and everyday-function studies were few."
+  },
+  {
+   "pmid": "41576774",
+   "doi": "10.1016/j.archger.2026.106141",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Archives of Gerontology and Geriatrics",
+   "title": "Effects of different non-pharmacological interventions on executive function in healthy older people: A systematic review and network meta-analysis",
+   "modality": "cct",
+   "design": "nma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 115,
+   "n": 16824,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "inhibition",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.48,
+     "ci_low": 0.28,
+     "ci_high": 0.68,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "115 RCTs, 16,824 healthy adults aged 60+: computerized cognitive training showed a positive effect on inhibition (SMD 0.48, 95% CI 0.28-0.68)"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.96,
+     "ci_low": 0.5,
+     "ci_high": 1.43,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Dance ranked highest for overall executive function (SMD 0.82) and cognitive flexibility (SMD 0.96)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.86,
+     "ci_low": 0.51,
+     "ci_high": 1.2,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Resistance training ranked highest for working memory; no single intervention improved all executive-function subdomains"
+    }
+   ],
+   "findings": [
+    "Different non-drug interventions benefit different executive-function subdomains",
+    "Computerized training's clearest effect was on inhibition, not general executive function"
+   ],
+   "limitations": [
+    "Network comparisons are indirect",
+    "Subdomain-specific effects must not be read as broad EF improvement"
+   ],
+   "flags": [
+    "domain_specific",
+    "indirect_comparison"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the transfer-gradient copy: pooled evidence supports domain-specific gains, so the app reports component-level results and makes no general executive-function claim."
+  },
+  {
+   "pmid": "39842256",
+   "doi": "10.1016/j.jocn.2025.111055",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Journal of Clinical Neuroscience",
+   "title": "Effect of leisure activities on cognitive and memory function in older adults: A systematic review and meta-analysis of randomized controlled trials",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults"
+   ],
+   "k": 23,
+   "n": 1293,
+   "comparators": [
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "23 RCTs (n=1293) of mahjong, poker, VR and other leisure games: improvements reported on global cognition, memory and executive-function measures versus traditional cognitive rehabilitation"
+    },
+    {
+     "domain": "quality_of_life",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Quality-of-life and activities-of-daily-living measures also improved, but samples and activities were heterogeneous and not a consumer-app trial"
+    }
+   ],
+   "findings": [
+    "Leisure games produced domain-specific cognitive gains in older-adult RCTs",
+    "Findings concern supervised activities in clinical/community samples, not an unsupported care replacement"
+   ],
+   "limitations": [
+    "Heterogeneous games and samples",
+    "Comparison was traditional cognitive rehabilitation, not usual care"
+   ],
+   "flags": [
+    "clinical_specific",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the serious-games boundary: pooled game gains were domain-specific and sample-bound, so they do not license a general or care-replacement claim for a consumer app."
+  },
+  {
+   "pmid": "32943742",
+   "doi": "10.1038/s41598-020-72281-3",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Scientific Reports",
+   "title": "The use of commercial computerised cognitive games in older adults: a meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 16,
+   "n": 1543,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "processing_speed",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.4,
+     "ci_low": 0.2,
+     "ci_high": 0.6,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "16 RCTs, 1543 adults over 60 without impairment: commercial games improved processing speed (SMD 0.40), working memory (0.21) and executive function (0.21)"
+    },
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.12,
+     "ci_low": 0.01,
+     "ci_high": 0.24,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Small verbal-memory gain; no significant improvement in attention or visuospatial abilities"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No relationship between participant age or training amount and outcomes; one author declares commercial fees"
+    }
+   ],
+   "findings": [
+    "Commercial games improved some practiced cognitive domains",
+    "No effect on attention or visuospatial ability, and no general-gain result"
+   ],
+   "limitations": [
+    "Commercial programs heterogeneous",
+    "One author declares industry fees"
+   ],
+   "flags": [
+    "commercial_program",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-general-gain boundary: pooled commercial-game evidence showed selective domain gains rather than a general cognitive benefit."
+  },
+  {
+   "pmid": "25721181",
+   "doi": "10.1016/j.jaac.2014.12.010",
+   "doi_status": "verified",
+   "year": 2015,
+   "journal": "Journal of the American Academy of Child & Adolescent Psychiatry",
+   "title": "Cognitive training for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adolescents",
+    "adhd_symptoms"
+   ],
+   "k": 16,
+   "n": 759,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": 0.2,
+     "ci_low": 0.01,
+     "ci_high": 0.4,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "16 RCTs, 759 children with ADHD: total symptom effect fell from SMD 0.37 (proximal raters) to 0.20 with probably blinded raters"
+    },
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": null,
+     "ci_low": -0.01,
+     "ci_high": 0.66,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Blinded inattention estimate did not exclude zero; hyperactivity/impulsivity and academic outcomes were not significant"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.52,
+     "ci_low": 0.24,
+     "ci_high": 0.8,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Laboratory working-memory performance improved (verbal SMD 0.52, visual 0.47), but WM training specifically had no effect on ADHD symptoms"
+    }
+   ],
+   "findings": [
+    "Blinded ADHDD symptom effects are small and close to null",
+    "Working-memory gains do not transfer to clinical symptoms or academic performance"
+   ],
+   "limitations": [
+    "Child and adolescent clinical sample",
+    "Blinded-rater analyses still limited in number"
+   ],
+   "flags": [
+    "clinical_specific",
+    "blinded_outcomes"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: even in clinical RCTs, symptom effects shrink under blinding and working-memory gains do not transfer to symptoms."
+  },
+  {
+   "pmid": "37148977",
+   "doi": "10.1016/j.ijpsycho.2023.04.005",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "International Journal of Psychophysiology",
+   "title": "Effects of neurofeedback training on performance in laboratory tasks: A systematic review",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only a minority of reviewed studies reported statistically meaningful neurofeedback effects on cognitive or affective laboratory-task performance"
+    },
+    {
+     "domain": "neural",
+     "transfer": "na",
+     "measure": "quality_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Substantial variability in designs, feedback implementation and neural targets; z-curve found no reporting-bias evidence but overall does not support strong task-performance effects"
+    }
+   ],
+   "findings": [
+    "Neural-feedback changes do not reliably improve laboratory task performance",
+    "Neural mechanism markers should not be treated as cognitive benefit"
+   ],
+   "limitations": [
+    "Heterogeneous neurofeedback protocols",
+    "Laboratory-task outcomes only"
+   ],
+   "flags": [
+    "mechanism_only",
+    "heterogeneous"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism-vs-benefit note: even direct neurofeedback of neural signals rarely improves task performance, so imaging markers alone are not a benefit claim."
+  },
+  {
+   "pmid": "34085876",
+   "doi": "10.1080/21622965.2021.1920943",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Applied Neuropsychology: Child",
+   "title": "Efficacy of cogmed working memory training program in improving working memory in school-age children with and without neurological insults or disorders: A meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adolescents"
+   ],
+   "k": 11,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "11 Cogmed studies in school-age children: medium near-transfer effects on verbal and visuospatial working memory post-intervention"
+    },
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Verbal working-memory gain persisted at 3-6 months; visuospatial gain did not"
+    },
+    {
+     "domain": "academic",
+     "transfer": "far",
+     "measure": "narrative",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "No generalization to attention, executive function or academic achievement"
+    }
+   ],
+   "findings": [
+    "Cogmed improved trained working-memory tasks in children",
+    "No far transfer to attention, executive function or academics"
+   ],
+   "limitations": [
+    "One commercial program",
+    "Published and unpublished data mixed"
+   ],
+   "flags": [
+    "commercial_program",
+    "near_transfer_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the child/academic boundary: even in children, working-memory training gains stayed near and did not reach academic outcomes."
+  },
+  {
+   "pmid": "22841936",
+   "doi": "10.1016/j.arr.2012.07.003",
+   "doi_status": "verified",
+   "year": 2013,
+   "journal": "Ageing Research Reviews",
+   "title": "Cognitive interventions in healthy older adults and people with mild cognitive impairment: a systematic review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "mci"
+   ],
+   "k": 35,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "35 studies (27 RCTs, 8 clinical): cognitive training improved memory, executive function, processing speed, attention and fluid intelligence"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Whether effects generalize to everyday-life activities remained unresolved; mean CONSORT adherence was only 44%"
+    }
+   ],
+   "findings": [
+    "Cognitive interventions improved several objective cognitive domains",
+    "Everyday-life generalization remained unresolved with low reporting quality"
+   ],
+   "limitations": [
+    "Methodological quality averaged 44% of CONSORT items",
+    "Heterogeneous intervention content"
+   ],
+   "flags": [
+    "everyday_unresolved",
+    "low_quality"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-everyday-function boundary: even where objective cognitive gains appeared, daily-life generalization was unresolved and study quality low."
+  },
+  {
+   "pmid": "30707947",
+   "doi": "10.1016/j.arr.2019.01.006",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Ageing Research Reviews",
+   "title": "A systematic literature review and meta-analysis of real-world interventions for cognitive ageing in healthy older adults",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 43,
+   "n": 5060,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "mean_difference",
+     "value": 0.43,
+     "ci_low": -0.0,
+     "ci_high": 0.86,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "43 RCTs (2826 intervention, 2234 controls): TMT-A improved marginally (M=0.43, 95% CI -0.00 to 0.86) and verbal fluency (M=0.31, 0.02-0.61)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Cognitive activity interventions alone showed no significant improvements versus all controls; physical-activity interventions were more consistently associated with gains"
+    }
+   ],
+   "findings": [
+    "Cognitive-only real-world activities did not improve cognition versus controls",
+    "Physical activity showed more consistent benefits; effects are group-level"
+   ],
+   "limitations": [
+    "Heterogeneous community interventions",
+    "Most outcomes only marginal at p=0.05"
+   ],
+   "flags": [
+    "group_level_context",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the Settings clock note: intervention format matters at group level, but these heterogeneous community results are not a personal dose prescription."
+  },
+  {
+   "pmid": "32266520",
+   "doi": "10.1007/s11065-020-09434-8",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Neuropsychology Review",
+   "title": "Cognition-Oriented Treatments for Older Adults: a Systematic Overview of Systematic Reviews",
+   "modality": "multi_intervention",
+   "design": "umbrella",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "mci",
+    "dementia"
+   ],
+   "k": 46,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "mean Hedges g",
+     "value": 0.32,
+     "ci_low": 0.13,
+     "ci_high": 0.64,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Overview of 46 meta-analyses: mean cognitive effect was small for cognitive training in healthy older adults (g=0.32, range 0.13-0.64), MCI (0.40) and dementia (0.38)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "AMSTAR_quality",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "52% of reviews rated critically low and 28% low on AMSTAR; clinical value of effects remains unclear due to scarce high-quality evidence and heterogeneity"
+    }
+   ],
+   "findings": [
+    "Small pooled cognitive effects across treatment types and populations",
+    "Clinical value remains unclear; higher-quality reviews tended toward larger effects"
+   ],
+   "limitations": [
+    "Overview of reviews inherits primary-study heterogeneity",
+    "Non-cognitive outcomes sparsely reported"
+   ],
+   "flags": [
+    "umbrella",
+    "clinical_value_unclear"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the clinical-value claim boundary: even an umbrella review finds only small cognitive effects with unclear real-world value, so the app makes no clinical-benefit claim."
+  },
+  {
+   "pmid": "37486487",
+   "doi": "10.1007/978-3-031-31982-2_14",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Advances in Experimental Medicine and Biology",
+   "title": "Cognitive Neurorehabilitation in Epilepsy Patients via Virtual Reality Environments: Systematic Review",
+   "modality": "multimodal",
+   "design": "sr",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 14,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "14 studies (6 pooled) of VR cognitive rehabilitation in epilepsy reported benefits for visuospatial memory, attention and processing speed despite heterogeneity"
+    },
+    {
+     "domain": "adverse_events",
+     "transfer": "na",
+     "measure": "safety_context",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "not_reported",
+     "note": "Visual-environment interventions were studied deliberately in epilepsy samples, reinforcing that visual stimulus exposure needs clinical caution"
+    }
+   ],
+   "findings": [
+    "Visual virtual environments were used cautiously in epilepsy rehabilitation",
+    "Mechanisms and safe protocols remain under investigation"
+   ],
+   "limitations": [
+    "Small heterogeneous evidence base",
+    "Clinical epilepsy population, not healthy consumers"
+   ],
+   "flags": [
+    "clinical_specific",
+    "safety_context"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for safety onboarding: visual stimuli are an active consideration in epilepsy care, supporting the photosensitivity screen and static no-flashing design."
+  },
+  {
+   "pmid": "34101783",
+   "doi": "10.14283/jpad.2021.11",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "The Journal of Prevention of Alzheimer's Disease",
+   "title": "Current State of Self-Administered Brief Computerized Cognitive Assessments for Detection of Cognitive Disorders in Older Adults: A Systematic Review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "mci",
+    "dementia"
+   ],
+   "k": 17,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "psychometric_review",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "17 studies of 10 brief self-administered computerized cognitive tools: substantial variability in validation samples and reliability/validity estimates"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "feasibility",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only two measures evaluated feasibility and usability in intended clinical settings; important rigor gaps remain"
+    }
+   ],
+   "findings": [
+    "Self-administered cognitive tools vary widely in psychometric rigor",
+    "Few are validated for real-world clinical use"
+   ],
+   "limitations": [
+    "Diagnostic/screening context, not consumer wellness",
+    "Review of tool validation, not training outcomes"
+   ],
+   "flags": [
+    "diagnostic_context",
+    "validation_gaps"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-diagnostic boundary: validated self-administered screening tools themselves show variable rigor, so Noesis makes no detection, screening or diagnosis claim."
+  },
+  {
+   "pmid": "35607814",
+   "doi": "10.1002/gps.5728",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "International Journal of Geriatric Psychiatry",
+   "title": "Neuropsychological approach to subjective cognitive complaints in cognitively unimpaired older people: A systematic review",
+   "modality": "multi_intervention",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 7,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "7 RCTs (11 interventions) for subjective cognitive complaints: cognitive stimulation alone was not effective"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Multicomponent programs combining stimulation with psychoeducation, physical exercise and therapist-led group sessions were effective"
+    }
+   ],
+   "findings": [
+    "Single-component cognitive stimulation did not reduce subjective complaints",
+    "Multicomponent programs did, but cannot isolate the cognitive component"
+   ],
+   "limitations": [
+    "Only 7 RCTs",
+    "Heterogeneous multicomponent programs"
+   ],
+   "flags": [
+    "component_specific",
+    "single_component_null"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-general-gain boundary: isolated cognitive stimulation showed no benefit, so a single-component consumer game makes no general cognitive claim."
+  },
+  {
+   "pmid": "31800322",
+   "doi": "10.1089/g4h.2019.0016",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Games for Health Journal",
+   "title": "Effects of Exergaming on Balance of Healthy Older Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 16,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "gait_balance",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.36,
+     "ci_low": 0.26,
+     "ci_high": 1.3,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "16 RCTs of exergaming in healthy older adults: moderate gains in dynamic balance (g=0.36) and perceived balance (g=0.31), larger on chair-stand and balance batteries"
+    },
+    {
+     "domain": "gait_balance",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": -0.31,
+     "ci_high": 0.76,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No significant effect on static or proactive balance; protocols averaged 2-3 40-minute movement sessions weekly for 8 weeks"
+    }
+   ],
+   "findings": [
+    "Balance benefits came from movement-based exergame protocols",
+    "No static-balance effect; screen-only cognitive tasks were not the intervention"
+   ],
+   "limitations": [
+    "Physical movement was the active ingredient",
+    "Healthy older adults, supplementary to traditional exercise"
+   ],
+   "flags": [
+    "motor_intervention",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-motor-benefit boundary: balance gains required movement-based exergaming, so a static screen-based app claims no gait or balance benefit."
+  },
+  {
+   "pmid": "28442405",
+   "doi": "10.1016/j.neubiorev.2017.04.011",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Neuroscience & Biobehavioral Reviews",
+   "title": "The effect of active video games on cognitive functioning in clinical and non-clinical populations: A meta-analysis of randomized controlled trials",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "clinical_symptoms"
+   ],
+   "k": 17,
+   "n": 926,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.436,
+     "ci_low": 0.18,
+     "ci_high": 0.69,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "17 RCTs (n=926): exergames improved global cognition (g=0.436, 95% CI 0.18-0.69) in healthy older adults and clinical populations"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "domain_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Domain benefits in executive functions, attentional processing and visuospatial skills; effects persisted versus physical-activity controls"
+    }
+   ],
+   "findings": [
+    "Cognition gains came from physically-active game protocols",
+    "Screen-only cognitive tasks were not the active ingredient"
+   ],
+   "limitations": [
+    "Physical activity confounded with cognitive demand",
+    "Heterogeneous clinical and non-clinical samples"
+   ],
+   "flags": [
+    "motor_intervention",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-motor-benefit boundary: cognitive gains were observed for physically active games, so a static screen-based app makes no broad cognitive or motor claim."
+  },
+  {
+   "pmid": "30030318",
+   "doi": "10.1136/bmjopen-2018-021610",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "BMJ Open",
+   "title": "Interventions for subjective cognitive decline: systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults",
+    "mci"
+   ],
+   "k": 20,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.13,
+     "ci_low": 0.01,
+     "ci_high": 0.25,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "20 RCTs in subjective cognitive decline (16 pooled): cognitive training gave a small objective gain (g=0.13)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "far",
+     "measure": "Hedges g",
+     "value": 0.02,
+     "ci_low": -0.19,
+     "ci_high": 0.22,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Effect was null against active controls (g=0.02) and on global cognitive measures (g=0.06); only 7 of 20 studies high quality"
+    }
+   ],
+   "findings": [
+    "Cognitive-training gains were small and vanished against active controls",
+    "Clinical utility of small domain-specific gains was questioned"
+   ],
+   "limitations": [
+    "Subjective cognitive decline population",
+    "Only 7 high-quality trials"
+   ],
+   "flags": [
+    "active_control_null",
+    "clinical_value_unclear"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-clinical-benefit boundary: even pooled objective gains were null under active controls and on global measures, so the app makes no clinical claim."
+  },
+  {
+   "pmid": "25838501",
+   "doi": "10.1136/bmjopen-2014-005247",
+   "doi_status": "verified",
+   "year": 2015,
+   "journal": "BMJ Open",
+   "title": "Do cognitive interventions improve general cognition in dementia? A meta-analysis and meta-regression",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "dementia",
+    "mci",
+    "older_adults"
+   ],
+   "k": 33,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.51,
+     "ci_low": 0.35,
+     "ci_high": 0.66,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "33 studies: cognitive stimulation improved MMSE vs non-active controls (g=0.51, 95% CI 0.35-0.66) and active controls (g=0.35)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "No evidence that cognitive training or mixed training-plus-stimulation improved general cognition; ADAS-Cog gains (g=-0.26) were generally not clinically significant"
+    }
+   ],
+   "findings": [
+    "Cognitive training did not improve general cognition in dementia",
+    "Cognitive-stimulation benefits on ADAS-Cog were generally not clinically significant",
+    "95% prediction intervals suggested CS may not benefit ADAS-Cog in all clinical settings"
+   ],
+   "limitations": [
+    "Dementia population",
+    "Difficulties with blinding and adequate placebo controls",
+    "Only 2/9 ADAS-Cog studies reached the minimum clinically important difference"
+   ],
+   "flags": [
+    "active_control_null",
+    "clinical_value_unclear",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-dementia-prevention and no-clinical-benefit boundaries: even in dementia, cognitive training did not improve general cognition and stimulation gains were rarely clinically significant, so the app makes no dementia or clinical claim."
+  },
+  {
+   "pmid": "28092015",
+   "doi": "10.1007/s11065-016-9338-9",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Neuropsychology Review",
+   "title": "Enhancing Cognitive Functioning in Healthy Older Adults: a Systematic Review of the Clinical Significance of Commercially Available Computerized Cognitive Training in Preventing Cognitive Decline",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 26,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "evidence_level",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "18 commercial programs identified; only 7 investigated in 26 studies, just 2 Level I, 3 Level II and 2 Level III evidence"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "study_quality",
+     "value": 7.05,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Average PEDro score 7.05 for the evaluated studies; authors caution about selective reporting bias and do not claim uniform clinical validation"
+    }
+   ],
+   "findings": [
+    "Only 7 of 18 commercial brain-training programs had any clinical studies",
+    "Just 2 programs had Level I evidence and the authors cautioned about selective reporting bias",
+    "The review concluded at least some commercial programs may assist healthy brain ageing, not all"
+   ],
+   "limitations": [
+    "Commercial-program evidence base is thin and uneven",
+    "Selective reporting bias cannot be excluded"
+   ],
+   "flags": [
+    "commercial_validation",
+    "domain_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-general-claim boundary: most commercial brain-training programs lack clinical validation, so a static screen-based app makes no claim to validated or general cognitive benefit."
+  },
+  {
+   "pmid": "40371570",
+   "doi": "10.1089/brain.2024.0084",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Brain Connectivity",
+   "title": "The Lack of Neurofeedback Training Regulation Guidance and Process Evaluation May be a Source of Controversy in Post-Traumatic Stress Disorder-Neurofeedback Research: A Systematic Review and Statistical Analysis",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 31,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "near",
+     "measure": "process_eval_rate",
+     "value": 0.13,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "31 studies: only 13% evaluated neurofeedback effectiveness methods such as signal classification and process monitoring"
+    },
+    {
+     "domain": "neural",
+     "transfer": "near",
+     "measure": "sample_size",
+     "value": 17.4,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Mean sample size 17.4 for EEG-NF and 14.6 for fMRI-NF studies; most lacked explicit modulation guidance and rigorous process monitoring"
+    }
+   ],
+   "findings": [
+    "Only 13% of included neurofeedback studies evaluated effectiveness methods",
+    "Most studies lacked explicit modulation guidance and process monitoring",
+    "Small samples and traditional statistics limited mechanistic interpretability"
+   ],
+   "limitations": [
+    "PTSD-specific neurofeedback literature",
+    "Methodological review rather than an efficacy meta-analysis"
+   ],
+   "flags": [
+    "methodology_caution",
+    "small_samples"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the neurofeedback boundary: the research base itself lacks consistent protocol guidance and process evaluation, so the app makes no neural-feedback or treatment claim."
+  },
+  {
+   "pmid": "33631438",
+   "doi": "10.1016/j.jad.2021.02.009",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Journal of Affective Disorders",
+   "title": "The Efficacy of Cognitive Remediation in Depression: A Systematic Literature Review and Meta-Analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 8,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.44,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "8 controlled trials in adults with depression: cognitive remediation improved global cognition (g=0.44) and several domains, but not visuospatial memory or verbal fluency"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "limitation",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Authors explicitly noted a lack of indicators of everyday functioning; results limited by few studies and heterogeneous measures"
+    }
+   ],
+   "findings": [
+    "Cognitive remediation improved global cognition and selected domains in depression",
+    "No significant gains for visuospatial memory or verbal fluency",
+    "The literature lacked indicators of everyday functioning"
+   ],
+   "limitations": [
+    "Only 8 studies",
+    "Heterogeneous cognitive measures",
+    "No everyday-function indicators"
+   ],
+   "flags": [
+    "domain_specific",
+    "everyday_function_unmeasured"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-everyday-function boundary: even a positive clinical meta-analysis explicitly lacked everyday-function indicators, so the app makes no everyday-function claim."
+  },
+  {
+   "pmid": "25716351",
+   "doi": "10.1177/1534735415572886",
+   "doi_status": "verified",
+   "year": 2015,
+   "journal": "Integrative Cancer Therapies",
+   "title": "A Systematic Review of the Safety and Effect of Neurofeedback on Fatigue and Cognition",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 17,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive",
+    "none"
+   ],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "near",
+     "measure": "study_quality",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "27 studies appraised, 17 included; only 2 rated high quality, most poor-to-moderate"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "far",
+     "measure": "evidence_sufficiency",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Authors concluded insufficient evidence that neurofeedback is an effective therapy for fatigue or cognitive impairment in cancer survivors; only 3 studies reported side effects"
+    }
+   ],
+   "findings": [
+    "Insufficient evidence that neurofeedback is an effective therapy for fatigue or cognitive impairment",
+    "Only 2 of 17 included studies were high quality",
+    "Neurofeedback was well tolerated in the small literature, but evidence remains preliminary"
+   ],
+   "limitations": [
+    "Cancer-survivor and mixed clinical populations",
+    "Poor-to-moderate study quality",
+    "Small evidence base"
+   ],
+   "flags": [
+    "methodology_caution",
+    "insufficient_evidence"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the neurofeedback boundary: a systematic review found insufficient evidence that neurofeedback is an effective therapy even in clinical populations, so the app makes no neurofeedback-therapy claim."
+  },
+  {
+   "pmid": "39269887",
+   "doi": "10.1089/g4h.2023.0106",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "Games for Health Journal",
+   "title": "Effectiveness of Serious Games in Evaluating Cognitive Status of the Elderly: A Systematic Review and Meta-Analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "mci"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "correlation",
+     "value": 0.604,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Serious-game scores correlated moderately with paper-and-pencil tests: MMSE r=0.604, ACE-R r=0.682, MoCA r=0.682"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "subtest_correlation",
+     "value": 0.036,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Correlations for individual cognitive aspects were all <0.6 (abstraction as low as 0.036); authors call for games better aligned to clinical tests"
+    }
+   ],
+   "findings": [
+    "Serious-game scores correlated only moderately with MMSE, ACE-R and MoCA",
+    "Cognitive-subtest correlations were all below 0.6",
+    "Authors called for more development before games align with cognitive tests"
+   ],
+   "limitations": [
+    "Moderate correlations fall short of diagnostic agreement",
+    "Heterogeneous games and clinical tests"
+   ],
+   "flags": [
+    "assessment_validity",
+    "diagnostic_boundary"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-diagnostic-claim boundary: serious games only moderately track clinical screening tests and subtest agreement is weaker, so the app is not a validated screening or diagnostic tool."
+  },
+  {
+   "pmid": "24163706",
+   "doi": "10.3238/arztebl.2013.0643",
+   "doi_status": "verified",
+   "year": 2013,
+   "journal": "Deutsches Arzteblatt International",
+   "title": "The efficacy of cognitive training programs in children and adolescents: a meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adolescents"
+   ],
+   "k": 22,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "SD",
+     "value": 0.18,
+     "ci_low": -0.11,
+     "ci_high": 0.47,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "22 studies (17 RCTs): attention effects were small (SD 0.18, 95% CI -0.11 to 0.47) and executive-function effects small (SD 0.17)"
+    },
+    {
+     "domain": "behaviour",
+     "transfer": "far",
+     "measure": "SD",
+     "value": 0.58,
+     "ci_low": 0.31,
+     "ci_high": 0.85,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Largest effect was behavior/psychopathology (SD 0.58) but derived mainly from studies lacking active controls; authors concluded specific effects were weak overall"
+    }
+   ],
+   "findings": [
+    "Specific cognitive-training effects in children were weak overall",
+    "Attention and executive-function effects were small and imprecise",
+    "Behavioral gains came mainly from studies without active controls"
+   ],
+   "limitations": [
+    "More than 90 different test techniques across 22 studies",
+    "Behavior effects largely from uncontrolled studies",
+    "Marked heterogeneity in memory results"
+   ],
+   "flags": [
+    "active_control_null",
+    "domain_specific",
+    "child_population"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the child-development boundary: child cognitive-training effects were weak and nonspecific and the largest behavioral gains lacked active controls, so the app makes no child-development or academic claim."
+  },
+  {
+   "pmid": "35399365",
+   "doi": "10.3389/fnhum.2022.838968",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Frontiers in Human Neuroscience",
+   "title": "The Effects of Combined Cognitive-Physical Interventions on Cognitive Functioning in Healthy Older Adults: A Systematic Review and Multilevel Meta-Analysis",
+   "modality": "multimodal",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 50,
+   "n": 6164,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "standardized_difference",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "50 studies, 6164 older adults: combined training gave only a small advantage over cognitive training alone on executive functions"
+    },
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "standardized_difference",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Combined and cognitive-only training achieved similar effects on memory, attention, language, processing speed and global cognition"
+    }
+   ],
+   "findings": [
+    "Combined training showed no additive memory or global-cognition benefit over cognitive training alone",
+    "Only a small executive-function advantage favored combined training",
+    "Simultaneous and interactive protocols produced the largest gains, but social context also mattered"
+   ],
+   "limitations": [
+    "Healthy older-adult sample",
+    "Heterogeneous interventions and comparators"
+   ],
+   "flags": [
+    "comparator_boundary",
+    "multimodal_no_additivity"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the combined-training boundary: even a 50-study meta-analysis found no additive memory or global-cognition benefit from combining physical and cognitive training, so the app makes no extra-benefit claim."
+  },
+  {
+   "pmid": "24168522",
+   "doi": "10.1111/jcpp.12143",
+   "doi_status": "verified",
+   "year": 2014,
+   "journal": "Journal of Child Psychology and Psychiatry",
+   "title": "Does EEG-neurofeedback improve neurocognitive functioning in children with attention-deficit/hyperactivity disorder? A systematic review and a double-blind placebo-controlled study",
+   "modality": "neurofeedback",
+   "design": "rct",
+   "populations": [
+    "children",
+    "adhd"
+   ],
+   "k": 1,
+   "n": 41,
+   "comparators": [
+    "placebo"
+   ],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "near",
+     "measure": "neurocognitive_null",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "high",
+     "note": "Double-blind placebo-controlled RCT: 41 children with ADHD, 30 neurofeedback sessions; no significant treatment effect on attention, executive function, working memory or time processing"
+    },
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "near",
+     "measure": "systematic_review",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "moderate",
+     "note": "Accompanying systematic review also found no systematic beneficial effect of EEG-neurofeedback on neurocognitive functioning"
+    }
+   ],
+   "findings": [
+    "No significant neurocognitive benefit from EEG-neurofeedback versus placebo neurofeedback",
+    "Accompanying systematic review found no systematic beneficial effect",
+    "Authors concluded literature fails to support neurofeedback benefit on neurocognition in ADHD"
+   ],
+   "limitations": [
+    "Small sample (41 children)",
+    "Possible small-sample and study limitations acknowledged by authors"
+   ],
+   "flags": [
+    "placebo_controlled",
+    "null_result",
+    "blinded"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism section and no-neural-feedback-benefit boundary: a double-blind placebo-controlled trial found no neurocognitive gain from neurofeedback, reinforcing that neural-feedback signals are not evidence of broader benefit."
+  },
+  {
+   "pmid": "37259962",
+   "doi": "10.1002/gps.5923",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "International Journal of Geriatric Psychiatry",
+   "title": "A systematic review on prognostic factors and models for changes in quality of life and depressive symptoms after multi-domain cognitive training in healthy older adults: Who benefits?",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 6,
+   "n": null,
+   "comparators": [
+    "none"
+   ],
+   "outcomes": [
+    {
+     "domain": "quality_of_life",
+     "transfer": "far",
+     "measure": "prognostic_factors",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "12,916 records screened, only 6 included: sociodemographics, cognitive reserve, baseline level and change examined as prognostic factors"
+    },
+    {
+     "domain": "depression",
+     "transfer": "far",
+     "measure": "evidence_sufficiency",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Data too rare and heterogeneous to draw clear conclusions or run meta-analyses; authors call for research to enable tailored interventions"
+    }
+   ],
+   "findings": [
+    "Only 6 of 12,916 studies addressed prognostic factors for training response",
+    "Data were too rare and heterogeneous for clear conclusions or meta-analysis",
+    "No validated profile exists for predicting who benefits from training"
+   ],
+   "limitations": [
+    "Very small evidence base",
+    "Heterogeneous measures and interventions"
+   ],
+   "flags": [
+    "prognostic_uncertainty",
+    "baseline_boundary"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the baseline-profile boundary: the prognostic literature is too sparse and heterogeneous to predict who benefits from training, so the app makes no validated baseline-profile or assignment claim."
+  },
+  {
+   "pmid": "35842538",
+   "doi": "10.1007/s00426-022-01706-7",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Psychological Research",
+   "title": "Potential of binaural beats intervention for improving memory and attention: insights from meta-analysis and systematic review",
+   "modality": "ave",
+   "design": "sr_ma",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": 15,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.4,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "15 studies, 31 effect sizes: binaural beats gave a medium overall effect on memory and attention (g=0.40)"
+    },
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "domain_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Systematic review found conflicting results, especially theta and beta effects on memory and attention; authors call for robust designs"
+    }
+   ],
+   "findings": [
+    "Pooled effect was medium (g=0.40) but based on few studies",
+    "Systematic review found conflicting, parameter-dependent results for theta and beta",
+    "Authors called for robust study designs before drawing strong conclusions"
+   ],
+   "limitations": [
+    "Mixed cognitive results",
+    "Parameter-dependent (beat frequency)",
+    "Small evidence base"
+   ],
+   "flags": [
+    "mixed_evidence",
+    "parameter_dependent"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-auditory-entrainment boundary: binaural-beat cognitive evidence is mixed and parameter-dependent, and the app uses no binaural beats or entrainment, so it makes no related claim."
+  },
+  {
+   "pmid": "29921507",
+   "doi": "10.1016/j.jamda.2018.05.010",
+   "doi_status": "verified",
+   "year": 2018,
+   "journal": "Journal of the American Medical Directors Association",
+   "title": "Comparison of Computerized and Paper-and-Pencil Memory Tests in Detection of Mild Cognitive Impairment and Dementia: A Systematic Review and Meta-analysis of Diagnostic Studies",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "mci",
+    "dementia",
+    "older_adults"
+   ],
+   "k": 58,
+   "n": 18450,
+   "comparators": [
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "verbal_memory",
+     "transfer": "near",
+     "measure": "sensitivity/specificity",
+     "value": 0.89,
+     "ci_low": 0.69,
+     "ci_high": 0.97,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "58 diagnostic studies, n=18450: computerized verbal memory tests for MCI had sensitivity 0.89 (95% CI 0.69-0.97) and specificity 0.82, comparable to paper-and-pencil (0.86/0.82)"
+    },
+    {
+     "domain": "visuospatial_memory",
+     "transfer": "near",
+     "measure": "specificity",
+     "value": 0.68,
+     "ci_low": 0.51,
+     "ci_high": 0.81,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "Visual computerized memory tests had sensitivity 0.79/specificity 0.80; paper-and-pencil specificity was 0.68 with wide CI (0.51-0.81)"
+    }
+   ],
+   "findings": [
+    "Even validated computerized memory tests reach only ~0.8-0.9 sensitivity/specificity with wide confidence intervals",
+    "Computerized and paper-and-pencil tests performed comparably",
+    "Diagnostic use required formal studies against a standard criterion"
+   ],
+   "limitations": [
+    "Diagnostic-accuracy estimates have wide confidence intervals",
+    "MCI/dementia clinical populations"
+   ],
+   "flags": [
+    "diagnostic_boundary",
+    "screening_validity"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-diagnostic-claim boundary: even validated computerized memory tests need formal diagnostic studies and show only moderate accuracy with wide intervals, so the app is not a validated screening or diagnostic tool."
+  },
+  {
+   "pmid": "41171624",
+   "doi": "10.2196/78686",
+   "doi_status": "verified",
+   "year": 2025,
+   "journal": "JMIR Aging",
+   "title": "Effectiveness of mHealth-Based Gamified Interventions on Physical Activity in Older Adults: Systematic Review",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "older_adults"
+   ],
+   "k": 8,
+   "n": 1454,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "physical_activity",
+     "transfer": "near",
+     "measure": "behavior_change",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "8 trials (n=1454): gamified mHealth interventions increased daily step counts and moderate-to-vigorous physical activity; goal setting and rewards were the most common components"
+    },
+    {
+     "domain": "physical_activity",
+     "transfer": "far",
+     "measure": "durability",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Small samples, heterogeneous designs and lack of long-term follow-up limited generalizability; authors call for long-term sustainability evidence"
+    }
+   ],
+   "findings": [
+    "Gamification increased physical-activity behavior in the near term",
+    "Goal setting and rewards were the most common components",
+    "No long-term follow-up and small samples limited durability conclusions"
+   ],
+   "limitations": [
+    "Small samples",
+    "Heterogeneous designs",
+    "No long-term follow-up"
+   ],
+   "flags": [
+    "engagement_boundary",
+    "short_term_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the Motivation-mode boundary: gamification supports near-term behavior engagement but lacks durable long-term evidence, consistent with the app framing bonuses as cosmetic engagement aids that never change cognitive scores."
+  },
+  {
+   "pmid": "27613718",
+   "doi": "10.1007/s11065-016-9329-x",
+   "doi_status": "verified",
+   "year": 2016,
+   "journal": "Neuropsychology Review",
+   "title": "Strategy-Based Cognitive Training for Improving Executive Functions in Older Adults: a Systematic Review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 13,
+   "n": 4120,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.3,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "13 studies, n=4120: strategy-based training improved executive functions in 11/13 trials, generally moderate effect sizes (Hedges g > 0.3)"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "evidence_sparsity",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Far transfer and everyday-functioning evidence was sparse; authors caution clinical utility (delay/prevent dementia) understudied and no meta-analysis possible"
+    }
+   ],
+   "findings": [
+    "Strategy-based training improved the targeted executive functions in most trials",
+    "Some evidence of sustained benefits but far transfer was sparsely studied",
+    "Everyday-functioning and dementia-delay utility remained unestablished"
+   ],
+   "limitations": [
+    "Heterogeneous designs and programs",
+    "No statistical meta-analysis",
+    "Few far-transfer trials"
+   ],
+   "flags": [
+    "domain_specific",
+    "near_transfer",
+    "far_transfer_unresolved"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the near-transfer/task-specific claim: strategy-based training reliably improved trained executive functions, while far transfer and everyday function remained sparsely studied — consistent with reporting blocks separately and making no intelligence claim."
+  },
+  {
+   "pmid": "28086133",
+   "doi": "10.1016/j.cpr.2016.12.003",
+   "doi_status": "verified",
+   "year": 2017,
+   "journal": "Clinical Psychology Review",
+   "title": "Autobiographical episodic memory-based training for the treatment of mood, anxiety and stress-related disorders: A systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 15,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "depression",
+     "transfer": "near",
+     "measure": "Cohen d",
+     "value": 0.32,
+     "ci_low": -0.18,
+     "ci_high": 1.91,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "15 controlled studies: autobiographical memory training showed promising depression effects (d=0.32) but effect sizes varied widely from -0.18 to 1.91 across protocols"
+    },
+    {
+     "domain": "anxiety",
+     "transfer": "near",
+     "measure": "evidence_sparsity",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Too few studies to draw firm conclusions for anxiety and stress-related disorders; GRADE used to judge evidence quality"
+    }
+   ],
+   "findings": [
+    "Depression effects were small and highly variable across training protocols",
+    "Anxiety and stress evidence too sparse for conclusions",
+    "These are targeted clinical interventions, not general brain-training products"
+   ],
+   "limitations": [
+    "Very heterogeneous protocols",
+    "Few studies for anxiety/stress",
+    "Clinical-diagnosis samples"
+   ],
+   "flags": [
+    "clinical_intervention",
+    "variable_effects",
+    "mood_boundary"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: even targeted clinical memory training for depression had small, highly variable effects and sparse anxiety evidence, so the app makes no mood-disorder treatment claim."
+  },
+  {
+   "pmid": "35918712",
+   "doi": "10.1186/s13643-022-02032-0",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Systematic Reviews",
+   "title": "Efficacy of cognitive remediation on activities of daily living in individuals with mild cognitive impairment or early-stage dementia: a systematic review and meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "mci",
+    "dementia",
+    "older_adults"
+   ],
+   "k": 13,
+   "n": 1414,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "SMD",
+     "value": 0.17,
+     "ci_low": 0.03,
+     "ci_high": 0.31,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "13 studies, n=1414 (11 pooled): cognitive remediation gave a small immediate improvement in instrumental activities of daily living (SMD 0.17, 95% CI 0.03-0.31)"
+    },
+    {
+     "domain": "daily_function",
+     "transfer": "far",
+     "measure": "durability",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Insufficient evidence of any lasting effect on activities of daily living; individualized short interventions (~10 hours) appeared beneficial"
+    }
+   ],
+   "findings": [
+    "Only a small immediate ADL benefit from cognitive remediation",
+    "Insufficient evidence of any lasting ADL effect",
+    "Effect found in clinical MCI/early-dementia populations, not healthy adults"
+   ],
+   "limitations": [
+    "Small effect size",
+    "No evidence of durability",
+    "Clinical MCI/dementia samples"
+   ],
+   "flags": [
+    "everyday_function_boundary",
+    "durability_unresolved",
+    "small_effect"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-everyday-function boundary: even targeted clinical remediation gave only a small immediate ADL gain with no lasting effect, so the app makes no everyday-function claim."
+  },
+  {
+   "pmid": "35360168",
+   "doi": "10.3389/fnins.2022.821136",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Frontiers in Neuroscience",
+   "title": "Is There Evidence for the Specificity of Closed-Loop Brain Training in the Treatment of Internalizing Disorders? A Systematic Review",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 4,
+   "n": 152,
+   "comparators": [
+    "sham"
+   ],
+   "outcomes": [
+    {
+     "domain": "neural",
+     "transfer": "near",
+     "measure": "effect_ci",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "4 randomized double-blind sham-controlled trials (n=152): 3 had small-moderate point estimates favoring genuine NFB but all 95% CIs spanned the null"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "near",
+     "measure": "synthesis_feasibility",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Heterogeneity and tiny evidence base precluded quantitative synthesis; specificity of EEG-neurofeedback remained unestablished"
+    }
+   ],
+   "findings": [
+    "Only 4 eligible double-blind sham-controlled trials (n=152)",
+    "All effect confidence intervals spanned the null",
+    "Evidence too limited and heterogeneous for quantitative synthesis or specificity conclusions"
+   ],
+   "limitations": [
+    "Very small evidence base",
+    "Wide, null-spanning confidence intervals",
+    "Restricted to PTSD and OCD"
+   ],
+   "flags": [
+    "sham_controlled",
+    "null_spanning_ci",
+    "methodology_caution"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the neurofeedback boundary: even sham-controlled trials of closed-loop brain training show null-spanning confidence intervals and no synthesizable specificity, so the app makes no neurofeedback-treatment or specificity claim."
   }
  ]
 }

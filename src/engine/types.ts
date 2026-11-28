@@ -10,6 +10,9 @@ export const MECHANIC_IDS = [
   "prospective",
   "paired",
   "change",
+  "search",
+  "symbol",
+  "digit",
 ] as const;
 
 export type MechanicId = (typeof MECHANIC_IDS)[number];
@@ -337,6 +340,48 @@ export interface SpatialState {
   completed: boolean;
 }
 
+export interface DigitConfig {
+  trials: number;
+  startSpan: number;
+  showMs: number;
+  gapMs: number;
+  feedbackMs: number;
+  recallLimitMs: number;
+}
+
+export interface DigitTrial {
+  sequence: number[];
+  span: number;
+  direction: "forward" | "backward";
+}
+
+export interface DigitResponse {
+  trial: number;
+  span: number;
+  direction: "forward" | "backward";
+  selected: number[];
+  correct: boolean;
+  timedOut: boolean;
+}
+
+export interface DigitState {
+  mechanic: "digit";
+  seed: number;
+  rng: number;
+  tick: number;
+  config: DigitConfig;
+  trials: DigitTrial[];
+  index: number;
+  span: number;
+  phase: "show" | "gap" | "recall" | "feedback" | "complete";
+  phaseElapsed: number;
+  phaseDuration: number;
+  showIndex: number;
+  selected: number[];
+  responses: DigitResponse[];
+  completed: boolean;
+}
+
 export interface RotationConfig {
   trials: number;
   mirrorRate: number;
@@ -458,6 +503,88 @@ export interface PairedState {
   completed: boolean;
 }
 
+export interface SymbolConfig {
+  trials: number;
+  timeLimitMs: number;
+  feedbackMs: number;
+}
+
+export interface SymbolTrial {
+  shape: string;
+  correctDigit: number;
+}
+
+export interface SymbolResponse {
+  trial: number;
+  shape: string;
+  selected: number | null;
+  correctDigit: number;
+  correct: boolean;
+  reactionMs: number | null;
+  timedOut: boolean;
+  secondHalf: boolean;
+}
+
+export interface SymbolState {
+  mechanic: "symbol";
+  seed: number;
+  rng: number;
+  tick: number;
+  config: SymbolConfig;
+  trials: SymbolTrial[];
+  index: number;
+  phase: "question" | "feedback" | "complete";
+  phaseElapsed: number;
+  phaseDuration: number;
+  itemStartTick: number;
+  selected: number | null;
+  responses: SymbolResponse[];
+  completed: boolean;
+}
+
+export interface SearchConfig {
+  trials: number;
+  timeLimitMs: number;
+  feedbackMs: number;
+  smallSetSize: number;
+  largeSetSize: number;
+}
+
+export interface SearchTrial {
+  cells: string[];
+  targetIndex: number;
+  setSize: number;
+  large: boolean;
+}
+
+export interface SearchResponse {
+  trial: number;
+  setSize: number;
+  large: boolean;
+  selected: number | null;
+  targetIndex: number;
+  correct: boolean;
+  reactionMs: number | null;
+  timedOut: boolean;
+}
+
+export interface SearchState {
+  mechanic: "search";
+  seed: number;
+  rng: number;
+  tick: number;
+  config: SearchConfig;
+  trials: SearchTrial[];
+  index: number;
+  phase: "question" | "feedback" | "complete";
+  phaseElapsed: number;
+  phaseDuration: number;
+  itemStartTick: number;
+  selected: number | null;
+  responses: SearchResponse[];
+  completed: boolean;
+}
+
 export interface ChangeConfig {
   trials: number;
   setSize: number;
@@ -526,10 +653,13 @@ export type MechanicState =
   | SwitchingState
   | FlankerState
   | SpatialState
+  | DigitState
   | RotationState
   | ProspectiveState
   | PairedState
-  | ChangeState;
+  | ChangeState
+  | SearchState
+  | SymbolState;
 
 export type MechanicAction =
   | { type: "respond" }

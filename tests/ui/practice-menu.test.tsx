@@ -114,6 +114,36 @@ function spatialRecord(
   };
 }
 
+function digitRecord(
+  level: number,
+  spans: readonly (readonly [number, number])[],
+  id: string,
+  finishedAt: string,
+): SessionRecord {
+  return {
+    id,
+    finishedAt,
+    seed: 42,
+    results: spans.map(([meanSpan, longestSpan], index) => ({
+      mechanic: "digit",
+      domain: "working_memory",
+      trials: 8,
+      durationMs: 70_000,
+      metrics: {
+        accuracy: 1,
+        mean_span: meanSpan,
+        max_span: longestSpan,
+        forward_accuracy: 1,
+        backward_accuracy: 1,
+      },
+      summary: `Digit Span: 100% accuracy, 8/8 correct, longest span ${longestSpan}.`,
+      seed: 42,
+      stateHash: `abcdef012345678${index}`,
+      difficulty: level,
+    })),
+  };
+}
+
 function rotationRecord(
   level: number,
   blocks: readonly (readonly [number, number])[],
@@ -133,6 +163,31 @@ function rotationRecord(
       summary: `Mental Rotation: ${Math.round(accuracy * 100)}% accuracy.`,
       seed: 42,
       stateHash: `0123456789abcde${index}`,
+      difficulty: level,
+    })),
+  };
+}
+
+function dualRecord(
+  mechanic: "symbol" | "search",
+  level: number,
+  blocks: readonly (readonly [number, number])[],
+  id: string,
+  finishedAt: string,
+): SessionRecord {
+  return {
+    id,
+    finishedAt,
+    seed: 42,
+    results: blocks.map(([accuracy, responseMs], index) => ({
+      mechanic,
+      domain: "working_memory",
+      trials: 16,
+      durationMs: 60_000,
+      metrics: { accuracy, mean_response_ms: responseMs },
+      summary: `${mechanic}: ${Math.round(accuracy * 100)}% accuracy.`,
+      seed: 42,
+      stateHash: `abcdef012345678${index}`,
       difficulty: level,
     })),
   };
@@ -301,6 +356,15 @@ describe("PracticeMenuScreen", () => {
     expect(summary.textContent).toMatch(/1 ended early/i);
     expect(summary.textContent).toMatch(/75%/);
     expect(summary.textContent).toMatch(/not a failure/i);
+    const evidence = screen.getByTestId("adherence-evidence");
+    expect(evidence.textContent).toMatch(/55 randomised trials/i);
+    expect(evidence.textContent).toMatch(/not\s+a personal target/i);
+    expect(evidence.querySelector("a")?.getAttribute("href")).toBe(
+      "https://pubmed.ncbi.nlm.nih.gov/38266127/",
+    );
+    expect(evidence.querySelector('a[href*="30881315"]')).toBeTruthy();
+    expect(evidence.querySelector('a[href*="35157209"]')).toBeTruthy();
+    expect(evidence.textContent).toMatch(/self-monitoring associated/i);
   });
 
   it("shows an empty history state before the first session", () => {
@@ -493,6 +557,52 @@ describe("PracticeMenuScreen", () => {
     expect(screen.queryByTestId("menu-spatial-span")).toBeNull();
   });
 
+  it("shows a level-aware Digit Span mean and longest-span trend", () => {
+    renderMenu({
+      history: [
+        digitRecord(3, [[5.0, 6], [5.5, 7]], "d3", "2026-11-03T10:00:00.000Z"),
+        digitRecord(2, [[4.0, 5]], "d2", "2026-11-02T10:00:00.000Z"),
+      ],
+      initialTab: "history",
+    });
+    const card = screen.getByTestId("digit-span-trend");
+    expect(card.textContent).toMatch(/Digit Span/);
+    expect(card.textContent).toMatch(/mean span/i);
+    const rows = screen.getAllByTestId(/^digit-span-level-/);
+    expect(rows.map((row) => row.getAttribute("data-testid"))).toEqual([
+      "digit-span-level-3",
+      "digit-span-level-2",
+    ]);
+    expect(screen.getByTestId("digit-span-level-3").textContent).toMatch(/Last mean 5.5/);
+    expect(screen.getByTestId("digit-span-level-3").textContent).toMatch(/Longest 7/);
+    expect(screen.getByTestId("digit-span-change-3").textContent).toBe(
+      "Improved +0.5 mean span vs previous block at this level",
+    );
+    expect(screen.getByTestId("digit-span-change-2").textContent).toBe(
+      "First block at this level",
+    );
+  });
+
+  it("shows the latest same-level Digit Span trend on the Digit Span card", () => {
+    renderMenu({
+      history: [
+        digitRecord(2, [[4.5, 6], [4.0, 5]], "d2", "2026-11-08T10:00:00.000Z"),
+        digitRecord(3, [[5.0, 7]], "d3", "2026-11-07T10:00:00.000Z"),
+      ],
+    });
+    expect(screen.getByTestId("menu-digit-span").textContent).toBe(
+      "Digit span L2: last mean 4.0 · longest 6 · worsened -0.5 vs previous block",
+    );
+  });
+
+  it("omits the Digit Span trend when there are no Digit Span blocks", () => {
+    renderMenu({ history: [record()], initialTab: "history" });
+    expect(screen.queryByTestId("digit-span-trend")).toBeNull();
+    cleanup();
+    renderMenu({ history: [record()] });
+    expect(screen.queryByTestId("menu-digit-span")).toBeNull();
+  });
+
   it("shows a level-aware Mental Rotation accuracy and response-time trend", () => {
     renderMenu({
       history: [
@@ -542,6 +652,42 @@ describe("PracticeMenuScreen", () => {
     cleanup();
     renderMenu({ history: [record()] });
     expect(screen.queryByTestId("menu-rotation-trend")).toBeNull();
+  });
+
+  it.each([
+    ["symbol", "Digit Symbol", "symbol-trend", "menu-symbol-trend"],
+    ["search", "Visual Search", "search-trend", "menu-search-trend"],
+  ] as const)("shows a level-aware %s accuracy and response-time trend", (mechanic, label, trendTestId, menuTestId) => {
+    renderMenu({
+      history: [
+        dualRecord(mechanic, 3, [[0.6, 600], [0.8, 400]], "x3", "2026-11-03T10:00:00.000Z"),
+        dualRecord(mechanic, 2, [[0.5, 700]], "x2", "2026-11-02T10:00:00.000Z"),
+      ],
+      initialTab: "history",
+    });
+    const card = screen.getByTestId(trendTestId);
+    expect(card.textContent).toMatch(new RegExp(label, "i"));
+    expect(card.textContent).toMatch(/response time/i);
+    expect(screen.getAllByTestId(new RegExp(`^${mechanic}-level-`))).toHaveLength(2);
+    expect(screen.getByTestId(`${mechanic}-accuracy-3`).textContent).toMatch(/Last 80%/);
+    expect(screen.getByTestId(`${mechanic}-rt-3`).textContent).toMatch(/Last 400 ms/);
+    cleanup();
+    renderMenu({
+      history: [dualRecord(mechanic, 2, [[0.5, 700], [0.4, 800]], "y2", "2026-11-08T10:00:00.000Z")],
+    });
+    expect(screen.getByTestId(menuTestId).textContent).toBe(
+      `${label} L2: last 40% accuracy · RT 800 ms · best 50%`,
+    );
+  });
+
+  it("omits Search and Symbol trends when there are no such blocks", () => {
+    renderMenu({ history: [record()], initialTab: "history" });
+    expect(screen.queryByTestId("symbol-trend")).toBeNull();
+    expect(screen.queryByTestId("search-trend")).toBeNull();
+    cleanup();
+    renderMenu({ history: [record()] });
+    expect(screen.queryByTestId("menu-symbol-trend")).toBeNull();
+    expect(screen.queryByTestId("menu-search-trend")).toBeNull();
   });
 
   it("shows a level-aware Prospective Memory accuracy, cue and false-alarm trend", () => {

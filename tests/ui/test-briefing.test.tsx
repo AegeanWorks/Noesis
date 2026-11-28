@@ -138,12 +138,95 @@ describe("pre-test briefing", () => {
     const note = screen.getByTestId("confidence-evidence");
     expect(note.textContent).toMatch(/weak predictor|weakly related/i);
     expect(note.textContent).toMatch(/not a validated memory intervention/i);
-    const link = note.querySelector('a[href*="40875340"]');
-    expect(link).toBeTruthy();
+    expect(note.querySelector('a[href*="40875340"]')).toBeTruthy();
+    expect(note.querySelector('a[href*="29161973"]')).toBeTruthy();
+    expect(note.querySelector('a[href*="40845062"]')).toBeTruthy();
   });
 
   it("does not brief a paused or completed block", () => {
     renderSession({ view: { ...view(), phase: "block_complete" } });
     expect(screen.queryByTestId("test-briefing")).toBeNull();
+  });
+});
+
+describe("further-reading citations in the briefing", () => {
+  it("lists every citation after the primary source", () => {
+    renderSession({
+      view: {
+        ...view(),
+        mechanic: { ...MECHANIC, mechanic: "prospective", name: "Prospective Memory" },
+      },
+    });
+    const reading = screen.getByTestId("briefing-further-reading");
+    expect(reading.querySelector('a[href*="34275411"]')).toBeTruthy();
+    expect(reading.textContent).toMatch(/PMID 34275411/);
+  });
+
+  it("omits further reading for a mechanic with one citation", () => {
+    renderSession({
+      view: {
+        ...view(),
+        mechanic: { ...MECHANIC, mechanic: "spatial", name: "Spatial Span" },
+      },
+    });
+    expect(screen.queryByTestId("briefing-further-reading")).toBeNull();
+  });
+});
+
+describe("keyboard answers for recent focus tests", () => {
+  it("maps digit keys 0-9 directly to Digit Span options", () => {
+    const onAnswer = vi.fn();
+    renderSession({
+      onAnswer,
+      view: {
+        ...view(),
+        mechanic: {
+          ...MECHANIC,
+          mechanic: "digit",
+          name: "Digit Span",
+          controls: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+          options: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+        },
+      },
+    });
+    fireEvent.click(screen.getByTestId("begin-test"));
+    fireEvent.keyDown(window, { key: "7" });
+    expect(onAnswer).toHaveBeenCalledWith(7);
+  });
+
+  it("maps keys 1-4 to the four Symbol options", () => {
+    const onAnswer = vi.fn();
+    renderSession({
+      onAnswer,
+      view: {
+        ...view(),
+        mechanic: {
+          ...MECHANIC,
+          mechanic: "symbol",
+          name: "Digit Symbol",
+          controls: ["1", "2", "3", "4"],
+          options: ["1", "2", "3", "4"],
+        },
+      },
+    });
+    fireEvent.click(screen.getByTestId("begin-test"));
+    fireEvent.keyDown(window, { key: "3" });
+    expect(onAnswer).toHaveBeenCalledWith(2);
+    fireEvent.keyDown(window, { key: "9" });
+    expect(onAnswer).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("prospective-memory briefing boundary", () => {
+  it("states the ecological-validity limit and links the 2021 meta-analysis", () => {
+    renderSession({
+      view: {
+        ...view(),
+        mechanic: { ...MECHANIC, mechanic: "prospective", name: "Prospective Memory" },
+      },
+    });
+    const briefing = screen.getByTestId("test-briefing");
+    expect(briefing.textContent).toMatch(/ecological validity in only 20%/i);
+    expect(briefing.querySelector('a[href*="33393806"]')).toBeTruthy();
   });
 });

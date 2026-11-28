@@ -180,7 +180,37 @@ export function SettingsScreen({
       <p className="eyebrow">Settings</p>
       <h1>Local control</h1>
 
-      <div className="card stack">
+      <nav className="settings-jump" aria-label="Jump to a settings section">
+        <span className="settings-jump-label">Jump to</span>
+        {[
+          ["display", "Display"],
+          ["session", "Session"],
+          ["adaptive", "Adaptive"],
+          ["study", "Study"],
+          ["research", "Research"],
+          ["ai", "AI mode"],
+          ["symptoms", "Symptoms"],
+          ["data", "Your data"],
+        ].map(([id, label]) => (
+          <button
+            type="button"
+            className="settings-jump-chip"
+            aria-label={`Jump to ${label}`}
+            onClick={() => {
+              const reduced = document.documentElement.classList.contains("reduced-motion");
+              document
+                .getElementById(`settings-${id}`)
+                ?.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+              window.history.replaceState(null, "", `#settings-${id}`);
+            }}
+            key={id}
+          >
+            {label}
+          </button>
+        ))}
+      </nav>
+
+      <div className="card stack" id="settings-display">
         <h2>Display</h2>
         <label className="check">
           <input
@@ -219,9 +249,43 @@ export function SettingsScreen({
           and reduce non-essential motion. Hiding the clock removes time pressure; untimed
           practice favours anxious trainers most.
         </p>
+        <p className="fine" data-testid="clock-evidence">
+          <strong>What the literature says:</strong> a meta-analysis of 15 trials (759 older
+          adults) reported small gains in processing speed (g=0.23), selective attention (g=0.40)
+          and short-term memory (g=0.35); non-time-pressure formats were among the preferable
+          design features. A separate 52-trial meta-analysis found a small overall benefit (g=0.22)
+          but no advantage for unsupervised home practice or more than three sessions a week. A
+          community-intervention meta-analysis found cognitive activities alone did not beat controls
+          while physical activity showed more consistent gains. That is group-level context, not a
+          personal prescription.{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/32980574/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Wang et al. 2021
+          </a>{" "}
+          <span className="pmid">PMID 32980574</span>{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/25405755/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Lampit et al. 2014
+          </a>{" "}
+          <span className="pmid">PMID 25405755</span>{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/30707947/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Vaportzis et al. 2019
+          </a>{" "}
+          <span className="pmid">PMID 30707947</span>
+        </p>
       </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-session">
         <h2>Session defaults</h2>
         <p className="fine">
           The one-click start uses these choices. Harder is not automatically better; choose the
@@ -325,7 +389,7 @@ export function SettingsScreen({
         ) : null}
       </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-adaptive">
         <h2>Adaptive difficulty</h2>
         <label className="check">
           <input
@@ -352,7 +416,7 @@ export function SettingsScreen({
         ) : null}
       </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-study">
         <h2>Research study</h2>
         {study.enrolled && study.studyId && study.arm ? (
           <>
@@ -371,9 +435,11 @@ export function SettingsScreen({
         )}
       </div>
 
-      <ResearchDataPanel {...research} />
+      <div id="settings-research">
+        <ResearchDataPanel {...research} />
+      </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-ai">
         <h2>AI test mode</h2>
         <p>
           Every mechanic is a deterministic state machine. Open the app with{" "}
@@ -392,7 +458,7 @@ export function SettingsScreen({
         </p>
       </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-symptoms">
         <h2>Symptom reports</h2>
         <p className="fine">
           {adverseEvents.length === 0
@@ -421,7 +487,7 @@ export function SettingsScreen({
         </div>
       </div>
 
-      <div className="card stack">
+      <div className="card stack" id="settings-data">
         <h2>Your data</h2>
         <p className="fine">
           {historyCount === 0

@@ -13,6 +13,9 @@ export const MechanicIdSchema = z.enum([
   "prospective",
   "paired",
   "change",
+  "search",
+  "symbol",
+  "digit",
 ]);
 
 export const BlockConfigSchema = z.object({

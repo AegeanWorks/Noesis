@@ -147,3 +147,354 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 - Photic- and pattern-induced seizures: expert consensus of the Epilepsy Foundation of America Working Group. *Epilepsia*. 2005. PMID: [16146438](https://pubmed.ncbi.nlm.nih.gov/16146438/). DOI: [10.1111/j.1528-1167.2005.31305.x](https://doi.org/10.1111/j.1528-1167.2005.31305.x).
 - Photic- and pattern-induced seizures: a review for the Epilepsy Foundation of America Working Group. *Epilepsia*. 2005. PMID: [16146439](https://pubmed.ncbi.nlm.nih.gov/16146439/). DOI: [10.1111/j.1528-1167.2005.31405.x](https://doi.org/10.1111/j.1528-1167.2005.31405.x).
 - Visually-provoked seizures: Consensus of the Epilepsy Foundation Working Group. *Epilepsia*. 2026. PMID: [41283196](https://pubmed.ncbi.nlm.nih.gov/41283196/). DOI: [10.1111/epi.18702](https://doi.org/10.1111/epi.18702).
+
+## Working-memory transfer and durability (2026-11-22 targeted update)
+
+- The Long-Term Efficacy of Working Memory Training in Healthy Older Adults: A Systematic Review and Meta-Analysis of 22 Randomized Controlled Trials *Journals of Gerontology: Series B*. 2020. PMID: [32507890](https://pubmed.ncbi.nlm.nih.gov/32507890/). DOI: [10.1093/geronb/gbaa077](https://doi.org/10.1093/geronb/gbaa077).
+- Making working memory work: a meta-analysis of executive-control and working memory training in older adults *Psychological Science*. 2014. PMID: [25298292](https://pubmed.ncbi.nlm.nih.gov/25298292/). DOI: [10.1177/0956797614548725](https://doi.org/10.1177/0956797614548725).
+- Working memory training in typically developing children: A multilevel meta-analysis *Psychonomic Bulletin & Review*. 2020. PMID: [31939109](https://pubmed.ncbi.nlm.nih.gov/31939109/). DOI: [10.3758/s13423-019-01681-y](https://doi.org/10.3758/s13423-019-01681-y).
+- Anxiety-reducing effects of working memory training: A systematic review and meta-analysis *Journal of Affective Disorders*. 2023. PMID: [36958492](https://pubmed.ncbi.nlm.nih.gov/36958492/). DOI: [10.1016/j.jad.2023.03.045](https://doi.org/10.1016/j.jad.2023.03.045).
+- A Systematic Review on Predictors of Working Memory Training Responsiveness in Healthy Older Adults: Methodological Challenges and Future Directions *Frontiers in Aging Neuroscience*. 2020. PMID: [33173503](https://pubmed.ncbi.nlm.nih.gov/33173503/). DOI: [10.3389/fnagi.2020.575804](https://doi.org/10.3389/fnagi.2020.575804).
+- Working memory updating training promotes plasticity & behavioural gains: A systematic review & meta-analysis *Neuroscience & Biobehavioral Reviews*. 2020. PMID: [32738262](https://pubmed.ncbi.nlm.nih.gov/32738262/). DOI: [10.1016/j.neubiorev.2020.07.027](https://doi.org/10.1016/j.neubiorev.2020.07.027).
+- Benefits of a working memory training program for inattention in daily life: a systematic review and meta-analysis *PLOS ONE*. 2015. PMID: [25793607](https://pubmed.ncbi.nlm.nih.gov/25793607/). DOI: [10.1371/journal.pone.0119522](https://doi.org/10.1371/journal.pone.0119522).
+- A meta-analysis of the experimental evidence on the near- and far-transfer effects among children's executive function skills *Psychological Bulletin*. 2019. PMID: [30652908](https://pubmed.ncbi.nlm.nih.gov/30652908/). DOI: [10.1037/bul0000180](https://doi.org/10.1037/bul0000180).
+
+## Visual-search task evidence (2026-11-23 targeted update)
+
+- Visual search training benefits from the integrative effect of enhanced covert attention and optimized overt eye movements *Journal of Vision*. 2022. PMID: [35838486](https://pubmed.ncbi.nlm.nih.gov/35838486/). DOI: [10.1167/jov.22.8.7](https://doi.org/10.1167/jov.22.8.7).
+
+## Adherence and engagement (2026-11-23 targeted update)
+
+- Effects of engagement, persistence and adherence on cognitive training outcomes in older adults with and without cognitive impairment: a systematic review and meta-analysis of randomised controlled trials *Age and Ageing*. 2024. PMID: [38266127](https://pubmed.ncbi.nlm.nih.gov/38266127/). DOI: [10.1093/ageing/afad247](https://doi.org/10.1093/ageing/afad247).
+
+## Everyday function and transfer (2026-11-23 targeted update)
+
+- The impact of cognitive training and mental stimulation on cognitive and everyday functioning of healthy older adults: a systematic review and meta-analysis *Ageing Research Reviews*. 2014. PMID: [24607830](https://pubmed.ncbi.nlm.nih.gov/24607830/). DOI: [10.1016/j.arr.2014.02.004](https://doi.org/10.1016/j.arr.2014.02.004).
+- Everyday Impact of Cognitive Interventions in Mild Cognitive Impairment: a Systematic Review and Meta-Analysis *Neuropsychology Review*. 2016. PMID: [27632385](https://pubmed.ncbi.nlm.nih.gov/27632385/). DOI: [10.1007/s11065-016-9330-4](https://doi.org/10.1007/s11065-016-9330-4).
+
+## Clinical claim boundary (2026-11-23 targeted update)
+
+- Computerized cognitive training in attention-deficit/hyperactivity disorder (ADHD): a meta-analysis of randomized controlled trials with blinded and objective outcomes *Molecular Psychiatry*. 2023. PMID: [36977764](https://pubmed.ncbi.nlm.nih.gov/36977764/). DOI: [10.1038/s41380-023-02000-7](https://doi.org/10.1038/s41380-023-02000-7).
+
+## Game design and pacing (2026-11-23 targeted update)
+
+- Game-based brain training for improving cognitive function in community-dwelling older adults: A systematic review and meta-regression *Archives of Gerontology and Geriatrics*. 2021. PMID: [32980574](https://pubmed.ncbi.nlm.nih.gov/32980574/). DOI: [10.1016/j.archger.2020.104260](https://doi.org/10.1016/j.archger.2020.104260).
+
+## Multimodal evidence (2026-11-23 targeted update)
+
+- Does the combination of exercise and cognitive training improve working memory in older adults? A systematic review and meta-analysis *PeerJ*. 2023. PMID: [37065695](https://pubmed.ncbi.nlm.nih.gov/37065695/). DOI: [10.7717/peerj.15108](https://doi.org/10.7717/peerj.15108).
+
+## Expectancy and response prediction (2026-11-23 targeted update)
+
+- Expectancy Does Not Predict 18-month Treatment Outcomes with Cognitive Training in Mild Cognitive Impairment *Journal of Prevention of Alzheimer's Disease*. 2024. PMID: [38230719](https://pubmed.ncbi.nlm.nih.gov/38230719/). DOI: [10.14283/jpad.2023.62](https://doi.org/10.14283/jpad.2023.62).
+
+## Clinical mood evidence (2026-11-23 targeted update)
+
+- A Systematic Review and Meta-Analysis of Cognitive Training in Adults with Major Depressive Disorder *Neuropsychology Review*. 2022. PMID: [33913064](https://pubmed.ncbi.nlm.nih.gov/33913064/). DOI: [10.1007/s11065-021-09487-3](https://doi.org/10.1007/s11065-021-09487-3).
+
+## Serious-game evidence quality (2026-11-23 targeted update)
+
+- Serious Games for Learning Among Older Adults With Cognitive Impairment: Systematic Review and Meta-analysis *Journal of Medical Internet Research*. 2023. PMID: [37043277](https://pubmed.ncbi.nlm.nih.gov/37043277/). DOI: [10.2196/43607](https://doi.org/10.2196/43607).
+
+## Data reuse and consent measurement (2026-11-23 targeted update)
+
+- The FAIR Guiding Principles for scientific data management and stewardship *Scientific Data*. 2016. PMID: [26978244](https://pubmed.ncbi.nlm.nih.gov/26978244/). DOI: [10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18).
+- How do we measure data sharing in the biomedical sciences? A measurement systematic review of biomedical data sharing-related knowledge, attitudes and practices across stakeholder groups, data types and geographies *BMJ Open*. 2026. PMID: [41813053](https://pubmed.ncbi.nlm.nih.gov/41813053/). DOI: [10.1136/bmjopen-2025-100314](https://doi.org/10.1136/bmjopen-2025-100314).
+
+## Far-transfer synthesis (2026-11-23 targeted update)
+
+- Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training *Current Directions in Psychological Science*. 2017. PMID: [29276344](https://pubmed.ncbi.nlm.nih.gov/29276344/). DOI: [10.1177/0963721417712760](https://doi.org/10.1177/0963721417712760).
+
+## Metacognition evidence (2026-11-23 targeted update)
+
+- Efficacy of memory training interventions targeting metacognition for older adults: a systematic review and meta-analysis *Aging & Mental Health*. 2023. PMID: [36218025](https://pubmed.ncbi.nlm.nih.gov/36218025/). DOI: [10.1080/13607863.2022.2122931](https://doi.org/10.1080/13607863.2022.2122931).
+
+## Visual-search context (2026-11-23 targeted update)
+
+- Enhancing reading accuracy through visual search training using symbols *Scientific Reports*. 2023. PMID: [36922549](https://pubmed.ncbi.nlm.nih.gov/36922549/). DOI: [10.1038/s41598-023-31037-5](https://doi.org/10.1038/s41598-023-31037-5).
+
+## Judgements of learning (2026-11-23 targeted update)
+
+- A meta-analysis and systematic review of reactivity to judgements of learning *Memory*. 2018. PMID: [29161973](https://pubmed.ncbi.nlm.nih.gov/29161973/). DOI: [10.1080/09658211.2017.1404111](https://doi.org/10.1080/09658211.2017.1404111).
+
+## Motivation and game format (2026-11-23 targeted update)
+
+- The role of motivation factors in exergame interventions for fall prevention in older adults: A systematic review and meta-analysis *Frontiers in Neurology*. 2022. PMID: [35989930](https://pubmed.ncbi.nlm.nih.gov/35989930/). DOI: [10.3389/fneur.2022.903673](https://doi.org/10.3389/fneur.2022.903673).
+
+## Game factors (2026-11-23 targeted update)
+
+- A game-factors approach to cognitive benefits from video-game training: A meta-analysis *PLOS ONE*. 2023. PMID: [37531408](https://pubmed.ncbi.nlm.nih.gov/37531408/). DOI: [10.1371/journal.pone.0285925](https://doi.org/10.1371/journal.pone.0285925).
+
+## Spatial training (2026-11-23 targeted update)
+
+- Effects of spatial training on mathematics performance: A meta-analysis *Developmental Psychology*. 2022. PMID: [35073120](https://pubmed.ncbi.nlm.nih.gov/35073120/). DOI: [10.1037/dev0001281](https://doi.org/10.1037/dev0001281).
+
+## Action-game evidence (2026-11-23 targeted update)
+
+- Meta-analysis of action video game impact on perceptual, attentional, and cognitive skills *Psychological Bulletin*. 2018. PMID: [29172564](https://pubmed.ncbi.nlm.nih.gov/29172564/). DOI: [10.1037/bul0000130](https://doi.org/10.1037/bul0000130).
+
+## Inhibition paradigms (2026-11-23 targeted update)
+
+- The effectiveness of Go/No-Go and Stop-Signal training in reducing food consumption and choice: A systematic review and meta-analysis *Appetite*. 2024. PMID: [38309625](https://pubmed.ncbi.nlm.nih.gov/38309625/). DOI: [10.1016/j.appet.2024.107215](https://doi.org/10.1016/j.appet.2024.107215).
+
+## Visual-search mechanism (2026-11-23 targeted update)
+
+- Resting-state fMRI detects the effects of learning in short term: A visual search training study *Human Brain Mapping*. 2019. PMID: [30859709](https://pubmed.ncbi.nlm.nih.gov/30859709/). DOI: [10.1002/hbm.24560](https://doi.org/10.1002/hbm.24560).
+
+## Incentive design (2026-11-23 targeted update)
+
+- Investigating Rewards and Deposit Contract Financial Incentives for Physical Activity Behavior Change Using a Smartphone App: Randomized Controlled Trial *Journal of Medical Internet Research*. 2022. PMID: [36201384](https://pubmed.ncbi.nlm.nih.gov/36201384/). DOI: [10.2196/38339](https://doi.org/10.2196/38339).
+
+## Engagement context (2026-11-23 targeted update)
+
+- Persuasive Technology and computational manipulation: hypernudging out of mental self-determination *Frontiers in Artificial Intelligence*. 2023. PMID: [37469930](https://pubmed.ncbi.nlm.nih.gov/37469930/). DOI: [10.3389/frai.2023.1216340](https://doi.org/10.3389/frai.2023.1216340).
+- Influence of reward motivation on human declarative memory *Neuroscience & Biobehavioral Reviews*. 2016. PMID: [26657967](https://pubmed.ncbi.nlm.nih.gov/26657967/). DOI: [10.1016/j.neubiorev.2015.11.015](https://doi.org/10.1016/j.neubiorev.2015.11.015).
+
+## Home-based training feasibility (2026-11-23 targeted update)
+
+- Computer-Based Executive Function Training for Combat Veterans With PTSD: A Pilot Clinical Trial Assessing Feasibility and Predictors of Dropout *Frontiers in Psychiatry*. 2019. PMID: [30881315](https://pubmed.ncbi.nlm.nih.gov/30881315/). DOI: [10.3389/fpsyt.2019.00062](https://doi.org/10.3389/fpsyt.2019.00062).
+
+## Measure construct validity (2026-11-23 targeted update)
+
+- A meta-analysis of perceptual and cognitive functions involved in useful-field-of-view test performance *Journal of Vision*. 2017. PMID: [29270605](https://pubmed.ncbi.nlm.nih.gov/29270605/). DOI: [10.1167/17.14.11](https://doi.org/10.1167/17.14.11).
+
+## Data governance (2026-11-23 targeted update)
+
+- Building the foundations for global data banking in digital phenotyping for mental health *npj Digital Medicine*. 2026. PMID: [42443473](https://pubmed.ncbi.nlm.nih.gov/42443473/). DOI: [10.1038/s44277-026-00066-z](https://doi.org/10.1038/s44277-026-00066-z).
+
+## Monitoring accuracy (2026-11-23 targeted update)
+
+- Good Learners Are Poor Monitors: A Negative Relation Between Learning Ability and Monitoring Accuracy *Psychological Science*. 2025. PMID: [40845062](https://pubmed.ncbi.nlm.nih.gov/40845062/). DOI: [10.1177/09567976251358838](https://doi.org/10.1177/09567976251358838).
+
+## UFOV training evidence (2026-11-23 targeted update)
+
+- Systematic review and meta-analyses of useful field of view cognitive training *Neuroscience & Biobehavioral Reviews*. 2018. PMID: [29175362](https://pubmed.ncbi.nlm.nih.gov/29175362/). DOI: [10.1016/j.neubiorev.2017.11.004](https://doi.org/10.1016/j.neubiorev.2017.11.004).
+
+## Engagement process model (2026-11-23 targeted update)
+
+- Integrating psychological and neurobiological considerations regarding the development and maintenance of specific Internet-use disorders: An Interaction of Person-Affect-Cognition-Execution (I-PACE) model *Neuroscience & Biobehavioral Reviews*. 2016. PMID: [27590829](https://pubmed.ncbi.nlm.nih.gov/27590829/). DOI: [10.1016/j.neubiorev.2016.08.033](https://doi.org/10.1016/j.neubiorev.2016.08.033).
+
+## Commercial program evidence (2026-11-23 targeted update)
+
+- A Game a Day Keeps Cognitive Decline Away? A Systematic Review and Meta-Analysis of Commercially-Available Brain Training Programs in Healthy and Cognitively Impaired Older Adults *Neuropsychology Review*. 2022. PMID: [34251578](https://pubmed.ncbi.nlm.nih.gov/34251578/). DOI: [10.1007/s11065-021-09515-2](https://doi.org/10.1007/s11065-021-09515-2).
+
+## Cognitive-motor training (2026-11-23 targeted update)
+
+- Effectiveness of cognitive-motor dual task training in preventing falls in community older adults: A meta-analysis and systematic review *Geriatric Nursing*. 2025. PMID: [40410069](https://pubmed.ncbi.nlm.nih.gov/40410069/). DOI: [10.1016/j.gerinurse.2025.05.005](https://doi.org/10.1016/j.gerinurse.2025.05.005).
+
+## Dual-task comparisons (2026-11-23 targeted update)
+
+- Comparative effectiveness of different dual task mode interventions on cognitive function in older adults with mild cognitive impairment or dementia: a systematic review and network meta-analysis *Aging Clinical and Experimental Research*. 2025. PMID: [40304821](https://pubmed.ncbi.nlm.nih.gov/40304821/). DOI: [10.1007/s40520-025-03016-5](https://doi.org/10.1007/s40520-025-03016-5).
+
+## Expectancy and claims (2026-11-23 targeted update)
+
+- Placebo effects in cognitive training *Proceedings of the National Academy of Sciences*. 2016. PMID: [27325761](https://pubmed.ncbi.nlm.nih.gov/27325761/). DOI: [10.1073/pnas.1601243113](https://doi.org/10.1073/pnas.1601243113).
+
+## Engagement planning and reward cues (2026-11-23 targeted update)
+
+- Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals *Journal of Personality and Social Psychology*. 2011. PMID: [21688924](https://pubmed.ncbi.nlm.nih.gov/21688924/). DOI: [10.1037/a0024192](https://doi.org/10.1037/a0024192).
+- Losses disguised as wins in modern multi-line video slot machines *Addiction*. 2010. PMID: [20712818](https://pubmed.ncbi.nlm.nih.gov/20712818/). DOI: [10.1111/j.1360-0443.2010.03050.x](https://doi.org/10.1111/j.1360-0443.2010.03050.x).
+- Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling *Management Science*. 2014. PMID: [25843979](https://pubmed.ncbi.nlm.nih.gov/25843979/). DOI: [10.1287/mnsc.2013.1784](https://doi.org/10.1287/mnsc.2013.1784).
+
+## Reward-structure mechanisms (2026-11-23 targeted update)
+
+- Dopamine reward prediction error coding *Dialogues in Clinical Neuroscience*. 2016. PMID: [27069377](https://pubmed.ncbi.nlm.nih.gov/27069377/). DOI: [10.31887/DCNS.2016.18.1/wschultz](https://doi.org/10.31887/DCNS.2016.18.1/wschultz).
+- Jackpot Structural Features: Rollover Effect and Goal-Gradient Effect in EGM Gambling *Journal of Gambling Studies*. 2016. PMID: [26063627](https://pubmed.ncbi.nlm.nih.gov/26063627/). DOI: [10.1007/s10899-015-9557-7](https://doi.org/10.1007/s10899-015-9557-7).
+- Rare Loot Box Rewards Trigger Larger Arousal and Reward Responses, and Greater Urge to Open More Loot Boxes *Journal of Gambling Studies*. 2021. PMID: [31760581](https://pubmed.ncbi.nlm.nih.gov/31760581/). DOI: [10.1007/s10899-019-09913-5](https://doi.org/10.1007/s10899-019-09913-5).
+
+## Transfer gradient and reward mechanism foundations (2026-11-23 targeted update)
+
+- Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry *Neuron*. 2009. PMID: [19217383](https://pubmed.ncbi.nlm.nih.gov/19217383/). DOI: [10.1016/j.neuron.2008.12.031](https://doi.org/10.1016/j.neuron.2008.12.031).
+- How useful is executive control training? Age differences in near and far transfer of task-switching training *Developmental Science*. 2009. PMID: [19840052](https://pubmed.ncbi.nlm.nih.gov/19840052/). DOI: [10.1111/j.1467-7687.2009.00846.x](https://doi.org/10.1111/j.1467-7687.2009.00846.x).
+- Memory training interventions for older adults: a meta-analysis *Aging & Mental Health*. 2012. PMID: [22423647](https://pubmed.ncbi.nlm.nih.gov/22423647/). DOI: [10.1080/13607863.2012.667783](https://doi.org/10.1080/13607863.2012.667783).
+- Neuropsychological rehabilitation of spatial memory: A systematic review *Acta Psychologica*. 2026. PMID: [41570544](https://pubmed.ncbi.nlm.nih.gov/41570544/). DOI: [10.1016/j.actpsy.2026.106260](https://doi.org/10.1016/j.actpsy.2026.106260).
+
+## Residual-pool transfer and behaviour-change evidence (2026-11-23 targeted update)
+
+- Computerized cognitive training in cognitively healthy older adults: a systematic review and meta-analysis of effect modifiers *PLoS Medicine*. 2014. PMID: [25405755](https://pubmed.ncbi.nlm.nih.gov/25405755/). DOI: [10.1371/journal.pmed.1001756](https://doi.org/10.1371/journal.pmed.1001756).
+- Behaviour Change Techniques in Computerized Cognitive Training for Cognitively Healthy Older Adults: A Systematic Review *Neuropsychology Review*. 2023. PMID: [35157209](https://pubmed.ncbi.nlm.nih.gov/35157209/). DOI: [10.1007/s11065-022-09537-4](https://doi.org/10.1007/s11065-022-09537-4).
+- Is cognitive training an effective tool for improving cognitive function and real-life behaviour in healthy children and adolescents? A systematic review *Neuroscience & Biobehavioral Reviews*. 2020. PMID: [32565174](https://pubmed.ncbi.nlm.nih.gov/32565174/). DOI: [10.1016/j.neubiorev.2020.06.019](https://doi.org/10.1016/j.neubiorev.2020.06.019).
+- What Is Targeted When We Train Working Memory? Evidence From a Meta-Analysis of the Neural Correlates of Working Memory Training Using Activation Likelihood Estimation *Frontiers in Psychology*. 2022. PMID: [35432071](https://pubmed.ncbi.nlm.nih.gov/35432071/). DOI: [10.3389/fpsyg.2022.868001](https://doi.org/10.3389/fpsyg.2022.868001).
+
+## Active-control and intervention-context evidence (2026-11-23 targeted update)
+
+- Comparing Digital Cognitive Interventions to Active Controls and Usual Care for Mild Cognitive Impairment and Dementia: A Systematic Review and Meta-Analysis *Medicina*. 2026. PMID: [42356174](https://pubmed.ncbi.nlm.nih.gov/42356174/). DOI: [10.3390/medicina62061162](https://doi.org/10.3390/medicina62061162).
+- The effectiveness of real-life cognitive and physical interventions on cognitive functioning in healthy older adults: A systematic review of the effects of education and training duration *Applied Psychology: Health and Well-Being*. 2025. PMID: [39822168](https://pubmed.ncbi.nlm.nih.gov/39822168/). DOI: [10.1111/aphw.12651](https://doi.org/10.1111/aphw.12651).
+
+## Clinical claim boundaries (2026-11-23 targeted update)
+
+- Cognitive and memory training in adults at risk of dementia: a systematic review *BMC Geriatrics*. 2011. PMID: [21942932](https://pubmed.ncbi.nlm.nih.gov/21942932/). DOI: [10.1186/1471-2318-11-55](https://doi.org/10.1186/1471-2318-11-55).
+- Diagnostic performance of self-administered unsupervised computerized cognitive tests for the identification of mild cognitive impairment (MCI) and dementia: a systematic review and meta-analysis *Aging & Mental Health*. 2025. PMID: [40299473](https://pubmed.ncbi.nlm.nih.gov/40299473/). DOI: [10.1080/13607863.2025.2495794](https://doi.org/10.1080/13607863.2025.2495794).
+
+## Prospective-memory training context (2026-11-23 targeted update)
+
+- Prospective Memory Training for Healthy Older Adults: A Systematic Review *Clinical Gerontologist*. 2022. PMID: [34275411](https://pubmed.ncbi.nlm.nih.gov/34275411/). DOI: [10.1080/07317115.2021.1950253](https://doi.org/10.1080/07317115.2021.1950253).
+
+## Neuroimaging mechanism context (2026-11-23 targeted update)
+
+- Domain-general behavioral gains and neural correlates of cognitive training in healthy populations: a neuroimaging meta-analysis *Behavioral and Brain Functions*. 2026. PMID: [42092905](https://pubmed.ncbi.nlm.nih.gov/42092905/). DOI: [10.1186/s12993-026-00338-w](https://doi.org/10.1186/s12993-026-00338-w).
+- Neural correlates of working memory training: An fMRI meta-analysis *NeuroImage*. 2024. PMID: [39395643](https://pubmed.ncbi.nlm.nih.gov/39395643/). DOI: [10.1016/j.neuroimage.2024.120885](https://doi.org/10.1016/j.neuroimage.2024.120885).
+
+## Episodic-memory training context (2026-11-23 targeted update)
+
+- Episodic memory training in elderly: A systematic review *Frontiers in Psychology*. 2022. PMID: [35967680](https://pubmed.ncbi.nlm.nih.gov/35967680/). DOI: [10.3389/fpsyg.2022.947519](https://doi.org/10.3389/fpsyg.2022.947519).
+
+## Child and academic boundary evidence (2026-11-23 targeted update)
+
+- Working memory training in typically developing children: A meta-analysis of the available evidence *Developmental Psychology*. 2017. PMID: [28165253](https://pubmed.ncbi.nlm.nih.gov/28165253/). DOI: [10.1037/dev0000265](https://doi.org/10.1037/dev0000265).
+
+## Game-based training context (2026-11-23 targeted update)
+
+- Effects of cognitive interventions with video games on cognition in healthy elderly people: a systematic review *Arquivos de Neuro-Psiquiatria*. 2023. PMID: [37257469](https://pubmed.ncbi.nlm.nih.gov/37257469/). DOI: [10.1055/s-0043-1764413](https://doi.org/10.1055/s-0043-1764413).
+
+## Mood claim boundary evidence (2026-11-23 targeted update)
+
+- Effects of working memory training on depressive symptoms: a systematic review and meta-analysis of randomized controlled trials *Translational Psychiatry*. 2026. PMID: [41765936](https://pubmed.ncbi.nlm.nih.gov/41765936/). DOI: [10.1038/s41398-026-03857-2](https://doi.org/10.1038/s41398-026-03857-2).
+
+## Executive-function taxonomy context (2026-11-23 targeted update)
+
+- Meta-Analysis of the Effects of Computerized Cognitive Training on Executive Functions: a Cross-Disciplinary Taxonomy for Classifying Outcome Cognitive Factors *Neuropsychology Review*. 2018. PMID: [29721646](https://pubmed.ncbi.nlm.nih.gov/29721646/). DOI: [10.1007/s11065-018-9374-8](https://doi.org/10.1007/s11065-018-9374-8).
+
+## Response-prediction boundary evidence (2026-11-23 targeted update)
+
+- Prognostic Factors and Models for Changes in Cognitive Performance After Multi-Domain Cognitive Training in Healthy Older Adults: A Systematic Review *Frontiers in Human Neuroscience*. 2021. PMID: [33986652](https://pubmed.ncbi.nlm.nih.gov/33986652/). DOI: [10.3389/fnhum.2021.636355](https://doi.org/10.3389/fnhum.2021.636355).
+
+## Dementia-prevention boundary evidence (2026-11-23 targeted update)
+
+- Multi-Domain Interventions for Dementia Prevention - A Systematic Review *The Journal of Nutrition, Health & Aging*. 2023. PMID: [38151879](https://pubmed.ncbi.nlm.nih.gov/38151879/). DOI: [10.1007/s12603-023-2046-2](https://doi.org/10.1007/s12603-023-2046-2).
+
+## Prospective-memory ecological validity (2026-11-23 targeted update)
+
+- Preserving prospective memory in daily life: A systematic review and meta-analysis of mnemonic strategy, cognitive training, external memory aid, and combination interventions *Neuropsychology*. 2021. PMID: [33393806](https://pubmed.ncbi.nlm.nih.gov/33393806/). DOI: [10.1037/neu0000704](https://doi.org/10.1037/neu0000704).
+
+## Everyday-function boundary evidence (2026-11-23 targeted update)
+
+- The impact of behavioral interventions on cognitive function in healthy older adults: A systematic review *Ageing Research Reviews*. 2019. PMID: [31002885](https://pubmed.ncbi.nlm.nih.gov/31002885/). DOI: [10.1016/j.arr.2019.04.002](https://doi.org/10.1016/j.arr.2019.04.002).
+
+## Executive-function subdomain evidence (2026-11-23 targeted update)
+
+- Effects of different non-pharmacological interventions on executive function in healthy older people: A systematic review and network meta-analysis *Archives of Gerontology and Geriatrics*. 2026. PMID: [41576774](https://pubmed.ncbi.nlm.nih.gov/41576774/). DOI: [10.1016/j.archger.2026.106141](https://doi.org/10.1016/j.archger.2026.106141).
+
+## Leisure-game evidence (2026-11-23 targeted update)
+
+- Effect of leisure activities on cognitive and memory function in older adults: A systematic review and meta-analysis of randomized controlled trials *Journal of Clinical Neuroscience*. 2025. PMID: [39842256](https://pubmed.ncbi.nlm.nih.gov/39842256/). DOI: [10.1016/j.jocn.2025.111055](https://doi.org/10.1016/j.jocn.2025.111055).
+
+## Commercial-game evidence (2026-11-24 targeted update)
+
+- The use of commercial computerised cognitive games in older adults: a meta-analysis *Scientific Reports*. 2020. PMID: [32943742](https://pubmed.ncbi.nlm.nih.gov/32943742/). DOI: [10.1038/s41598-020-72281-3](https://doi.org/10.1038/s41598-020-72281-3).
+
+## ADHD clinical boundary evidence (2026-11-24 targeted update)
+
+- Cognitive training for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials *Journal of the American Academy of Child & Adolescent Psychiatry*. 2015. PMID: [25721181](https://pubmed.ncbi.nlm.nih.gov/25721181/). DOI: [10.1016/j.jaac.2014.12.010](https://doi.org/10.1016/j.jaac.2014.12.010).
+
+## Neural mechanism boundary evidence (2026-11-24 targeted update)
+
+- Effects of neurofeedback training on performance in laboratory tasks: A systematic review *International Journal of Psychophysiology*. 2023. PMID: [37148977](https://pubmed.ncbi.nlm.nih.gov/37148977/). DOI: [10.1016/j.ijpsycho.2023.04.005](https://doi.org/10.1016/j.ijpsycho.2023.04.005).
+
+## Child working-memory boundary evidence (2026-11-24 targeted update)
+
+- Efficacy of cogmed working memory training program in improving working memory in school-age children with and without neurological insults or disorders: A meta-analysis *Applied Neuropsychology: Child*. 2022. PMID: [34085876](https://pubmed.ncbi.nlm.nih.gov/34085876/). DOI: [10.1080/21622965.2021.1920943](https://doi.org/10.1080/21622965.2021.1920943).
+
+## Everyday generalization evidence (2026-11-24 targeted update)
+
+- Cognitive interventions in healthy older adults and people with mild cognitive impairment: a systematic review *Ageing Research Reviews*. 2013. PMID: [22841936](https://pubmed.ncbi.nlm.nih.gov/22841936/). DOI: [10.1016/j.arr.2012.07.003](https://doi.org/10.1016/j.arr.2012.07.003).
+
+## Real-world intervention evidence (2026-11-24 targeted update)
+
+- A systematic literature review and meta-analysis of real-world interventions for cognitive ageing in healthy older adults *Ageing Research Reviews*. 2019. PMID: [30707947](https://pubmed.ncbi.nlm.nih.gov/30707947/). DOI: [10.1016/j.arr.2019.01.006](https://doi.org/10.1016/j.arr.2019.01.006).
+
+## Clinical-value umbrella evidence (2026-11-24 targeted update)
+
+- Cognition-Oriented Treatments for Older Adults: a Systematic Overview of Systematic Reviews *Neuropsychology Review*. 2020. PMID: [32266520](https://pubmed.ncbi.nlm.nih.gov/32266520/). DOI: [10.1007/s11065-020-09434-8](https://doi.org/10.1007/s11065-020-09434-8).
+
+## Visual-stimulus safety context (2026-11-24 targeted update)
+
+- Cognitive Neurorehabilitation in Epilepsy Patients via Virtual Reality Environments: Systematic Review *Advances in Experimental Medicine and Biology*. 2023. PMID: [37486487](https://pubmed.ncbi.nlm.nih.gov/37486487/). DOI: [10.1007/978-3-031-31982-2_14](https://doi.org/10.1007/978-3-031-31982-2_14).
+
+## Diagnostic-boundary evidence (2026-11-24 targeted update)
+
+- Current State of Self-Administered Brief Computerized Cognitive Assessments for Detection of Cognitive Disorders in Older Adults: A Systematic Review *The Journal of Prevention of Alzheimer's Disease*. 2021. PMID: [34101783](https://pubmed.ncbi.nlm.nih.gov/34101783/). DOI: [10.14283/jpad.2021.11](https://doi.org/10.14283/jpad.2021.11).
+
+## Single-component boundary evidence (2026-11-24 targeted update)
+
+- Neuropsychological approach to subjective cognitive complaints in cognitively unimpaired older people: A systematic review *International Journal of Geriatric Psychiatry*. 2022. PMID: [35607814](https://pubmed.ncbi.nlm.nih.gov/35607814/). DOI: [10.1002/gps.5728](https://doi.org/10.1002/gps.5728).
+
+## Motor boundary evidence (2026-11-24 targeted update)
+
+- Effects of Exergaming on Balance of Healthy Older Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials *Games for Health Journal*. 2020. PMID: [31800322](https://pubmed.ncbi.nlm.nih.gov/31800322/). DOI: [10.1089/g4h.2019.0016](https://doi.org/10.1089/g4h.2019.0016).
+
+## Exergaming cognition evidence (2026-11-24 targeted update)
+
+- The effect of active video games on cognitive functioning in clinical and non-clinical populations: A meta-analysis of randomized controlled trials *Neuroscience & Biobehavioral Reviews*. 2017. PMID: [28442405](https://pubmed.ncbi.nlm.nih.gov/28442405/). DOI: [10.1016/j.neubiorev.2017.04.011](https://doi.org/10.1016/j.neubiorev.2017.04.011).
+
+## Clinical-value evidence (2026-11-24 targeted update)
+
+- Interventions for subjective cognitive decline: systematic review and meta-analysis *BMJ Open*. 2018. PMID: [30030318](https://pubmed.ncbi.nlm.nih.gov/30030318/). DOI: [10.1136/bmjopen-2018-021610](https://doi.org/10.1136/bmjopen-2018-021610).
+
+## Dementia clinical-significance evidence (2026-11-24 targeted update)
+
+- Do cognitive interventions improve general cognition in dementia? A meta-analysis and meta-regression *BMJ Open*. 2015. PMID: [25838501](https://pubmed.ncbi.nlm.nih.gov/25838501/). DOI: [10.1136/bmjopen-2014-005247](https://doi.org/10.1136/bmjopen-2014-005247).
+
+## Commercial-validation evidence (2026-11-24 targeted update)
+
+- Enhancing Cognitive Functioning in Healthy Older Adults: a Systematic Review of the Clinical Significance of Commercially Available Computerized Cognitive Training in Preventing Cognitive Decline *Neuropsychology Review*. 2017. PMID: [28092015](https://pubmed.ncbi.nlm.nih.gov/28092015/). DOI: [10.1007/s11065-016-9338-9](https://doi.org/10.1007/s11065-016-9338-9).
+
+## Neurofeedback methodology evidence (2026-11-24 targeted update)
+
+- The Lack of Neurofeedback Training Regulation Guidance and Process Evaluation May be a Source of Controversy in Post-Traumatic Stress Disorder-Neurofeedback Research: A Systematic Review and Statistical Analysis *Brain Connectivity*. 2026. PMID: [40371570](https://pubmed.ncbi.nlm.nih.gov/40371570/). DOI: [10.1089/brain.2024.0084](https://doi.org/10.1089/brain.2024.0084).
+
+## Everyday-function measurement evidence (2026-11-24 targeted update)
+
+- The Efficacy of Cognitive Remediation in Depression: A Systematic Literature Review and Meta-Analysis *Journal of Affective Disorders*. 2021. PMID: [33631438](https://pubmed.ncbi.nlm.nih.gov/33631438/). DOI: [10.1016/j.jad.2021.02.009](https://doi.org/10.1016/j.jad.2021.02.009).
+
+## Neurofeedback therapy evidence (2026-11-24 targeted update)
+
+- A Systematic Review of the Safety and Effect of Neurofeedback on Fatigue and Cognition *Integrative Cancer Therapies*. 2015. PMID: [25716351](https://pubmed.ncbi.nlm.nih.gov/25716351/). DOI: [10.1177/1534735415572886](https://doi.org/10.1177/1534735415572886).
+
+## Serious-game assessment evidence (2026-11-24 targeted update)
+
+- Effectiveness of Serious Games in Evaluating Cognitive Status of the Elderly: A Systematic Review and Meta-Analysis *Games for Health Journal*. 2025. PMID: [39269887](https://pubmed.ncbi.nlm.nih.gov/39269887/). DOI: [10.1089/g4h.2023.0106](https://doi.org/10.1089/g4h.2023.0106).
+
+## Child training evidence (2026-11-24 targeted update)
+
+- The efficacy of cognitive training programs in children and adolescents: a meta-analysis *Deutsches Arzteblatt International*. 2013. PMID: [24163706](https://pubmed.ncbi.nlm.nih.gov/24163706/). DOI: [10.3238/arztebl.2013.0643](https://doi.org/10.3238/arztebl.2013.0643).
+
+## Combined-training comparator evidence (2026-11-24 targeted update)
+
+- The Effects of Combined Cognitive-Physical Interventions on Cognitive Functioning in Healthy Older Adults: A Systematic Review and Multilevel Meta-Analysis *Frontiers in Human Neuroscience*. 2022. PMID: [35399365](https://pubmed.ncbi.nlm.nih.gov/35399365/). DOI: [10.3389/fnhum.2022.838968](https://doi.org/10.3389/fnhum.2022.838968).
+
+## Blinded neurofeedback evidence (2026-11-24 targeted update)
+
+- Does EEG-neurofeedback improve neurocognitive functioning in children with attention-deficit/hyperactivity disorder? A systematic review and a double-blind placebo-controlled study *Journal of Child Psychology and Psychiatry*. 2014. PMID: [24168522](https://pubmed.ncbi.nlm.nih.gov/24168522/). DOI: [10.1111/jcpp.12143](https://doi.org/10.1111/jcpp.12143).
+
+## Prognostic-factor evidence (2026-11-24 targeted update)
+
+- A systematic review on prognostic factors and models for changes in quality of life and depressive symptoms after multi-domain cognitive training in healthy older adults: Who benefits? *International Journal of Geriatric Psychiatry*. 2023. PMID: [37259962](https://pubmed.ncbi.nlm.nih.gov/37259962/). DOI: [10.1002/gps.5923](https://doi.org/10.1002/gps.5923).
+
+## Binaural-beat cognition evidence (2026-11-24 targeted update)
+
+- Potential of binaural beats intervention for improving memory and attention: insights from meta-analysis and systematic review *Psychological Research*. 2023. PMID: [35842538](https://pubmed.ncbi.nlm.nih.gov/35842538/). DOI: [10.1007/s00426-022-01706-7](https://doi.org/10.1007/s00426-022-01706-7).
+
+## Diagnostic-test accuracy evidence (2026-11-24 targeted update)
+
+- Comparison of Computerized and Paper-and-Pencil Memory Tests in Detection of Mild Cognitive Impairment and Dementia: A Systematic Review and Meta-analysis of Diagnostic Studies *Journal of the American Medical Directors Association*. 2018. PMID: [29921507](https://pubmed.ncbi.nlm.nih.gov/29921507/). DOI: [10.1016/j.jamda.2018.05.010](https://doi.org/10.1016/j.jamda.2018.05.010).
+
+## Gamification engagement evidence (2026-11-24 targeted update)
+
+- Effectiveness of mHealth-Based Gamified Interventions on Physical Activity in Older Adults: Systematic Review *JMIR Aging*. 2025. PMID: [41171624](https://pubmed.ncbi.nlm.nih.gov/41171624/). DOI: [10.2196/78686](https://doi.org/10.2196/78686).
+
+## Strategy-training transfer evidence (2026-11-24 targeted update)
+
+- Strategy-Based Cognitive Training for Improving Executive Functions in Older Adults: a Systematic Review *Neuropsychology Review*. 2016. PMID: [27613718](https://pubmed.ncbi.nlm.nih.gov/27613718/). DOI: [10.1007/s11065-016-9329-x](https://doi.org/10.1007/s11065-016-9329-x).
+
+## Mood-treatment boundary evidence (2026-11-24 targeted update)
+
+- Autobiographical episodic memory-based training for the treatment of mood, anxiety and stress-related disorders: A systematic review and meta-analysis *Clinical Psychology Review*. 2017. PMID: [28086133](https://pubmed.ncbi.nlm.nih.gov/28086133/). DOI: [10.1016/j.cpr.2016.12.003](https://doi.org/10.1016/j.cpr.2016.12.003).
+
+## ADL durability evidence (2026-11-24 targeted update)
+
+- Efficacy of cognitive remediation on activities of daily living in individuals with mild cognitive impairment or early-stage dementia: a systematic review and meta-analysis *Systematic Reviews*. 2022. PMID: [35918712](https://pubmed.ncbi.nlm.nih.gov/35918712/). DOI: [10.1186/s13643-022-02032-0](https://doi.org/10.1186/s13643-022-02032-0).
+
+## Neurofeedback specificity evidence (2026-11-24 targeted update)
+
+- Is There Evidence for the Specificity of Closed-Loop Brain Training in the Treatment of Internalizing Disorders? A Systematic Review *Frontiers in Neuroscience*. 2022. PMID: [35360168](https://pubmed.ncbi.nlm.nih.gov/35360168/). DOI: [10.3389/fnins.2022.821136](https://doi.org/10.3389/fnins.2022.821136).

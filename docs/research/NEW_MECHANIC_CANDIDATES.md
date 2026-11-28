@@ -376,3 +376,57 @@ These decisions are scope decisions, not evidence that the training modes are in
   from hits, misses, commissions and correct rejections, alongside impulse errors. d′ corrects
   for the tendency to respond or withhold and is descriptive only. The result card explains this.
   Recorded in ADR-059.
+
+## 7. Conjunction visual search (implemented as an experimental focus test)
+
+A 2026-11-23 targeted PubMed update revisited visual search, which section 6.1 had excluded only
+as the proprietary **UFOV** protocol. Conjunction search itself is not proprietary and can be
+presented as a static grid with no rapid or flashing frames, so it clears the app's safety posture.
+
+- Zhang et al. 2022 (PMID 35838486, *Journal of Vision*; DOI 10.1167/jov.22.8.7) trained healthy
+  adults on a **conjunction** search task (target shares one feature with each distractor class).
+  Training improved search behaviour, reduced saccade count and total scan time, and increased
+  N2pc amplitude, which the authors read as enhanced covert attention to the trained target.
+- Vialatte et al. 2023 (PMID 36922549, *Scientific Reports*; DOI 10.1038/s41598-023-31037-5)
+  introduced a symbol-search serious game for 21 children with reading disorders and found a
+  session-specific reading-accuracy gain without a speed-accuracy trade-off; the gain correlated
+  with time spent training. Clinical and single-group, so it is context, not the product claim.
+- Bueichekú et al. 2019 (PMID 30859709, *Human Brain Mapping*; DOI 10.1002/hbm.24560) found
+  resting-state connectivity changes after 30 minutes of visual-search training in 42 healthy
+  adults versus a no-contact control; neural change is a mechanism, not an everyday benefit.
+
+**Decision:** ship a **conjunction search** grid as an experimental focus test. Each trial shows a
+static grid with one target defined by a combination of colour and shape, embedded among two
+distractor classes that each share one feature with the target. Set size varies within the block
+so a within-session **set-size cost** (response-time difference between small and large grids)
+can be reported; search slope is the standard laboratory index and the set-size effect is the
+closest thing to a task-specific metric the app can measure honestly. The brief states that
+training improves the trained search, that the field has no pooled healthy-adult effect estimate
+suitable for a transfer claim, and that no general-attention or everyday-function benefit is
+claimed. No evidence-table record is added: none of the three sources reports a pooled effect
+size in the abstract, so they stay narrative-only like the other task-specific candidates.
+
+**Safety:** static coloured shapes; no flicker, no rapid serial presentation, no photosensitive
+trigger. Recorded in ADR-061.
+
+## 8. Digit-symbol association speed (implemented as an experimental focus test)
+
+A 2026-11-23 targeted search found no task-specific training meta-analysis for digit-symbol coding, so this candidate is **narrative-only** and does not add an evidence-table record. Its grounding is indirect: broad cognitive-training meta-analyses find small processing-speed near-transfer effects (PMID 32011155), game-based training in older adults found a small processing-speed effect (PMID 32980574, g=0.23), and executive-function training reviews find trained-task gains with much smaller transfer (PMID 30998045).
+
+**Decision:** implement a static digit-symbol association task as an experimental focus test. A four-entry legend maps digits to shapes; each trial shows one shape and the user taps its digit. No flashing or rapid presentation. The block reports accuracy, mean reaction time and the within-block reaction-time change from the first to the second half. The brief states that this is task practice with near-transfer evidence only; no general processing-speed, intelligence, academic or everyday-function claim is made. The task is claim-bounded like the other experimental focus tests.
+
+**Safety:** static shapes and digits; no flicker, no time pressure beyond the per-trial limit, no audio.
+
+## 9. Digit span (implemented as an experimental focus test)
+
+A 2026-11-23 targeted PubMed search found no task-specific digit-span **training** meta-analysis in healthy users, so this candidate's rationale stays narrative-only and adds no evidence-table record. The grounding is indirect and explicitly bounded: working-memory training shows trained-task and near-transfer effects with smaller far transfer (PMIDs 25793607, 30998045), durability estimates exist for updating tasks (PMID 32507890), and the neural correlate is reduced frontoparietal activation rather than expanded capacity (PMID 35432071). Digit span is included as a standard *outcome* measure in several of those reviews, not as a validated Noesis protocol.
+
+**Decision:** implement a static verbal sequence-recall task. Digits appear one at a time at a slow fixed pace; the user taps them back in order on even trials and backwards on odd trials. Span starts at 3/4/5 by level, grows after a correct trial and shrinks after a miss, bounded at 2-8. The block reports accuracy, mean and longest correct span, and separate forward/backward accuracy. The brief states that this is task practice with near-transfer evidence only; no general-memory, intelligence, academic or everyday-function claim is made.
+
+**Safety:** static digits shown one at a time at a slow pace; no flicker, no audio, no reward stakes. Recorded in ADR-100.
+
+A 2026-11-23 serious-games update adds a caveat with a verified source: Abd-Alrazaq et al. 2023
+(PMID 37043277) found learning gains from serious games in cognitively impaired older adults but
+explicitly concluded that games should **supplement, not replace**, established interventions, with
+only 2-5 trials per pooled comparison and low evidence quality. Noesis therefore presents every
+game as claim-bounded task practice and never as a substitute for care.

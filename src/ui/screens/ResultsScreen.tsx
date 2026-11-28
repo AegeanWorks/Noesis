@@ -77,6 +77,8 @@ const METRIC_LABELS: Record<string, string> = {
   cue_hits: "Cues remembered",
   cue_trials: "Cue trials",
   set_size: "Set size",
+  set_size_cost_ms: "Set-size cost",
+  within_block_rt_change_ms: "Within-block RT change",
 };
 
 const PRIMARY_METRICS: Record<MechanicResult["mechanic"], readonly string[]> = {
@@ -91,6 +93,9 @@ const PRIMARY_METRICS: Record<MechanicResult["mechanic"], readonly string[]> = {
   prospective: ["accuracy", "cue_accuracy", "false_alarms"],
   paired: ["accuracy", "mean_response_ms", "max_streak"],
   change: ["accuracy", "set_size", "mean_response_ms"],
+  search: ["accuracy", "set_size_cost_ms", "mean_response_ms"],
+  symbol: ["accuracy", "mean_response_ms", "within_block_rt_change_ms"],
+  digit: ["accuracy", "max_span", "mean_span", "forward_accuracy", "backward_accuracy"],
 };
 
 export function formatMetric(key: string, value: number): string {
@@ -517,6 +522,20 @@ function ResultCard({
           calibration. Confidence is often only a weak predictor of accuracy.
         </p>
       ) : null}
+      {confidence ? (
+        <p className="fine" data-testid={`metacognition-evidence-${index}`}>
+          Structured metacognitive training shows benefits in trials, but study quality is often
+          limited; this one-item prompt is reflection, not that intervention.{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/36218025/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Sella et al. 2023
+          </a>{" "}
+          <span className="pmid">PMID 36218025</span>
+        </p>
+      ) : null}
       {result.mechanic === "gonogo" ? (
         <p className="fine gonogo-dprime-note" data-testid="gonogo-dprime-note">
           Sensitivity (d′) = how well you distinguished Go from No-Go after correcting for the
@@ -723,6 +742,56 @@ export function ResultsScreen({
         These are practice metrics, not a diagnosis, a test score or a single brain score.
         Compare a block only with your own earlier performance on the same task.
       </p>
+      <p className="fine" data-testid="separate-blocks-evidence">
+        Why no single score: a component analysis of a commercial attention battery found that no
+        subtest measures one construct, and transfer reviews find gains track the trained component
+        rather than a general factor. Comparing like with like is therefore more informative.{" "}
+        <a
+          href="https://pubmed.ncbi.nlm.nih.gov/29270605/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Woutersen et al. 2017
+        </a>{" "}
+        <span className="pmid">PMID 29270605</span>{" "}
+        <a
+          href="https://pubmed.ncbi.nlm.nih.gov/31939109/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Sala &amp; Gobet 2020
+        </a>{" "}
+        <span className="pmid">PMID 31939109</span>{" "}
+        <a
+          href="https://pubmed.ncbi.nlm.nih.gov/29721646/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Webb et al. 2018
+        </a>{" "}
+        <span className="pmid">PMID 29721646</span>
+      </p>
+
+      {results.length > 0 ? (
+        <div className="session-snapshot" aria-label="Session at a glance">
+          <div className="snapshot-item">
+            <span className="snapshot-value">{results.length}</span>
+            <span className="snapshot-label">blocks completed</span>
+          </div>
+          <div className="snapshot-item">
+            <span className="snapshot-value">
+              {new Set(results.map((result) => result.mechanic)).size}
+            </span>
+            <span className="snapshot-label">skills practised</span>
+          </div>
+          {motivation ? (
+            <div className="snapshot-item">
+              <span className="snapshot-value">+{motivation.banked}</span>
+              <span className="snapshot-label">cosmetic momentum</span>
+            </div>
+          ) : null}
+        </div>
+      ) : null}
 
       {results.length === 0 ? (
         <p className="notice">No results yet. Start a session to measure a block.</p>
@@ -792,6 +861,18 @@ export function ResultsScreen({
           ))}
           <li>A change in one session is not evidence of durable improvement.</li>
         </ul>
+        <p className="fine" data-testid="everyday-function-evidence">
+          Everyday-function transfer is under-investigated in healthy adults. The largest reviews
+          find trained-task and near-transfer gains, not an established everyday benefit.{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/24607830/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Kelly et al. 2014
+          </a>{" "}
+          <span className="pmid">PMID 24607830</span>
+        </p>
       </aside>
 
       <SymptomCheckin sessionId={sessionId} onLogged={onAdverseLogged} />

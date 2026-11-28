@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 3);
+    expect(links).toHaveLength(mechanicCitations + 75);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -23,5 +23,58 @@ describe("evidence citation rows", () => {
       expect(link.getAttribute("target")).toBe("_blank");
       expect(link.getAttribute("rel")).toContain("noreferrer");
     }
+    const gradient = screen.getByTestId("transfer-gradient-evidence");
+    expect(gradient.textContent).toMatch(/far transfer rarely occurs/i);
+    expect(gradient.querySelector("a")?.getAttribute("href")).toBe(
+      "https://pubmed.ncbi.nlm.nih.gov/29276344/",
+    );
+    const support = screen.getByTestId("transfer-support-evidence");
+    expect(support.textContent).toMatch(/task-specific/i);
+    expect(support.querySelectorAll("a")).toHaveLength(9);
+    expect(screen.getByText(/strategy training improved trained EF/i)).toBeTruthy();
+    const mechanism = screen.getByTestId("mechanism-evidence");
+    expect(mechanism.textContent).toMatch(/mechanism markers/i);
+    expect(mechanism.querySelectorAll("a")).toHaveLength(7);
+    expect(screen.getByText(/gamified mHealth raised activity short-term/i)).toBeTruthy();
+    expect(mechanism.textContent).toMatch(/neurofeedback of neural signals rarely improved/i);
+    expect(screen.getByText(/lacked protocol guidance and process checks/i)).toBeTruthy();
+    expect(screen.getByText(/insufficient evidence neurofeedback treats fatigue/i)).toBeTruthy();
+    expect(screen.getByText(/blind placebo-controlled neurofeedback showed no neurocognitive gain/i)).toBeTruthy();
+    expect(screen.getByText(/null-spanning confidence intervals/i)).toBeTruthy();
+    const notSupported = screen.getByTestId("not-supported-list");
+    expect(notSupported.textContent).toMatch(/ADHD symptom treatment/i);
+    expect(notSupported.textContent).toMatch(/Everyday-function benefit/i);
+    expect(notSupported.textContent).toMatch(/combining exercise/i);
+    expect(notSupported.textContent).toMatch(/baseline expectancy/i);
+    expect(notSupported.textContent).toMatch(/mood-disorder treatment/i);
+    expect(notSupported.textContent).toMatch(/active controls/i);
+    expect(notSupported.textContent).toMatch(/dementia-prevention/i);
+    expect(notSupported.textContent).toMatch(/validated screening tool/i);
+    expect(notSupported.textContent).toMatch(/replace established interventions/i);
+    expect(notSupported.textContent).toMatch(/child-development or academic/i);
+    expect(notSupported.textContent).toMatch(/durable mood benefit/i);
+    expect(notSupported.textContent).toMatch(/validated baseline profile/i);
+    expect(screen.getByText(/too few prognostic studies to predict who benefits/i)).toBeTruthy();
+    expect(screen.getByText(/no binaural-beats claim/i)).toBeTruthy();
+    expect(screen.getByText(/validated screening tests need formal accuracy evidence/i)).toBeTruthy();
+    expect(screen.getByText(/even clinical mood training had small, highly variable effects/i)).toBeTruthy();
+    expect(screen.getByText(/daily-living gains were small and did not last/i)).toBeTruthy();
+    expect(notSupported.textContent).toMatch(/dementia prevention claim/i);
+    expect(notSupported.textContent).toMatch(/broad transfer to untrained domains/i);
+    expect(notSupported.textContent).toMatch(/domain-specific leisure-game gains/i);
+    expect(screen.getByText(/commercial game gains were domain-selective/i)).toBeTruthy();
+    expect(notSupported.textContent).toMatch(/transfer to ADHD symptoms/i);
+    expect(notSupported.textContent).toMatch(/child WM gains did not reach academics/i);
+    expect(notSupported.textContent).toMatch(/isolated cognitive stimulation showed no benefit/i);
+    expect(screen.getByText(/balance gains came from movement-based exergames/i)).toBeTruthy();
+    expect(notSupported.textContent).toMatch(/everyday-life generalization remains unresolved/i);
+    expect(screen.getByText(/no clinical benefit claim/i)).toBeTruthy();
+    expect(screen.getByText(/training did not improve general cognition/i)).toBeTruthy();
+    expect(screen.getByText(/only 7 of 18 commercial programs/i)).toBeTruthy();
+    expect(notSupported.querySelectorAll("a")).toHaveLength(32);
+    expect(screen.getByText(/lacked everyday-function indicators/i)).toBeTruthy();
+    expect(screen.getByText(/game scores correlate only moderately/i)).toBeTruthy();
+    expect(screen.getByText(/behavior gains lacked active controls/i)).toBeTruthy();
+    expect(screen.getByText(/combined training added no memory or global-cognition benefit/i)).toBeTruthy();
   });
 });

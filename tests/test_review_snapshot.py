@@ -24,28 +24,79 @@ class ReviewSnapshotTest(unittest.TestCase):
     def setUpClass(cls):
         cls.entries = parse_entries(load_table())
 
+    def test_trial_dossier_lists_every_focus_test(self):
+        focus_tests = (
+            "Task Switch",
+            "Flanker",
+            "Spatial Span",
+            "Mental Rotation",
+            "Prospective Memory",
+            "Paired Associates",
+            "Change Detection",
+            "Visual Search",
+            "Digit Symbol",
+            "Digit Span",
+        )
+        for rel in (
+            "docs/research/TRIAL_READINESS.md",
+            "docs/research/DESIGN_IMPLICATIONS.md",
+        ):
+            doc = (ROOT / rel).read_text(encoding="utf-8")
+            for name in focus_tests:
+                self.assertIn(name, doc, f"{name} missing from {rel}")
+
+    def test_data_dictionary_defines_span_metrics(self):
+        dictionary = (ROOT / "docs" / "research" / "DATA_DICTIONARY.md").read_text(
+            encoding="utf-8"
+        )
+        for field in (
+            "mean_span",
+            "max_span",
+            "forward_accuracy",
+            "backward_accuracy",
+        ):
+            self.assertIn(field, dictionary)
+
+    def test_research_readme_counts_match_the_table(self):
+        readme = (ROOT / "docs" / "research" / "README.md").read_text(encoding="utf-8")
+        match = re.search(
+            r"\*\*Records:\*\* (\d+) included \((\d+) primary, (\d+) context\), (\d+) outcomes",
+            readme,
+        )
+        self.assertIsNotNone(match, "records line missing from research README")
+        assert match is not None
+        roles = Counter(entry.synthesis_role for entry in self.entries)
+        self.assertEqual(
+            (int(match.group(1)), int(match.group(4))),
+            (len(self.entries), sum(len(entry.outcomes) for entry in self.entries)),
+        )
+        self.assertEqual(
+            (int(match.group(2)), int(match.group(3))),
+            (roles["primary"], roles["context"]),
+        )
+
     def test_record_and_outcome_totals(self):
-        self.assertEqual(len(self.entries), 124)
-        self.assertEqual(sum(len(entry.outcomes) for entry in self.entries), 286)
+        self.assertEqual(len(self.entries), 229)
+        self.assertEqual(sum(len(entry.outcomes) for entry in self.entries), 500)
 
     def test_synthesis_role_split(self):
         roles = Counter(entry.synthesis_role for entry in self.entries)
-        self.assertEqual(roles["primary"], 90)
-        self.assertEqual(roles["context"], 34)
+        self.assertEqual(roles["primary"], 103)
+        self.assertEqual(roles["context"], 126)
 
     def test_modality_split(self):
         modalities = Counter(entry.modality for entry in self.entries)
-        self.assertEqual(modalities["cct"], 45)
-        self.assertEqual(modalities["neurofeedback"], 17)
-        self.assertEqual(modalities["multimodal"], 17)
-        self.assertEqual(modalities["ave"], 6)
-        self.assertEqual(modalities["multi_intervention"], 5)
+        self.assertEqual(modalities["cct"], 110)
+        self.assertEqual(modalities["neurofeedback"], 22)
+        self.assertEqual(modalities["multimodal"], 19)
+        self.assertEqual(modalities["ave"], 7)
+        self.assertEqual(modalities["multi_intervention"], 16)
         self.assertEqual(modalities["safety"], 8)
-        self.assertEqual(modalities["engagement"], 26)
+        self.assertEqual(modalities["engagement"], 47)
 
     def test_identifier_status_split(self):
         status = Counter(entry.doi_status for entry in self.entries)
-        self.assertEqual(status["verified"], 113)
+        self.assertEqual(status["verified"], 218)
         self.assertEqual(status["preprint"], 4)
         self.assertEqual(status["unverified"], 7)
 

@@ -46,20 +46,32 @@ interface HomeScreenProps {
 
 function MechanicCard({
   meta,
+  compact,
   onFocus,
 }: {
   meta: MechanicMeta;
+  compact: boolean;
   onFocus: (mechanic: MechanicId) => void;
 }) {
   return (
-    <article className="card mechanic-card">
+    <article className={`card mechanic-card${compact ? " mechanic-card-compact" : ""}`}>
       <div className="card-top">
         <h3>{meta.name}</h3>
         <EvidenceBadge level={meta.claimLevel} />
       </div>
       <p className="muted">{meta.tagline}</p>
-      <p>{meta.claim}</p>
-      <p className="fine">{meta.qualifier}</p>
+      {compact ? (
+        <details className="mechanic-details">
+          <summary>Why this task</summary>
+          <p>{meta.claim}</p>
+          <p className="fine">{meta.qualifier}</p>
+        </details>
+      ) : (
+        <>
+          <p>{meta.claim}</p>
+          <p className="fine">{meta.qualifier}</p>
+        </>
+      )}
       <div className="hero-actions">
         <Button variant="ghost" onClick={() => onFocus(meta.id)}>
           Focus {meta.name}
@@ -68,6 +80,8 @@ function MechanicCard({
     </article>
   );
 }
+
+const CORE_MECHANICS = new Set<MechanicId>(["nback", "gonogo", "reasoning", "speed"]);
 
 function formatDate(iso: string): string {
   const date = new Date(iso);
@@ -145,6 +159,18 @@ function PracticePlan({
       </p>
       <p className="fine">
         Same time and place each day works best — morning sessions form stronger habits.
+      </p>
+      <p className="fine" data-testid="plan-evidence">
+        Making a specific plan can quiet an unfulfilled intention; pairing it with something you
+        enjoy may help follow-through, though that effect can fade.{" "}
+        <a href="https://pubmed.ncbi.nlm.nih.gov/21688924/" target="_blank" rel="noreferrer">
+          Masicampo &amp; Baumeister 2011
+        </a>{" "}
+        <span className="pmid">PMID 21688924</span> ·{" "}
+        <a href="https://pubmed.ncbi.nlm.nih.gov/25843979/" target="_blank" rel="noreferrer">
+          Milkman et al. 2014
+        </a>{" "}
+        <span className="pmid">PMID 25843979</span>
       </p>
       <div className="plan-fields">
         <label>
@@ -379,6 +405,7 @@ export function HomeScreen({
   onDismissHeavyUse,
   onDismissMilestones,
 }: HomeScreenProps) {
+  const allMechanics = Object.values(MECHANIC_META);
   const lapsed =
     history.length > 0 && !lastDaysActivity(history).some((day) => day.active);
   const farCheckDue = isFarCheckDue(farChecks);
@@ -386,38 +413,46 @@ export function HomeScreen({
   return (
     <section className="screen home-screen">
       <div className="hero">
-        <p className="eyebrow">Evidence-led practice</p>
-        <h1>Short sessions. Specific skills. Honest claims.</h1>
-        <p className="lede">
-          Noesis trains working memory, response inhibition, reasoning and processing speed,
-          and measures each separately. There is no single brain score.
-        </p>
-        <button
-          type="button"
-          className="start-cta"
-          onClick={hasSession ? onContinue : onStart}
-          data-testid="start-session"
-        >
-          <span className="start-cta-label">{hasSession ? "Resume session" : "Start session"}</span>
-          <span className="start-cta-meta">
-            One click · about {sessionLength === "quick" ? "5" : "8"} minutes · no flashing
-          </span>
-        </button>
-        <div className="hero-actions hero-actions-secondary">
-          {hasSession ? (
-            <Button variant="subtle" onClick={onStart}>
-              Start a new session
+        <div className="hero-copy">
+          <p className="eyebrow">Evidence-led practice</p>
+          <h1>Short sessions. Specific skills. Honest claims.</h1>
+          <p className="lede">
+            Noesis trains working memory, response inhibition, reasoning and processing speed,
+            and measures each separately. There is no single brain score.
+          </p>
+          <button
+            type="button"
+            className="start-cta"
+            onClick={hasSession ? onContinue : onStart}
+            data-testid="start-session"
+          >
+            <span className="start-cta-label">{hasSession ? "Resume session" : "Start session"}</span>
+            <span className="start-cta-meta">
+              One click · about {sessionLength === "quick" ? "5" : "8"} minutes · no flashing
+            </span>
+          </button>
+          <div className="hero-actions hero-actions-secondary">
+            {hasSession ? (
+              <Button variant="subtle" onClick={onStart}>
+                Start a new session
+              </Button>
+            ) : null}
+            <Button variant="subtle" onClick={onMenu}>
+              Browse tests
             </Button>
-          ) : null}
-          <Button variant="subtle" onClick={onMenu}>
-            Browse tests
-          </Button>
-          <Button variant="subtle" onClick={onHistory}>
-            View history
-          </Button>
-          <Button variant="subtle" onClick={onEvidence}>
-            Read the evidence
-          </Button>
+            <Button variant="subtle" onClick={onHistory}>
+              View history
+            </Button>
+            <Button variant="subtle" onClick={onEvidence}>
+              Read the evidence
+            </Button>
+          </div>
+        </div>
+        <div className="hero-visual" aria-hidden="true">
+          <div className="focus-orb">
+            <span className="orb-ring" />
+            <span className="orb-core">N</span>
+          </div>
         </div>
       </div>
 
@@ -466,6 +501,17 @@ export function HomeScreen({
             Two minutes of word recognition, kept separate from practice. It checks whether
             training reaches untrained memory — which reviews usually find it does not.
           </p>
+          <p className="fine" data-testid="far-check-evidence">
+            No convincing far transfer was found in the working-memory training meta-analysis.{" "}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/22612437/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Melby-Lervåg &amp; Hulme 2013
+            </a>{" "}
+            <span className="pmid">PMID 22612437</span>
+          </p>
           <div className="hero-actions">
             <Button variant="ghost" onClick={onStartFarCheck}>
               Start far check
@@ -480,8 +526,13 @@ export function HomeScreen({
       ) : null}
 
       <div className="grid">
-        {Object.values(MECHANIC_META).map((meta) => (
-          <MechanicCard key={meta.id} meta={meta} onFocus={onFocusMechanic} />
+        {allMechanics.map((meta) => (
+          <MechanicCard
+            key={meta.id}
+            meta={meta}
+            compact={!CORE_MECHANICS.has(meta.id)}
+            onFocus={onFocusMechanic}
+          />
         ))}
       </div>
 
@@ -494,6 +545,27 @@ export function HomeScreen({
           <p>
             Spaced retrieval works best on what you almost know. One focused session
             re-tests just this task.
+          </p>
+          <p className="fine" data-testid="weakest-link-evidence">
+            Testing yourself beats restudying in the literature, and spaced practice outperforms
+            massed practice across retention intervals; these are group-level findings, not a
+            personal dose target.{" "}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/25150680/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Rowland 2014
+            </a>{" "}
+            <span className="pmid">PMID 25150680</span> ·{" "}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/16719566/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Cepeda et al. 2006
+            </a>{" "}
+            <span className="pmid">PMID 16719566</span>
           </p>
           <div className="hero-actions">
             <Button

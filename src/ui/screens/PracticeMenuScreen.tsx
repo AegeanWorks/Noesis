@@ -302,11 +302,11 @@ function formatMeanSpan(value: number): string {
   return value.toFixed(1);
 }
 
-function spatialSpanLevels(history: readonly SessionRecord[]): SpatialSpanLevel[] {
+function spanLevelsFor(history: readonly SessionRecord[], mechanic: "spatial" | "digit"): SpatialSpanLevel[] {
   const longestByLevel = new Map<number, number>();
   for (const record of history) {
     for (const result of record.results) {
-      if (result.mechanic !== "spatial") continue;
+      if (result.mechanic !== mechanic) continue;
       const level = result.difficulty;
       const maxSpan = result.metrics.max_span;
       if (
@@ -318,11 +318,15 @@ function spatialSpanLevels(history: readonly SessionRecord[]): SpatialSpanLevel[
       }
     }
   }
-  return costLevelsFor(history, "spatial", "mean_span").map((entry) => ({
+  return costLevelsFor(history, mechanic, "mean_span").map((entry) => ({
     ...entry,
     delta: entry.delta === null ? null : Math.round(entry.delta * 10) / 10,
     longest: longestByLevel.get(entry.level) ?? 0,
   }));
+}
+
+function spatialSpanLevels(history: readonly SessionRecord[]): SpatialSpanLevel[] {
+  return spanLevelsFor(history, "spatial");
 }
 
 function spanChange(entry: SpatialSpanLevel): { direction: string; copy: string } {
@@ -344,7 +348,7 @@ function spanChange(entry: SpatialSpanLevel): { direction: string; copy: string 
   };
 }
 
-function spatialSpanLine(entry: SpatialSpanLevel): string {
+function spanLineFor(entry: SpatialSpanLevel, mechanic: "spatial" | "digit"): string {
   const change =
     entry.previous === null
       ? "first block at this level"
@@ -353,15 +357,23 @@ function spatialSpanLine(entry: SpatialSpanLevel): string {
         : entry.delta !== null && entry.delta > 0
           ? `improved +${formatMeanSpan(entry.delta)} vs previous block`
           : `worsened ${formatMeanSpan(entry.delta ?? 0)} vs previous block`;
-  return `Spatial span L${entry.level}: last mean ${formatMeanSpan(entry.last)} · longest ${Math.round(entry.longest)} · ${change}`;
+  return `${mechanic === "digit" ? "Digit" : "Spatial"} span L${entry.level}: last mean ${formatMeanSpan(entry.last)} · longest ${Math.round(entry.longest)} · ${change}`;
 }
 
-function SpanTrendCard({ levels }: { levels: readonly SpatialSpanLevel[] }) {
+function SpanTrendCard({
+  levels,
+  mechanic = "spatial",
+}: {
+  levels: readonly SpatialSpanLevel[];
+  mechanic?: "spatial" | "digit";
+}) {
+  const prefix = mechanic === "digit" ? "digit-span" : "spatial-span";
+  const label = mechanic === "digit" ? "Digit Span" : "Spatial Span";
   return (
-    <section className="card switch-cost-card" data-testid="spatial-span-trend">
+    <section className="card switch-cost-card" data-testid={`${prefix}-trend`}>
       <div className="card-top">
         <div>
-          <p className="eyebrow">Spatial Span</p>
+          <p className="eyebrow">{label}</p>
           <h2>Mean span by level</h2>
         </div>
       </div>
@@ -375,7 +387,7 @@ function SpanTrendCard({ levels }: { levels: readonly SpatialSpanLevel[] }) {
           return (
             <div
               className="switch-cost-level"
-              data-testid={`spatial-span-level-${entry.level}`}
+              data-testid={`${prefix}-level-${entry.level}`}
               key={entry.level}
             >
               <div className="switch-cost-head">
@@ -396,7 +408,7 @@ function SpanTrendCard({ levels }: { levels: readonly SpatialSpanLevel[] }) {
               </p>
               <p
                 className={`switch-cost-change switch-cost-change-${change.direction}`}
-                data-testid={`spatial-span-change-${entry.level}`}
+                data-testid={`${prefix}-change-${entry.level}`}
                 data-direction={change.direction}
               >
                 {change.copy}
@@ -425,7 +437,7 @@ interface DualMetricLevel {
 
 function dualMetricLevels(
   history: readonly SessionRecord[],
-  mechanic: "rotation" | "paired" | "change",
+  mechanic: "rotation" | "paired" | "change" | "symbol" | "search",
 ): DualMetricLevel[] {
   const levels = new Map<
     number,
@@ -549,6 +561,14 @@ function DualMetricTrendCard({
 
 function rotationLevels(history: readonly SessionRecord[]): DualMetricLevel[] {
   return dualMetricLevels(history, "rotation");
+}
+
+function symbolTrendLevels(history: readonly SessionRecord[]): DualMetricLevel[] {
+  return dualMetricLevels(history, "symbol");
+}
+
+function searchTrendLevels(history: readonly SessionRecord[]): DualMetricLevel[] {
+  return dualMetricLevels(history, "search");
 }
 
 function rotationLine(entry: DualMetricLevel): string {
@@ -879,7 +899,12 @@ function TestCard({
     mechanic === "spatial" && level !== null
       ? (spatialSpanLevels(history).find((entry) => entry.level === level) ?? null)
       : null;
-  const spanLine = spanLevel ? spatialSpanLine(spanLevel) : null;
+  const spanLine = spanLevel ? spanLineFor(spanLevel, "spatial") : null;
+  const digitSpanLevel =
+    mechanic === "digit" && level !== null
+      ? (spanLevelsFor(history, "digit").find((entry) => entry.level === level) ?? null)
+      : null;
+  const digitSpanLine = digitSpanLevel ? spanLineFor(digitSpanLevel, "digit") : null;
   const rotationLevel =
     mechanic === "rotation" && level !== null
       ? (rotationLevels(history).find((entry) => entry.level === level) ?? null)
@@ -890,6 +915,16 @@ function TestCard({
       ? (pairedLevels(history).find((entry) => entry.level === level) ?? null)
       : null;
   const pairedTrendLine = pairedLevel ? pairedLine(pairedLevel) : null;
+  const symbolLevel =
+    mechanic === "symbol" && level !== null
+      ? (symbolTrendLevels(history).find((entry) => entry.level === level) ?? null)
+      : null;
+  const symbolTrendLine = symbolLevel ? dualMetricLine(symbolLevel, "Digit Symbol") : null;
+  const searchLevel =
+    mechanic === "search" && level !== null
+      ? (searchTrendLevels(history).find((entry) => entry.level === level) ?? null)
+      : null;
+  const searchTrendLine = searchLevel ? dualMetricLine(searchLevel, "Visual Search") : null;
   const changeLevel =
     mechanic === "change" && level !== null
       ? (changeLevels(history).find((entry) => entry.level === level) ?? null)
@@ -911,25 +946,28 @@ function TestCard({
         <EvidenceBadge level={meta.claimLevel} />
       </div>
       <p>{meta.brief}</p>
-      <p className="fine">
-        <strong>What the evidence supports:</strong> {meta.claim}
-      </p>
-      <p className="fine">
-        <strong>What it does not claim:</strong> {meta.notClaimed.join(", ")}.
-      </p>
-      {source ? (
+      <details className="menu-evidence">
+        <summary>Evidence &amp; claim</summary>
         <p className="fine">
-          <strong>Primary source:</strong>{" "}
-          <a
-            href={`https://pubmed.ncbi.nlm.nih.gov/${source.pmid}/`}
-            target="_blank"
-            rel="noreferrer"
-          >
-            {source.label}
-          </a>{" "}
-          <span className="pmid">PMID {source.pmid}</span>
+          <strong>What the evidence supports:</strong> {meta.claim}
         </p>
-      ) : null}
+        <p className="fine">
+          <strong>What it does not claim:</strong> {meta.notClaimed.join(", ")}.
+        </p>
+        {source ? (
+          <p className="fine">
+            <strong>Primary source:</strong>{" "}
+            <a
+              href={`https://pubmed.ncbi.nlm.nih.gov/${source.pmid}/`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {source.label}
+            </a>{" "}
+            <span className="pmid">PMID {source.pmid}</span>
+          </p>
+        ) : null}
+      </details>
       <p className="menu-stats">
         {stats.last
           ? `Last ${level !== null ? `L${level} ` : ""}${percent(
@@ -954,9 +992,24 @@ function TestCard({
           {spanLine}
         </p>
       ) : null}
+      {digitSpanLine ? (
+        <p className="fine menu-digit-span" data-testid="menu-digit-span">
+          {digitSpanLine}
+        </p>
+      ) : null}
       {rotationTrendLine ? (
         <p className="fine menu-rotation-trend" data-testid="menu-rotation-trend">
           {rotationTrendLine}
+        </p>
+      ) : null}
+      {symbolTrendLine ? (
+        <p className="fine menu-symbol-trend" data-testid="menu-symbol-trend">
+          {symbolTrendLine}
+        </p>
+      ) : null}
+      {searchTrendLine ? (
+        <p className="fine menu-search-trend" data-testid="menu-search-trend">
+          {searchTrendLine}
         </p>
       ) : null}
       {pairedTrendLine ? (
@@ -1094,6 +1147,9 @@ function HistoryPanel({
   const costLevels = switchCostLevels(history);
   const interferenceLevels = flankerCostLevels(history);
   const spanLevels = spatialSpanLevels(history);
+  const digitSpanLevels = spanLevelsFor(history, "digit");
+  const symbolTrendLevelsForHistory = symbolTrendLevels(history);
+  const searchTrendLevelsForHistory = searchTrendLevels(history);
   const rotationTrendLevels = rotationLevels(history);
   const pairedTrendLevels = pairedLevels(history);
   const changeTrendLevels = changeLevels(history);
@@ -1148,6 +1204,38 @@ function HistoryPanel({
           Stopping early is not a failure; it is recorded so the study team can understand
           real-world use. This summary stays on this device.
         </p>
+        <p className="fine" data-testid="adherence-evidence">
+          <strong>What the literature says:</strong> in a meta-analysis of 55 randomised trials
+          (4,455 older adults), training effects were significant when engagement or persistence
+          exceeded 60% or adherence exceeded 80%. A review of behaviour-change techniques in 90 trials
+          found self-monitoring associated with higher adherence, while person-delivered feedback and
+          non-specific rewards tracked lower effects. Those are study-level subgroup observations, not
+          a personal target or a promise of benefit.{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/38266127/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Li et al. 2024
+          </a>{" "}
+          <span className="pmid">PMID 38266127</span>{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/30881315/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Clausen et al. 2019
+          </a>{" "}
+          <span className="pmid">PMID 30881315</span>{" "}
+          <a
+            href="https://pubmed.ncbi.nlm.nih.gov/35157209/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Peeters et al. 2023
+          </a>{" "}
+          <span className="pmid">PMID 35157209</span>
+        </p>
       </section>
 
       {costLevels.length > 0 ? (
@@ -1175,6 +1263,27 @@ function HistoryPanel({
       ) : null}
 
       {spanLevels.length > 0 ? <SpanTrendCard levels={spanLevels} /> : null}
+      {digitSpanLevels.length > 0 ? <SpanTrendCard levels={digitSpanLevels} mechanic="digit" /> : null}
+      {symbolTrendLevelsForHistory.length > 0 ? (
+        <DualMetricTrendCard
+          levels={symbolTrendLevelsForHistory}
+          testId="symbol-trend"
+          prefix="symbol"
+          eyebrow="Digit Symbol"
+          title="Accuracy and response time by level"
+          description="Within-level comparison only. Higher accuracy and shorter response time are better; these are descriptive practice values, not a diagnosis."
+        />
+      ) : null}
+      {searchTrendLevelsForHistory.length > 0 ? (
+        <DualMetricTrendCard
+          levels={searchTrendLevelsForHistory}
+          testId="search-trend"
+          prefix="search"
+          eyebrow="Visual Search"
+          title="Accuracy and response time by level"
+          description="Within-level comparison only. Higher accuracy and shorter response time are better; these are descriptive practice values, not a diagnosis."
+        />
+      ) : null}
 
       {rotationTrendLevels.length > 0 ? (
         <RotationTrendCard levels={rotationTrendLevels} />

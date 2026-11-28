@@ -425,6 +425,762 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Decision**: Add d′ (log-linear-corrected hit rate minus false-alarm rate) to Go/No-Go metrics and show it as a primary result metric alongside accuracy and impulse errors. Add a result note explaining that d′ corrects for the tendency to respond or withhold, that higher is better, and that it is descriptive rather than diagnostic. No new mechanic and no processing-speed claim.
 - **Consequences**: The Go/No-Go result card gains a bias-corrected sensitivity tile and note. No evidence-table record or review count changes; engine and UI tests cover the metric and the note.
 
+### ADR-060: Working-Memory Residual Extraction (D7 Partial Closure)
+- **Date**: 2026-11-22
+- **Status**: Accepted
+- **Context**: The review logs 973 rule-eligible PubMed reviews as not extracted (deviation D7). Working-memory transfer and durability are core Noesis cells whose strongest records were narrative-only or single-review citations, so near-versus-far transfer and six-month durability were quoted without a consolidated quantitative basis.
+- **Decision**: Extract eight residual eligible working-memory reviews (PMIDs 32507890, 25298292, 31939109, 36958492, 33173503, 32738262, 25793607, 30652908) using PubMed MEDLINE abstracts for every field, entering only estimates printed in the abstract and leaving null where magnitude was not reported. Seven are primary and the predictor-methodology review is context. Update the composition counts in the evidence table, snapshot test, references, README, SEARCH_LOG, PROTOCOL and SYNTHESIS, and add their PMIDs to requirements R3, R7, R10 and R12.
+- **Consequences**: The table moves from 124/286 to 132/308 records/outcomes and revision v1.9. The train-the-component/measure-the-component rule and near-transfer-only claim now have multi-review support; durability beyond six months becomes a measured question, not an assumed benefit. D7 is partially closed with 965 eligible residuals still unextracted, and the snapshot test pins every quoted count.
+
+### ADR-061: Experimental Conjunction Visual Search Focus Test
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Section 6.1 excluded UFOV as proprietary, but ordinary conjunction search is not proprietary and can be shown as a static grid. Section 7 of NEW_MECHANIC_CANDIDATES.md records a targeted PubMed update: Zhang 2022 (PMID 35838486) trained healthy adults on conjunction search with behavioural and N2pc gains; Vialatte 2023 (PMID 36922549) and Bueichekú 2019 (PMID 30859709) are supporting narrative context only.
+- **Decision**: Add `search` as an experimental focus test: a static red-circle target among red-square and blue-circle distractors, with small and large grids alternating so a within-session set-size cost can be reported. Add one context evidence-table record (Zhang 2022) so the in-app citation resolves to the corpus; the other two sources stay narrative-only. No general-attention, reading or everyday-function claim; no flashing or rapid presentation.
+- **Consequences**: The review moves to 133 records and 310 outcomes (revision v2.0). The practice menu grows to twelve tests, adaptive levels and snapshot counts gain the new id, and the Evidence screen lists the citation. The new game is claim-bounded task practice with a task-specific set-size metric.
+
+### ADR-062: Evidence-Linked Adherence Note
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Menu History card already shows a local session-completion percentage, but gave no interpretation and no source. Li et al. 2024 (PMID 38266127) meta-analysed 55 RCTs (n=4,455) and found a cross-domain training effect of g=0.286 (95% CI 0.224-0.348), with significant effects above 60% engagement/persistence or 80% adherence; these are subgroup moderators, not dose targets.
+- **Decision**: Add Li 2024 as a primary evidence-table record, extract the two reported estimates, and extend the adherence card with a short, evidence-linked note that states the thresholds as study-level observations with an explicit "not a personal target or a promise of benefit" caveat and a PubMed link. Add requirement R71 and a UI test pinning the wording and link.
+- **Consequences**: The review moves to 134 records and 312 outcomes (revision v2.1) and D7 residuals fall to 964. The app's adherence feedback becomes traceable to evidence without turning a subgroup threshold into a user target.
+
+### ADR-063: Everyday-Function Caveat on Result Cards
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Results screen's "What this does not mean" list is claim hygiene without a source. Two residual eligible reviews directly address the right-hand end of the transfer gradient: Kelly 2014 (31 RCTs, healthy older adults) found trained-task and near-transfer gains but reported everyday function as largely under-investigated; Chandler 2016 (30 controlled studies, MCI) found small ADL, mood and metacognition effects and no quality-of-life effect.
+- **Decision**: Add both as primary evidence-table records with only the estimates printed in their abstracts, and extend the Results aside with one short, PubMed-linked caveat that everyday-function transfer is under-investigated and that a single block's gain is not an established daily-life benefit. Add requirement R72 and a UI test pinning the wording and link.
+- **Consequences**: The review moves to 136 records and 319 outcomes (revision v2.2), D7 residuals fall to 962, and every result view now states the transfer gradient's evidentiary limit next to its own numbers.
+
+### ADR-064: Linked Claim-Boundary List on the Evidence Screen
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Evidence screen already explains the transfer gradient and carries a Motivation-mode citation list, but the three claims Noesis refuses were scattered across mechanic qualifiers. Westwood et al. 2023 (PMID 36977764) supplies a strong blinded-outcome test of the clinical claim: 36 RCTs, no effect on ADHD total or hyperactivity symptoms, small setting-sensitive inattention effect, near-transfer working-memory gains only.
+- **Decision**: Add Westwood 2023 as a primary evidence-table record (entering magnitude only where the abstract's confidence bounds are internally reversed, with the inconsistency flagged), and add a short "What the review does not support" list on the Evidence screen linking the general-intelligence, ADHD-treatment and everyday-function boundaries. Add R73 and extend the citation test to cover the new links.
+- **Consequences**: The review moves to 137 records and 324 outcomes (revision v2.3), D7 residuals fall to 961, and the app's three claim boundaries are visible together with PubMed links rather than implied by separate mechanic notes.
+
+### ADR-065: Evidence-Linked Clock Option Note
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Settings already lets users hide the clock, but the rationale was local and unsourced. Wang et al. 2021 (PMID 32980574) meta-analysed 15 game-based training RCTs (759 older adults), reporting small near-domain gains and listing non-time-pressure formats among preferable design features, with game design moderating processing-speed effects.
+- **Decision**: Add Wang 2021 as a primary evidence-table record with its three reported g values and a null subgroup outcome, and add a short PubMed-linked note beside the clock option stating those findings as group-level context with an explicit no-personal-prescription caveat. Add R75 and a UI test.
+- **Consequences**: The review moves to 138 records and 328 outcomes (revision v2.4), D7 residuals fall to 960, and the pacing choice is traceable to evidence without turning a subgroup preference into a rule for every user.
+
+### ADR-066: Multimodal Synergy Claim Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The synthesis already cautioned that combination is not synergy, citing an earlier review. Wu et al. 2023 (PMID 37065695) provides a direct 21-RCT pooled test: combined training beat no intervention (SMD 0.29, 0.14-0.44) but not exercise alone (0.16, -0.04-0.35) or cognitive training alone (0.08, -0.13-0.30).
+- **Decision**: Add Wu 2023 as a primary multimodal record with the three head-to-head estimates, extend the Evidence screen's claim-boundary list with a fourth linked bullet, update R74 and the citation test, and note the finding in the older-adult synthesis.
+- **Consequences**: The review moves to 139 records and 331 outcomes (revision v2.5), D7 residuals fall to 959, and the app explicitly refuses the "combination is better" claim while still acknowledging the small effect versus no intervention.
+
+### ADR-067: Expectancy Is Not a Responder Predictor
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The review's measurement plan asks trials to measure expectancy, but the corpus had no record testing whether baseline expectancy predicts response. Motter et al. 2024 (PMID 38230719) followed 107 MCI patients for 78 weeks after computerized or crossword training and found no association between expectancy and cognitive, everyday or neural outcomes, and no treatment interaction.
+- **Decision**: Add Motter 2024 as a context record with its null associations, extend the Evidence screen's claim-boundary list with a fifth linked bullet, add R76, and update the synthesis measurement plan to say expectancy should be measured but not used for responder selection.
+- **Consequences**: The review moves to 140 records and 333 outcomes (revision v2.6), D7 is unchanged because the record came from a targeted search, and the app states that it does not personalise assignment by self-expectancy.
+
+### ADR-068: Clinical Mood Claim Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The app's symptom check-in records adverse experiences, and it makes no treatment claim. Woolf et al. 2022 (PMID 33913064) found moderate pooled cognitive and affective effects of cognitive training in adults with diagnosed major depressive disorder, but very few studies assessed everyday-function transfer; the population and claim are clinical, not consumer.
+- **Decision**: Add Woolf 2022 as a context record with null-valued narrative outcomes, and add a sixth linked boundary to the Evidence screen: no mood-disorder treatment claim from consumer brain training. Add R78 and extend the citation test.
+- **Consequences**: The review moves to 141 records and 336 outcomes (revision v2.7), D7 is unchanged, and the app's safety logging is explicitly separated from any therapeutic claim.
+
+### ADR-069: Digit Symbol Experimental Focus Test
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The lineup has simple reaction time (Speed Tap) and verbal paired associates, but no symbol-digit association speed task. A targeted PubMed search found no task-specific digit-symbol training meta-analysis; broad CCT and game-design reviews support small processing-speed near transfer (PMIDs 32011155, 32980574, 30998045).
+- **Decision**: Add `symbol` as a claim-bounded focus test with a static four-pair digit-shape legend, one target shape per trial and four digit buttons; report accuracy, mean response time and within-block response-time change. Cite the three broad reviews in the mechanic meta, document the narrative-only rationale in NEW_MECHANIC_CANDIDATES.md section 8, and add R79.
+- **Consequences**: The practice menu grows to thirteen tests with no new evidence-table record or count change. Adaptive levels, schema, AI-drive help and count assertions gain the new id; the game is static, silent and free of flashing.
+
+### ADR-070: Serious-Games Evidence Quality Caveat
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Noesis ships nine experimental game-like focus tests. Abd-Alrazaq et al. 2023 (PMID 37043277) pooled 11 RCTs of serious games in cognitively impaired older adults: verbal and nonverbal learning gains versus no/sham and nonverbal gains versus conventional training, but only 2-5 trials per comparison, small samples in 6 of 8 pooled studies, and an explicit conclusion that games should supplement rather than replace established interventions.
+- **Decision**: Add the review as a context record with null-valued narrative outcomes, record the caveat in NEW_MECHANIC_CANDIDATES.md section 8, and keep every game framed as claim-bounded task practice rather than a substitute for care.
+- **Consequences**: The review moves to 142 records and 338 outcomes (revision v2.8), D7 residuals fall to 958, and the game rationale carries the evidence-quality limitation next to the positive findings.
+
+### ADR-071: Linked Evidence on the Far-Check Card
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The home far-check card tells users that reviews usually find no transfer to untrained memory, but gave no source. Melby-Lervåg & Hulme 2013 (PMID 22612437) is already a primary record in the corpus and reports reliable working-memory training gains with no convincing generalization.
+- **Decision**: Add a short, PubMed-linked citation to the far-check card stating that no convincing far transfer was found in that meta-analysis, add R80, and pin the wording and link with a failing-first UI test.
+- **Consequences**: No evidence-table or count changes. The app's most prominent transfer caveat becomes click-through verifiable, and the test guards against the citation drifting away.
+
+### ADR-072: Linked Safety Evidence on Onboarding
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The safety screen asked about seizure history and clinician-advised exercise restrictions but gave no reason for either question. Both justifications are already in the corpus: the Epilepsy Foundation photosensitivity consensus (PMID 16146438) and FINGER's adverse-event profile (PMID 25771249).
+- **Decision**: Add a short, two-link "why we ask" note to the safety screen, add R81, and pin both PubMed links with a failing-first UI test.
+- **Consequences**: No evidence-table or count changes. The safety posture becomes auditable from the onboarding screen while remaining a design constraint, not medical advice.
+
+### ADR-073: FAIR-Linked Research Export Rationale
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: DATA_EXPORT_AND_REUSE.md cited two verified PMIDs that were not in the evidence table, and the research export panel gave no source for its documented file format. Wilkinson et al. 2016 (PMID 26978244) defines the FAIR principles; Maxwell et al. 2026 (PMID 41813053) found that data-sharing attitude surveys have weak measurement properties.
+- **Decision**: Add both as context records and link the FAIR paper from the research export panel, with R82 and a failing-first UI test. Keep consent explicit and revocable rather than inferring willingness.
+- **Consequences**: The review moves to 144 records and 340 outcomes (revision v2.9), both previously narrative-only citations resolve in-app, and the export rationale becomes click-through verifiable.
+
+### ADR-074: Linked Far-Transfer Synthesis
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Evidence screen's near/far transfer aside stated the central gradient without a source. Sala & Gobet 2017 (PMID 29276344) had been narrative-only in NEW_MECHANIC_CANDIDATES.md and synthesises three meta-analyses showing that effects shrink with design quality and far transfer rarely occurs.
+- **Decision**: Add Sala & Gobet 2017 as a context record, link it from the near/far aside, update R83 and the citation test, and keep the claim wording unchanged.
+- **Consequences**: The review moves to 145 records and 341 outcomes (revision v2.10) and the app's most important evidence claim becomes click-through verifiable without changing what it asserts.
+
+### ADR-075: Linked Metacognition Caveat on Confidence Ratings
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The result card's confidence note says the rating is a reflection, not metacognitive training, with no source. Sella et al. 2023 (PMID 36218025) meta-analysed 25 structured metacognitive-training studies (N=1,768) and found memory and metacognitive benefits alongside often-limited study quality.
+- **Decision**: Add Sella 2023 as a context record, extend the confidence note with a linked citation clarifying that a one-item prompt is not the structured intervention, add R84 and a failing-first UI test.
+- **Consequences**: The review moves to 146 records and 343 outcomes (revision v2.11) and the app's reflection-versus-intervention distinction becomes verifiable without changing the confidence feature itself.
+
+### ADR-076: Visual Search Context Citation
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Visual Search cited only Zhang 2022. Vialatte et al. 2023 (PMID 36922549) had been narrative-only in NEW_MECHANIC_CANDIDATES.md section 7 and reports a reading-accuracy signal from symbol-search game training in 21 children with reading disorders.
+- **Decision**: Add Vialatte 2023 as a context record with its single-group limitations flagged, add it as a second Visual Search citation, and record R85 so the reading result is never read as a healthy-user transfer claim.
+- **Consequences**: The review moves to 147 records and 344 outcomes (revision v2.12); both Visual Search sources resolve in-app and the game's brief keeps its task-practice-only claim.
+
+### ADR-077: Second JOL Source on the Confidence Note
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The pre-test confidence note cited one JOL meta-analysis. Double et al. 2018 (PMID 29161973) had been narrative-only in SEARCH_LOG and reports no overall JOL reactivity (g=0.054, -0.027 to 0.135) with moderate effects only for related materials.
+- **Decision**: Add Double 2018 as a context record with its pooled estimates and material-dependence flags, add it as a second link in the briefing confidence note, and record R86.
+- **Consequences**: The review moves to 148 records and 346 outcomes (revision v2.13) and the confidence caveat rests on two pooled estimates instead of one, without changing the prompt.
+
+### ADR-078: Motivation-Review Citation on Safeguards
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Evidence screen's Motivation safeguards cited gaming-disorder and gamification sources but not Buyle et al. 2022 (PMID 35989930), which had been narrative-only in SEARCH_LOG and directly addresses motivation in game-based interventions.
+- **Decision**: Add Buyle 2022 as a context record with its caution that a game format alone does not improve outcomes, add it to the safeguards citation list, and record R87. Rewards remain cosmetic and capped.
+- **Consequences**: The review moves to 149 records and 347 outcomes (revision v2.14) and the Motivation rationale now includes both the harm literature and the group-level motivation evidence with its limitation.
+
+### ADR-079: Game-Factor Meta-Analysis on Safeguards
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Smith & Basak 2023 (PMID 37531408) had been narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.4 and is the largest pooled estimate for video-game training (63 studies, N=2,079, g=0.25), with the additional finding that gameplay features rather than genre labels predict transfer.
+- **Decision**: Add it as a context record and a fifth Motivation-safeguards citation, with R88; keep all game claims at task-practice level rather than genre promises.
+- **Consequences**: The review moves to 150 records and 349 outcomes (revision v2.15) and the game-design rationale carries both the pooled effect and its feature-level caveat.
+
+### ADR-080: Spatial-Training Citation on Mental Rotation
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Mental Rotation cited Uttal 2013 only. Hawes et al. 2022 (PMID 35073120) is the larger spatial-training meta-analysis, reporting spatial-thinking g=0.49, maths transfer g=0.28, and that concrete materials outperformed computerized training — directly relevant to a screen-based game.
+- **Decision**: Add Hawes 2022 as a context record and a second Mental Rotation citation, with R89; keep the brief's no-academic-claim boundary.
+- **Consequences**: The review moves to 151 records and 351 outcomes (revision v2.16) and Mental Rotation's caveat rests on two pooled syntheses with an explicit modality limitation.
+
+### ADR-081: Action-Game Evidence on Safeguards
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Bediou et al. 2018 (PMID 29172564) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.4 and reports g=0.55 for habitual action-game players, g=0.34 in interventions against other games, and about 30 percent publication-bias inflation.
+- **Decision**: Add it as a context record and a sixth Motivation-safeguards citation, with R90, and keep the action-game exclusion on safety grounds documented alongside the effect estimate.
+- **Consequences**: The review moves to 152 records and 353 outcomes (revision v2.17) and the no-flashing exclusion is supported by both the safety literature and the game evidence with its bias caveat.
+
+### ADR-082: Inhibition Paradigm Citation on Go/No-Go
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: McGreen et al. 2024 (PMID 38309625) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.7 and reports a small effect of Go/No-Go and Stop-Signal training on food-related behaviour (g=-0.21), not cognitive transfer.
+- **Decision**: Add it as a context record and a third Go/No-Go citation, with R91; keep the brief's no-daily-impulse-control wording and the Stop-Signal exclusion.
+- **Consequences**: The review moves to 153 records and 354 outcomes (revision v2.18) and the inhibition claim boundary is backed by a pooled estimate showing the paradigm's actual outcome domain.
+
+### ADR-083: Neural Mechanism Citation on Visual Search
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Bueichekú et al. 2019 (PMID 30859709) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 7 and reports task-relevant resting-connectivity changes after 30 minutes of visual-search training in 42 adults, with no whole-network change and no everyday outcome.
+- **Decision**: Add it as a context record and a third Visual Search citation, with R92, so the neural adaptation is explicitly labelled a mechanism rather than a user benefit.
+- **Consequences**: The review moves to 154 records and 356 outcomes (revision v2.19) and the game's evidence list covers behavioural, clinical and neural levels with their respective limits.
+
+### ADR-084: Incentive-Design Evidence on Motivation Mode
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: de Buisonjé et al. 2022 (PMID 36201384) was narrative-only in BEHAVIORAL_ENGAGEMENT.md and reports that financial incentives improved activity, but self-funded deposits had lower uptake than rewards and loss frames were less effective than gain frames.
+- **Decision**: Add it as a context record and a seventh Motivation-safeguards citation, with R93; keep momentum cosmetic and capped with no real stakes or loss framing.
+- **Consequences**: The review moves to 155 records and 358 outcomes (revision v2.20) and the no-real-stakes design choice is backed by an uptake and framing result rather than only by harm-avoidance logic.
+
+### ADR-085: Autonomy and Reward Context on Motivation Mode
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Two engagement sources were narrative-only: Faraoni et al. 2023 (PMID 37469930) on hypernudging and autonomy, and Miendlarzewska et al. 2016 (PMID 26657967) on reward-driven memory bias. Both bear directly on why Noesis's momentum is conspicuous, cosmetic, optional and score-neutral.
+- **Decision**: Add both as context records and as Motivation-safeguards citations, with R94; keep the existing reward behaviour unchanged.
+- **Consequences**: The review moves to 157 records and 360 outcomes (revision v2.21) and the autonomy posture is documented with both a rights-based argument and a reward-learning mechanism.
+
+### ADR-086: Dropout Feasibility Citation on the Adherence Card
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Clausen et al. 2019 (PMID 30881315) was narrative-only in ADHERENCE_LOGGING.md and DATA_COLLECTION_AND_CONSENT.md and reports 38.5% and 57.1% dropout in two home-based pilot training arms, with completers liking the programme and no generalisation to standard tests.
+- **Decision**: Add it as a context record and a second adherence-card citation, with R95; keep early endings logged without judgement.
+- **Consequences**: The review moves to 158 records and 362 outcomes (revision v2.22) and the non-shaming adherence copy is backed by a feasibility result rather than only by design intention.
+
+### ADR-087: Measure-Validity Citation on Visual Search
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Woutersen et al. 2017 (PMID 29270605) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.1 and shows that none of the three UFOV subtests measures one clear construct, despite good ecological validity.
+- **Decision**: Add it as a context record and a fourth Visual Search citation, with R96; keep block-level single-construct reporting rather than a composite score.
+- **Consequences**: The review moves to 159 records and 363 outcomes (revision v2.23) and the app's measurement architecture is grounded in a construct-validity finding.
+
+### ADR-088: Data-Governance Citation on Research Export
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: O'Dea et al. 2026 (PMID 42443473) was narrative-only in DATA_COLLECTION_AND_CONSENT.md and argues for harmonised standards plus hybrid broad-and-dynamic consent to keep participant control as analytics evolve.
+- **Decision**: Add it as a context record and a second research-export citation beside FAIR, with R97; keep consent versioned and revocable.
+- **Consequences**: The review moves to 160 records and 364 outcomes (revision v2.24) and the research data path is grounded in both reuse and governance principles.
+
+### ADR-089: Monitoring-Accuracy Source on Confidence Note
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Hu et al. 2025 (PMID 40845062) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 8 and reports that stronger learners were slightly poorer at monitoring their own learning (meta-analysis N=2,406 plus replications).
+- **Decision**: Add it as a context record and a third confidence-note citation, with R98; keep the prompt explicitly non-diagnostic.
+- **Consequences**: The review moves to 161 records and 365 outcomes (revision v2.25) and the confidence caveat rests on reactivity, null-reactivity and monitoring-accuracy evidence.
+
+### ADR-090: UFOV Training Evidence on Visual Search
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Edwards et al. 2018 (PMID 29175362) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.1 and reports improved speed/attention, functional transfer and ten-year durability for proprietary UFOV training, but no transfer to other neuropsychological tests.
+- **Decision**: Add it as a context record and a fifth Visual Search citation beside the construct-purity critique, with R99; keep the app's transparent single-construct design.
+- **Consequences**: The review moves to 162 records and 367 outcomes (revision v2.26) and the game rationale records both the promise of functional transfer and the reasons Noesis does not implement that protocol.
+
+### ADR-091: I-PACE Model on Motivation Safeguards
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Brand et al. 2016 (PMID 27590829) was narrative-only in BEHAVIORAL_ENGAGEMENT.md and proposes that cue-reactivity, coping styles and reduced executive control maintain excessive Internet use.
+- **Decision**: Add it as a context record and a further Motivation-safeguards citation, with R100; keep real stakes, loss cues and push notifications out of the product.
+- **Consequences**: The review moves to 163 records and 368 outcomes (revision v2.27) and the no-cue design is grounded in an established process model.
+
+### ADR-092: Commercial-Program Claim Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Nguyen et al. 2022 (PMID 34251578) was narrative-only in NEW_MECHANIC_CANDIDATES.md and synthesised 43 commercial brain-training studies (N=2,636), finding near transfer but no robust general or everyday benefit.
+- **Decision**: Add it as a context record and a seventh Evidence-screen claim boundary, with R101; keep the app framed as task practice and enjoyment only.
+- **Consequences**: The review moves to 164 records and 370 outcomes (revision v2.28) and the central no-general-gain claim has direct pooled support.
+
+### ADR-093: Modality Boundary from Dual-Task Evidence
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Gao & Liu 2025 (PMID 40410069) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.3 and reports gait, balance, executive-function and fall-risk benefits from cognitive-motor dual-task training in community older adults.
+- **Decision**: Add it as a context record and an Evidence-screen modality boundary, with R102; state plainly that Noesis is screen-based and makes no motor benefit claim.
+- **Consequences**: The review moves to 165 records and 372 outcomes (revision v2.29) and the app's modality limits are explicit rather than implied.
+
+### ADR-094: Dual-Task Comparison on Modality Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Hao et al. 2025 (PMID 40304821) was narrative-only in NEW_MECHANIC_CANDIDATES.md section 6.3 and compares dual-task modes in 32 RCTs of MCI/dementia patients, finding executive-function gains only for motor-cognitive training.
+- **Decision**: Add it as a context record and a second citation on the no-motor-benefit boundary, with R103; keep the screen-based claim scope unchanged.
+- **Consequences**: The review moves to 166 records and 374 outcomes (revision v2.30) and the modality boundary covers both community and clinical dual-task evidence.
+
+### ADR-095: Placebo Evidence on the Intelligence Claim Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Foroughi et al. 2016 (PMID 27325761) was narrative-only in BEHAVIORAL_ENGAGEMENT.md and shows that suggestive recruitment alone produced apparent fluid-intelligence gains after one training hour, with no gain in controls.
+- **Decision**: Add it as a context record and a second citation on the no-intelligence-gain boundary, with R104; keep all claim wording neutral and non-suggestive.
+- **Consequences**: The review moves to 167 records and 375 outcomes (revision v2.31) and the app's refusal of IQ claims is backed by an experimental expectancy demonstration.
+
+### ADR-096: Planning and Reward-Cue Evidence in the App
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Three behavioral-engagement sources were narrative-only: Masicampo & Baumeister 2011 (planning quiets unfulfilled goals), Milkman et al. 2014 (temptation bundling raises then decays), and Dixon et al. 2010 (losses disguised as wins are as arousing as real wins).
+- **Decision**: Add all three as context records; cite the first two on the practice-plan card and the third beside the near-miss safeguard, with R105.
+- **Consequences**: The review moves to 170 records and 378 outcomes (revision v2.32) and the app's planning and no-fake-win UI copy becomes evidence-linked.
+
+### ADR-097: Reward-Structure Mechanisms on Bonus Design
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Three sources from BEHAVIORAL_ENGAGEMENT.md were narrative-only: Schultz 2016 (dopamine reward-prediction error), Li et al. 2016 (jackpot goal-gradient and rollover effects raise bets), and Larche et al. 2021 (rare loot-box rewards raise arousal and urge).
+- **Decision**: Add all three as context records and one grouped Evidence-safeguards citation justifying small, cosmetic, never-randomized bonuses, with R106.
+- **Consequences**: The review moves to 173 records and 381 outcomes (revision v2.33) and the cosmetic-reward design is grounded in established reward mechanisms.
+
+### ADR-098: Transfer Foundations and Near-Miss Mechanism
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Four behavioral/transfer sources were narrative-only: Clark et al. 2009 (near-misses recruit reward circuitry), Karbach & Kray 2009 (near exceeds far transfer), Gross et al. 2012 (modest trained-memory gain), and Llana et al. 2026 (trained spatial gains). Schultz 1998 is verified but falls outside the 2000-2026 review window and stays narrative-only.
+- **Decision**: Add the four in-window sources as context records; cite the three training studies on the transfer-gradient copy and the near-miss finding beside the existing safeguard, with R107.
+- **Consequences**: The review moves to 177 records and 387 outcomes (revision v2.34), the near/far gradient copy becomes evidence-linked, and the pre-window exception is documented rather than silently dropped.
+
+### ADR-099: Residual-Pool Transfer and Behaviour-Change Evidence
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Four directly relevant reviews remained unextracted in the logged eligible pool: Lampit et al. 2014 (CCT effect modifiers in healthy older adults), Peeters et al. 2023 (behaviour-change techniques and adherence), Luis-Ruiz et al. 2020 (near vs far transfer in children) and Vartanian et al. 2022 (neural correlates of WM training).
+- **Decision**: Add all four as context records; cite them on the Settings clock note, the adherence card and the transfer-gradient copy, with R108; retain the group-level-context caveat.
+- **Consequences**: The review moves to 181 records and 396 outcomes (revision v2.35), D7 residuals fall to 954, and three more UI surfaces become evidence-linked without dose prescriptions.
+
+### ADR-100: Digit Span as a Claim-Bounded Focus Test
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Verbal digit span is a distinct working-memory construct absent from the lineup; no task-specific digit-span training meta-analysis was found, but working-memory reviews (PMIDs 25793607, 32507890, 30998045, 35432071) support trained-task/near-transfer framing with smaller far transfer.
+- **Decision**: Add `digit` as an experimental focus test with static digit presentation, forward/backward recall and adaptive span; cite the four broad reviews in the mechanic meta, add R109, and keep it out of the default lineup.
+- **Consequences**: The app gains a tenth claim-bounded focus test with no new evidence records, no flashing or audio, and a brief that explicitly refuses general-memory, intelligence and everyday-function claims.
+
+### ADR-101: Active-Control Null on the Claim Boundaries
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Two eligible residual reviews were directly relevant to the app's honesty copy: Lee et al. 2026 (digital cognitive interventions non-significant versus active controls) and Vafa et al. 2025 (type, duration and education interact with outcomes).
+- **Decision**: Add both as context records; list the active-control null in the Evidence screen's "what the review does not support" set and cite the duration review on the transfer-gradient copy, with R110.
+- **Consequences**: The review moves to 183 records and 400 outcomes (revision v2.36), D7 residuals fall to 952, and the central active-control caveat now has direct pooled support.
+
+### ADR-102: Evidence for Per-Block Reporting
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Results screen already reported blocks separately and refused a single brain score, but gave no reason; construct-purity and transfer evidence explain why a composite would be misleading.
+- **Decision**: Add one citation line to the Results screen linking the no-subtest-is-one-construct critique and the training-outcome-similarity synthesis, with R111; keep all measurement copy descriptive.
+- **Consequences**: The app's central measurement-honesty statement becomes traceable to two verified sources without changing any claim level or evidence count.
+
+### ADR-103: Digit Span Within-Level Trend Card
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Digit Span was added as a tenth focus test but, unlike the other experimental games, had no per-level trend summary in the Menu history or Choose-a-test briefing.
+- **Decision**: Generalize the existing Spatial Span trend helpers and card to accept a mechanic, render a Digit Span variant with its own testids and the same descriptive caveats, and add a latest-same-level line to the Digit Span briefing, with R112.
+- **Consequences**: The new game now supports the same within-level comparison as Spatial Span; existing Spatial Span testids and claims are unchanged, and no evidence record or test count changes.
+
+### ADR-104: Retrieval Evidence on the Weakest-Link Card
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Home screen recommended focused re-testing of the weakest task but gave no reason, while two verified retrieval-practice meta-analyses were already in the corpus and uncited in the app.
+- **Decision**: Add one citation line to the weakest-link card linking the testing effect and distributed-practice syntheses, with R113; keep the group-level-context caveat.
+- **Consequences**: The focus suggestion becomes evidence-linked without changing the recommendation or any evidence count; sourced author-year labels were verified by E-utilities `efetch`.
+
+### ADR-105: Dementia and Diagnostic Claim Boundaries
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Evidence screen covered many claim boundaries but not dementia prevention or diagnosis. Gates et al. 2011 (low-quality MCI training gains, no prevention outcome) and Li et al. 2025 (validated unsupervised screening accuracy) were uncited eligible residual reviews.
+- **Decision**: Add both as context records and one new claim-boundary row stating that Noesis makes no dementia-prevention or diagnostic claim and is not a validated screening tool, with R114.
+- **Consequences**: The review moves to 185 records and 404 outcomes (revision v2.37), D7 residuals fall to 950, and the app's clinical limits become explicit rather than implied.
+
+### ADR-106: Project-Wide Citation Grounding
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The citation-grounding test scanned only EvidenceScreen; hardcoded PMIDs in Home, Settings, Results, Menu and ResearchDataPanel could drift without any gate noticing.
+- **Decision**: Extend the grounding test to every `.ts`/`.tsx` source under `src/ui`, reusing the corpus lookup and narrative allowlist, with R115.
+- **Consequences**: All 75 in-app citations are now covered by a single invariant; no app behaviour, claim level or evidence count changes.
+
+### ADR-107: Sync the Review Version Constant
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: `EVIDENCE_REVIEW_VERSION` still read v1.8 (2026-11-08) and the export test pinned that value, while the research README declared v2.37; exported datasets and the Settings screen were mislabelled.
+- **Decision**: Update the constant and the export test to v2.37, and add a guard test that fails whenever the constant no longer matches the README status line, with R116.
+- **Consequences**: Research exports and the UI now report the correct corpus revision, and any later revision bump must update the constant in the same change.
+
+### ADR-108: Digit Span Dogfood Proofs
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Digit Span was the only game without a committed browser proof script; its verification had lived in throwaway scripts, so the dogfooding convention was incomplete.
+- **Decision**: Add `digit-proof.mjs` and `digit-trend-proof.mjs`, adapted from the Spatial Span proofs with forward/backward answer logic, and capture screenshots plus console-error checks, with R117.
+- **Consequences**: Both proofs run against a built app with `?ai` enabled and pass; the project now has a repeatable gameplay and trend check for every game.
+
+### ADR-109: Keyboard Controls for Digit Span and Symbol
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Both Digit Span and Digit Symbol publish keyboard controls in their view metadata, but the SessionScreen keydown handler omitted them, so those controls silently did nothing.
+- **Decision**: Map digit keys 0-9 directly for `digit` and keys 1-4 to options 0-3 for `symbol`, with R118, and cover both with jsdom tests.
+- **Consequences**: The two newest focus tests are keyboard-accessible; jsdom tests and a real Edge key press both confirm the mapping.
+
+### ADR-110: Guard the Research README Counts
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The snapshot test pinned corpus counts in code, but the research README's canonical "Records" line could drift during evidence waves without any test noticing.
+- **Decision**: Parse that line in the snapshot test and assert its record, primary, context and outcome numbers match the table, with R119.
+- **Consequences**: Documentation, corpus and snapshot test now fail together if any one of them drifts; no app behaviour or evidence change.
+
+### ADR-111: Prospective-Memory Review on the Focus Test
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Prospective Memory focus test cited only the 2023 meta-analysis; a verified 2022 systematic review added a direct caveat about the process-based paradigm the app actually uses.
+- **Decision**: Add the review as a context record, cite it in the mechanic meta and state the process-based caveat in the brief, with R120; update the evidence version constant in the same change.
+- **Consequences**: The review moves to 186 records and 406 outcomes (revision v2.38), D7 residuals fall to 949, and the game's claim boundary is now explicit about the limits of its own paradigm.
+
+### ADR-112: Show All Briefing Citations
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: `TestBriefing` rendered only `meta.citations[0]` as the primary source, so secondary citations added for honest caveats were invisible to users before a block.
+- **Decision**: Render the remaining citations as a "Further reading" line with the same PubMed links and PMIDs, with R121; keep the primary-source line unchanged.
+- **Consequences**: Every mechanic's full citation list is now visible in its briefing; the Prospective Memory caveat source renders and no claim level or evidence count changes.
+
+### ADR-113: Serious-Games Caveat on the Evidence Screen
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Abd-Alrazaq et al. 2023 was already in the corpus and documented in the research rationale, but users could not see its conclusion that serious games should supplement, not replace, established interventions.
+- **Decision**: Add the record as a linked claim boundary on the Evidence screen with R122 and a negation-safe label.
+- **Consequences**: The app now states plainly that its games are not a substitute for care; no evidence count, claim level or version change.
+
+### ADR-114: Neural Markers Are Not a Benefit Claim
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Two eligible neuroimaging meta-analyses describe frontoparietal and subcortical activation changes after training, which are easily mistaken for evidence of broad cognitive benefit.
+- **Decision**: Add both as context records and an Evidence-screen note stating that these are mechanism markers, not general or everyday benefit, with R123; bump the review version to v2.39.
+- **Consequences**: The review moves to 188 records and 410 outcomes (revision v2.39), D7 residuals fall to 947, and the app's mechanism-vs-benefit distinction is explicit.
+
+### ADR-115: Trial Dossier Lineup Consistency
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The investigator dossier and the design traceability document still listed only seven focus tests after three more had shipped, and the dossier had a grammar error.
+- **Decision**: List all ten focus tests in both documents, fix the grammar, and add a test asserting the dossier names every focus test, with R124.
+- **Consequences**: Investigators see the same lineup as the app; no app behaviour, corpus or version change.
+
+### ADR-116: Episodic-Memory Review on Paired Associates
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Paired Associates had a single mnemonic-training citation; a verified 2022 systematic review adds older-adult context and an explicit evidence-quality caveat.
+- **Decision**: Add the review as a context record and a second citation on the mechanic, with R125; bump the review version to v2.40.
+- **Consequences**: The review moves to 189 records and 412 outcomes (revision v2.40), D7 residuals fall to 946, and the game's bounded rationale gains a second, honestly framed source.
+
+### ADR-117: Child and Academic Claim Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The app has no age gate and the Evidence screen listed no child or academic boundary, while a verified child meta-analysis found minimal far transfer and no academic gain.
+- **Decision**: Add Sala & Gobet 2017 as a context record and a claim boundary stating that Noesis makes no child-development or academic claim, with R126; bump the review version to v2.41.
+- **Consequences**: The review moves to 190 records and 415 outcomes (revision v2.41), D7 residuals fall to 945, and the app's age-related limits become explicit.
+
+### ADR-118: Digit Span Resume Proof
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Digit Span was the only focus test without a committed mid-session reload proof, so its resume behavior was verified only with a throwaway script.
+- **Decision**: Add `digit-resume-proof.mjs`, adapted from the Spatial Span proof with forward/backward answer logic, covering snapshot persistence, Resume session, restored trial phase and completion, with R127.
+- **Consequences**: The proof passes against a built app with `?ai` enabled; all ten games now have repeatable resume coverage.
+
+### ADR-119: Gameplay Proofs for Search and Symbol
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Visual Search and Digit Symbol were the only two games without committed browser gameplay proofs; their verification was ad hoc.
+- **Decision**: Add `search-proof.mjs` and `symbol-proof.mjs`, adapted from the Digit Span proof with each mechanic's answer rule (target index and correct digit), covering menu card, briefing, three blocks, metrics and screenshots, with R128.
+- **Consequences**: Both proofs pass against a built app with `?ai` enabled and no console errors; every game now has repeatable gameplay coverage.
+
+### ADR-120: Gameplay Proofs for Reasoning and Speed Tap
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The two core mechanics were the last ones without committed browser gameplay proofs; other core-game scripts covered narrower evidence or prompt checks.
+- **Decision**: Add `reasoning-proof.mjs` and `speed-proof.mjs`, adapted from the Digit Span proof with each mechanic's response action (option selection and respond), with R129.
+- **Consequences**: Both proofs pass against a built app with `?ai` enabled and no console errors; all fourteen mechanics now have repeatable gameplay coverage.
+
+### ADR-121: Game-Based Training Context on Transfer Copy
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: A verified 2023 systematic review in the residual pool reported domain-specific gains from game-based training in healthy older adults, relevant to the app's claim-bounded game rationale.
+- **Decision**: Add the review as a context record, cite it on the transfer-gradient copy with R130, and bump the review version to v2.42.
+- **Consequences**: The review moves to 191 records and 417 outcomes (revision v2.42), D7 residuals fall to 944, and the game-specific evidence caveat becomes visible in the app.
+
+### ADR-122: Trend Cards for Search and Symbol
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: Visual Search and Digit Symbol were the only focus tests without per-level trend summaries in the Menu history or Choose-a-test briefing.
+- **Decision**: Extend the dual-metric trend helper to both mechanics, add accuracy/response-time cards and latest-same-level briefing lines, with R131.
+- **Consequences**: All focus tests now support within-level comparison with the same descriptive-only caveats; no claim level or evidence count changes.
+
+### ADR-123: Jump-Chip Accessibility Fix
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The UI audit found 22 jump chips at 32px height and two "Jump to" labels at 11.52px, below the 44px/12px thresholds.
+- **Decision**: Raise the shared jump-chip min-height to 44px with roomier padding and enlarge the shared jump-label font to 0.85rem, with R132.
+- **Consequences**: A fresh audit reports zero jump-chip small targets and zero tiny jump labels across all twelve views with no console errors; no app logic or corpus change.
+
+### ADR-124: Remaining UI Audit Findings
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The audit still reported three clipped hero cards, eleven overflow nodes, and undersized secondary buttons, form controls and detail summaries.
+- **Decision**: Constrain the hero decoration on narrow screens, raise those controls to 44px, and keep horizontally scrollable jump rows as intentional, with R133.
+- **Consequences**: Audit totals fell from clipped=3/overflow=11/smallTargets=51 to clipped=0/overflow=2/smallTargets=30; the remaining flags are inline prose links (WCAG inline exception) and off-screen chips in scrollable rows, with zero console errors.
+
+### ADR-125: Mood Boundary Gains Pooled Support
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The no-mood-treatment boundary cited only a consumer-training review; a verified 2026 RCT meta-analysis quantified a small, transient symptom effect in clinical samples.
+- **Decision**: Add Bai et al. 2026 as a context record and a second citation on that boundary, with R134; bump the review version to v2.43.
+- **Consequences**: The review moves to 192 records and 420 outcomes (revision v2.43), D7 residuals fall to 943, and the boundary now reflects both consumer and clinical evidence.
+
+### ADR-126: Taxonomy Evidence for Per-Block Reporting
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The no-single-score rationale cited construct-purity and transfer evidence but not a taxonomy-level reanalysis showing that outcome labels themselves change meta-analytic conclusions.
+- **Decision**: Add Webb et al. 2018 as a context record and a third citation on the Results-screen rationale, with R135; bump the review version to v2.44.
+- **Consequences**: The review moves to 193 records and 423 outcomes (revision v2.44), D7 residuals fall to 942, and the app's component-level measurement stance gains taxonomy-level support.
+
+### ADR-127: Prognostic Review on the Response-Prediction Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The no-response-prediction boundary already cited an expectancy RCT; a verified 2021 systematic review adds direct evidence that no baseline profile reliably predicts training response.
+- **Decision**: Add Roheger et al. 2021 as a context record and a second citation on that boundary, with R136; bump the review version to v2.45.
+- **Consequences**: The review moves to 194 records and 425 outcomes (revision v2.45), D7 residuals fall to 941, and the boundary now rests on both an RCT and a systematic review.
+
+### ADR-128: Multidomain Review on the Dementia Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The no-dementia-prevention boundary cited a small MCI training review; a verified 2023 systematic review adds direct evidence that multidomain lifestyle trials cannot isolate a cognitive-training effect.
+- **Decision**: Add Castro et al. 2023 as a context record and a third citation on that boundary, with R137; bump the review version to v2.46.
+- **Consequences**: The review moves to 195 records and 427 outcomes (revision v2.46), D7 residuals fall to 940, and the boundary now distinguishes whole-lifestyle programs from a single-component app.
+
+### ADR-129: Ecological Validity on the Prospective Memory Brief
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The Prospective Memory brief cited efficacy meta-analyses but not the fact that training gains were mostly measured on low-ecological-validity lab tasks.
+- **Decision**: Add Jones et al. 2021 as a context record, a third mechanic citation and an explicit ecological-validity caveat in the brief, with R138; bump the review version to v2.47.
+- **Consequences**: The review moves to 196 records and 429 outcomes (revision v2.47), D7 residuals fall to 939, and the game's task-practice-only framing has direct pooled support.
+
+### ADR-130: Broad Behavioral Evidence on the Everyday Boundary
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: The no-everyday-function boundary cited an under-investigation review; a verified 2019 systematic review adds cross-intervention evidence that transfer beyond trained domains is weak.
+- **Decision**: Add Sprague et al. 2019 as a context record and a second citation on that boundary, with R139; bump the review version to v2.48.
+- **Consequences**: The review moves to 197 records and 432 outcomes (revision v2.48), D7 residuals fall to 938, and the boundary now rests on two systematic reviews.
+
+### ADR-131: Subdomain Evidence on the Transfer Gradient
+- **Date**: 2026-11-23
+- **Status**: Accepted
+- **Context**: A verified 2026 network meta-analysis of 115 RCTs showed intervention effects differ by executive-function subdomain, reinforcing the app's component-level measurement stance.
+- **Decision**: Add Bai et al. 2026 as a context record, a citation on the transfer-gradient copy and R140; bump the review version to v2.49.
+- **Consequences**: The review moves to 198 records and 435 outcomes (revision v2.49), D7 residuals fall to 937, and the app's no-general-EF framing gains large-scale pooled support.
+
+### ADR-132: Leisure-Game Evidence on the Care Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: A verified 2025 RCT meta-analysis found domain-specific cognitive gains from leisure games in older adults, which must not be read as a general or care-replacement claim for a consumer app.
+- **Decision**: Add Lv et al. 2025 as a context record and a citation on the serious-games boundary, with R141; bump the review version to v2.50.
+- **Consequences**: The review moves to 199 records and 437 outcomes (revision v2.50), D7 residuals fall to 936, and the boundary now reflects both null and positive game evidence without overstating either.
+
+### ADR-133: Second Commercial-Game Meta-Analysis on the General-Gain Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The central no-general-gain boundary cited a 43-study commercial-program review; a verified 2020 meta-analysis of 16 commercial-game RCTs adds domain-selective findings.
+- **Decision**: Add Bonnechère et al. 2020 as a context record and a second citation on that boundary, with R142; bump the review version to v2.51.
+- **Consequences**: The review moves to 200 records and 440 outcomes (revision v2.51), D7 residuals fall to 935, and the boundary now rests on two independent commercial-program syntheses.
+
+### ADR-134: Second ADHD Meta-Analysis on the Clinical Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-ADHD-treatment boundary cited one blinded-outcome review; a verified 2015 RCT meta-analysis adds rater-blinding and working-memory-transfer evidence.
+- **Decision**: Add Cortese et al. 2015 as a context record and a second citation on that boundary, with R143; bump the review version to v2.52.
+- **Consequences**: The review moves to 201 records and 443 outcomes (revision v2.52), D7 residuals fall to 934, and the clinical boundary now rests on two independent meta-analyses.
+
+### ADR-135: Neurofeedback Evidence on the Mechanism Note
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The mechanism-vs-benefit note cited imaging meta-analyses; a verified 2023 review adds direct evidence that even neurofeedback of neural signals rarely improves task performance.
+- **Decision**: Add Chiasson et al. 2023 as a context record and a third citation on that note, with R144; bump the review version to v2.53.
+- **Consequences**: The review moves to 202 records and 445 outcomes (revision v2.53), D7 residuals fall to 933, and the distinction between neural markers and cognitive benefit is reinforced.
+
+### ADR-136: Second Child Meta-Analysis on the Academic Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-child-academic-gain boundary cited one child meta-analysis; a verified 2022 Cogmed meta-analysis adds near-transfer-without-far-transfer evidence.
+- **Decision**: Add Bharadwaj et al. 2022 as a context record and a second citation on that boundary, with R145; bump the review version to v2.54.
+- **Consequences**: The review moves to 203 records and 448 outcomes (revision v2.54), D7 residuals fall to 932, and the child boundary now rests on two independent meta-analyses.
+
+### ADR-137: Third Review on the Everyday-Function Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-everyday-function boundary cited Kelly 2014 and Sprague 2019; a verified 2013 systematic review adds a third perspective with explicit low-quality caveats.
+- **Decision**: Add Reijnders et al. 2013 as a context record and a third citation on that boundary, with R146; bump the review version to v2.55.
+- **Consequences**: The review moves to 204 records and 450 outcomes (revision v2.55), D7 residuals fall to 931, and the boundary now spans three systematic reviews.
+
+### ADR-138: Real-World Intervention Evidence on the Clock Note
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The Settings clock note cited two CCT meta-analyses; a verified 2019 real-world meta-analysis adds community-intervention context that cognitive-only activities did not beat controls.
+- **Decision**: Add Vaportzis et al. 2019 as a context record and a third citation on that note, with R147; bump the review version to v2.56.
+- **Consequences**: The review moves to 205 records and 452 outcomes (revision v2.56), D7 residuals fall to 930, and the group-level-context caveat gains direct support.
+
+### ADR-139: Umbrella Review on the Clinical-Value Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: A verified 2020 overview of 46 meta-analyses found small cognitive effects with clinical value still unclear, which belongs in the app's explicit list of unsupported claims.
+- **Decision**: Add Gavelin et al. 2020 as a context record and a new no-clinical-benefit claim boundary, with R148; bump the review version to v2.57.
+- **Consequences**: The review moves to 206 records and 454 outcomes (revision v2.57), D7 residuals fall to 929, and the app's claim boundaries now include an umbrella-level verdict on clinical meaningfulness.
+
+### ADR-140: Epilepsy VR Review on the Safety Note
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The Safety screen's evidence note cited a seizure consensus and FINGER trial; a verified 2023 review shows visual virtual environments are an active clinical consideration in epilepsy care.
+- **Decision**: Add Fasilis et al. 2023 as a context record and a third citation on that note, with R149; bump the review version to v2.58.
+- **Consequences**: The review moves to 207 records and 456 outcomes (revision v2.58), D7 residuals fall to 928, and the photosensitivity screen and static no-flashing design gain clinical context.
+
+### ADR-141: Self-Administered Assessment Review on the Diagnostic Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-diagnostic boundary cited a screening meta-analysis; a verified 2021 review of self-administered computerized cognitive tools adds the exact product category Noesis must not be mistaken for.
+- **Decision**: Add Tsoy et al. 2021 as a context record and a second citation on that boundary, with R150; bump the review version to v2.59.
+- **Consequences**: The review moves to 208 records and 458 outcomes (revision v2.59), D7 residuals fall to 927, and the no-diagnostic claim gains category-specific support.
+
+### ADR-142: Single-Component Stimulation on the General-Gain Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: A verified 2022 systematic review found cognitive stimulation alone ineffective for subjective complaints while multicomponent programs worked; Floyd & Scogin 1997 was also verified but excluded as pre-window.
+- **Decision**: Add Pérez-Blanco et al. 2022 as a context record and a citation on the no-general-gain boundary, with R151; bump the review version to v2.60 and document the pre-window exception.
+- **Consequences**: The review moves to 209 records and 460 outcomes (revision v2.60), D7 residuals fall to 926, and the app's single-construct focus tests remain claim-bounded.
+
+### ADR-143: Exergaming Balance Evidence on the Motor Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-motor-benefit boundary cited dual-task training; a verified 2020 exergaming meta-analysis adds direct evidence that balance gains require movement-based protocols.
+- **Decision**: Add Fang et al. 2020 as a context record and a second citation on that boundary, with R152; bump the review version to v2.61.
+- **Consequences**: The review moves to 210 records and 462 outcomes (revision v2.61), D7 residuals fall to 925, and the no-motor claim remains explicitly grounded.
+
+### ADR-144: Exergaming Cognition Evidence on the Motor Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: A verified 2017 meta-analysis found cognition gains from physically active games in both healthy and clinical samples, reinforcing that mental demand was paired with movement.
+- **Decision**: Add Stanmore et al. 2017 as a context record and a third citation on the no-motor boundary, with R153; bump the review version to v2.62.
+- **Consequences**: The review moves to 211 records and 464 outcomes (revision v2.62), D7 residuals fall to 924, and the app's screen-only scope remains explicit.
+
+### ADR-145: SCD Intervention Meta-Analysis on Clinical Value
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-clinical-benefit boundary cited an umbrella review; a verified 2018 meta-analysis adds active-control and global-cognition null results in subjective cognitive decline.
+- **Decision**: Add Bhome et al. 2018 as a context record and a second citation on that boundary, with R154; bump the review version to v2.63.
+- **Consequences**: The review moves to 212 records and 466 outcomes (revision v2.63), D7 residuals fall to 923, and the no-clinical-benefit claim gains direct active-control support.
+
+### ADR-146: Surface the Landmark Brain-Training Review
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: Simons et al. 2016 was already in the corpus with a product-use line but was not surfaced anywhere in the app, leaving the most authoritative no-general-gain source invisible to users.
+- **Decision**: Add it as a leading citation on the no-general-gain boundary with R155; keep the corpus and review version unchanged since the record was already included.
+- **Consequences**: The app now shows the definitive trained-task-versus-everyday-transfer verdict; no corpus, count or version change is needed.
+
+### ADR-147: Pure Cognitive Training on the Motor Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: Li et al. 2026 was already in the corpus but not cited in the UI; it is the most direct evidence that even strictly nonphysical cognitive training does not improve single-task balance or mobility.
+- **Decision**: Add it as a citation on the no-motor-benefit boundary with R156; keep the corpus and review version unchanged since the record was already included.
+- **Consequences**: The no-motor claim now rests on direct null findings for nonphysical training alongside the positive exergaming evidence; no corpus, count or version change is needed.
+
+### ADR-148: Dementia Clinical-Significance Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-dementia boundary needed a direct source showing that even in dementia, cognitive training did not improve general cognition and stimulation gains were rarely clinically significant.
+- **Decision**: Add Huntley et al. 2015 as a context record and a citation on the no-dementia-prevention boundary with R157; bump the review version to v2.64.
+- **Consequences**: The review moves to 213 records and 468 outcomes (revision v2.64), D7 residuals fall to 922, and the app's no-dementia and no-clinical-benefit claims gain direct dementia-specific support.
+
+### ADR-149: Commercial Validation Evidence on the General-Claim Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-general-claim boundary needed a source documenting how thinly validated the commercial brain-training market is, so the app does not imply validated commercial efficacy.
+- **Decision**: Add Shah et al. 2017 as a context record and a citation on the no-general-claim boundary with R158; bump the review version to v2.65.
+- **Consequences**: The review moves to 214 records and 470 outcomes (revision v2.65), D7 residuals fall to 921, and the app's screen-only scope remains explicit next to commercial-validation context.
+
+### ADR-150: Bound Vitest Worker Concurrency
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: Vitest's default fork pool started 20+ workers on this shared host; under CPU contention from concurrently running project suites, individual tests repeatedly hit the 10s `testTimeout`, intermittently failing an otherwise green 489-test gate.
+- **Decision**: Set `test.maxWorkers = 4` in `vite.config.ts` (the installed vitest version does not accept `minWorkers`).
+- **Consequences**: No assertion, timeout value or production file changes; each worker gets enough CPU to stay under `testTimeout`, and the full suite (76 files / 489 tests) passes reliably. This is a test-execution reliability fix, not a test weakening.
+
+### ADR-151: Neurofeedback Methodology Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The mechanism section explained that neural-feedback evidence rarely improved lab performance; a verified methodology review adds that the research base itself lacks consistent protocol guidance and process evaluation.
+- **Decision**: Add Ding et al. 2026 as a context record and a citation in the mechanism section with R159; bump the review version to v2.66.
+- **Consequences**: The review moves to 215 records and 472 outcomes (revision v2.66), D7 residuals fall to 920, and the no-neural-feedback-benefit framing gains methodological support.
+
+### ADR-152: Everyday-Function Measurement Gap Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-everyday-function boundary needed a source showing that even positive clinical cognitive-remediation reviews do not measure everyday functioning.
+- **Decision**: Add Thérond et al. 2021 as a context record and a citation on the everyday-function boundary with R160; bump the review version to v2.67.
+- **Consequences**: The review moves to 216 records and 474 outcomes (revision v2.67), D7 residuals fall to 919, and the no-everyday-function claim gains direct measurement-gap support.
+
+### ADR-153: Neurofeedback Therapy-Evidence Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The mechanism section already cited neurofeedback performance and methodology cautions; a verified systematic review adds an explicit insufficiency-of-evidence conclusion for neurofeedback as a therapy.
+- **Decision**: Add Luctkar-Flude & Groll 2015 as a context record and a citation in the mechanism section with R161; bump the review version to v2.68.
+- **Consequences**: The review moves to 217 records and 476 outcomes (revision v2.68), D7 residuals fall to 918, and the no-neurofeedback-therapy claim gains direct support.
+
+### ADR-154: Serious-Game Assessment Validity
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-diagnostic-claim boundary needed a quantitative source showing that game-based cognitive scores track clinical screening tests only moderately and subtests weakly.
+- **Decision**: Add Sabermahani et al. 2025 as a context record and a citation on the no-diagnostic-claim boundary with R162; bump the review version to v2.69.
+- **Consequences**: The review moves to 218 records and 478 outcomes (revision v2.69), D7 residuals fall to 917, and the no-diagnostic-claim boundary gains quantitative validity support.
+
+### ADR-155: Child Training Effects Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The child-development boundary needed a meta-analysis quantifying how weak specific child-training effects are and how behavioral gains depended on absent active controls.
+- **Decision**: Add Karch et al. 2013 as a context record and a citation on the child-development boundary with R163; bump the review version to v2.70.
+- **Consequences**: The review moves to 219 records and 480 outcomes (revision v2.70), D7 residuals fall to 916, and the no-child-development-or-academic-gain claim gains quantitative support.
+
+### ADR-156: Combined-Training Comparator Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The combined-training boundary needed a large meta-analysis showing that adding physical exercise to cognitive training does not add memory or global-cognition benefit.
+- **Decision**: Add Rieker et al. 2022 as a context record and a citation on the combined-training boundary with R164; bump the review version to v2.71.
+- **Consequences**: The review moves to 220 records and 482 outcomes (revision v2.71), D7 residuals fall to 915, and the no-extra-benefit-from-combining claim gains a 50-study comparator source.
+
+### ADR-157: Blinded Neurofeedback Placebo Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The mechanism section already cited performance, methodology and therapy-insufficiency cautions; a double-blind placebo-controlled trial adds the strongest blinded null result for neurocognitive benefit.
+- **Decision**: Add Vollebregt et al. 2014 as a context record and a citation in the mechanism section with R165; bump the review version to v2.72.
+- **Consequences**: The review moves to 221 records and 484 outcomes (revision v2.72), D7 residuals fall to 914, and the no-neural-feedback-benefit boundary gains a placebo-controlled source.
+
+### ADR-158: UI Proof Timeout Under Shared Load
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: On this shared host, other concurrently running project suites can push the 76-file Vitest proof past the UI contract's default 120s limit, intermittently killing `ui begin`/`ui finish` even though the suite itself passes.
+- **Decision**: Set `commands.fast_timeout = 360` in `.aikit/ui.json` (within the allowed 1-600s range), complementing ADR-150's bounded worker concurrency.
+- **Consequences**: The UI proof command, assertions and production files are unchanged; the proof gets enough wall-clock budget on a contended host, and the gate still runs and records the same checks.
+
+### ADR-159: Prognostic-Factor Boundary Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The baseline-profile boundary needed a source documenting how little prognostic evidence exists for predicting who benefits from cognitive training.
+- **Decision**: Add Liebermann-Jordanidis et al. 2023 as a context record and a citation on the baseline-profile boundary with R166; bump the review version to v2.73.
+- **Consequences**: The review moves to 222 records and 486 outcomes (revision v2.73), D7 residuals fall to 913, and the no-validated-baseline-profile claim gains direct prognostic-evidence support.
+
+### ADR-160: No Binaural-Beats Claim Boundary
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The app uses static exercises with no auditory entrainment, but the Evidence screen did not state this or cite the mixed cognitive evidence for binaural beats, a common brain-training gimmick.
+- **Decision**: Add Basu & Banerjee 2023 as a context record and a new bounded claim-boundary bullet ("No binaural-beats claim: cognitive evidence is mixed and parameter-dependent") with R167; bump the review version to v2.74.
+- **Consequences**: The review moves to 223 records and 488 outcomes (revision v2.74), D7 residuals fall to 912, and users see an explicit, sourced boundary distinguishing Noesis from entrainment-based products.
+
+### ADR-161: Further Reduce Vitest Worker Concurrency
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: Even at `maxWorkers=4`, sustained CPU contention from other concurrent project suites kept individual Vitest tests above the 10s `testTimeout`, repeatedly blocking the push gate despite the suite passing in isolation (the citation test passes in 1.7s alone).
+- **Decision**: Reduce `test.maxWorkers` from 4 to 2 in `vite.config.ts`.
+- **Consequences**: Fewer parallel forks each receive more CPU, keeping tests under `testTimeout` on a contended host. No assertion, timeout value or production file changes; a test-execution reliability tuning, not a weakening.
+
+### ADR-162: Diagnostic-Test Accuracy Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-diagnostic-claim boundary needed a source showing that formal screening accuracy requires diagnostic studies and yields only moderate, variable estimates.
+- **Decision**: Add Chan et al. 2018 as a context record and a citation on the no-diagnostic-claim boundary with R168; bump the review version to v2.75.
+- **Consequences**: The review moves to 224 records and 490 outcomes (revision v2.75), D7 residuals fall to 911, and the no-diagnostic-claim boundary gains formal diagnostic-accuracy context.
+
+### ADR-163: Gamification Engagement Boundary Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The Motivation-mode boundary explained that bonuses are cosmetic engagement aids that never change cognitive scores; a verified gamified-mHealth review adds that such mechanics produce near-term behavior gains without long-term durability evidence.
+- **Decision**: Add Chen et al. 2025 as a context record and a citation on the Motivation-mode boundary with R169; bump the review version to v2.76.
+- **Consequences**: The review moves to 225 records and 492 outcomes (revision v2.76), D7 residuals fall to 910, and the engagement-not-outcome framing gains direct short-term-only evidence.
+
+### ADR-164: Strategy-Training Near-Transfer Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The task-specific near-transfer claim needed a source showing reliable trained-task gains alongside sparse far transfer, matching the app's practice-gain framing.
+- **Decision**: Add Mowszowski et al. 2016 as a context record and a citation in the transfer-support section with R170; bump the review version to v2.77.
+- **Consequences**: The review moves to 226 records and 494 outcomes (revision v2.77), D7 residuals fall to 909, and the near-transfer-not-intelligence claim gains strategy-training support.
+
+### ADR-165: Mood-Treatment Boundary Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-mood-treatment boundary needed a clinical source showing that even targeted memory-based training for mood has small, highly variable effects and sparse anxiety evidence.
+- **Decision**: Add Hitchcock et al. 2017 as a context record and a citation on the no-mood-treatment boundary with R171; bump the review version to v2.78.
+- **Consequences**: The review moves to 227 records and 496 outcomes (revision v2.78), D7 residuals fall to 908, and the no-mood-disorder-treatment claim gains direct clinical-intervention context.
+
+### ADR-166: ADL Durability Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The no-everyday-function boundary needed a quantitative source showing that even clinical remediation targeting daily living produced only small, non-durable gains.
+- **Decision**: Add Tulliani et al. 2022 as a context record and a citation on the no-everyday-function boundary with R172; bump the review version to v2.79.
+- **Consequences**: The review moves to 228 records and 498 outcomes (revision v2.79), D7 residuals fall to 907, and the no-everyday-function claim gains small-effect and durability-limit support.
+
+### ADR-167: Neurofeedback Specificity Evidence
+- **Date**: 2026-11-24
+- **Status**: Accepted
+- **Context**: The mechanism section already carried null and methodology cautions about neurofeedback; a verified sham-controlled review adds that even double-blind trials show null-spanning intervals and no synthesizable treatment specificity.
+- **Decision**: Add Perez et al. 2022 as a context record and a citation in the mechanism section with R173; bump the review version to v2.80.
+- **Consequences**: The review moves to 229 records and 500 outcomes (revision v2.80), D7 residuals fall to 906, and the no-neurofeedback-specificity framing gains sham-controlled support.
+
 
 
 
