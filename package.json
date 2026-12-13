@@ -27,7 +27,7 @@
     "ui:shots": "node scripts/ui-shots.mjs"
   },
   "dependencies": {
-    "@capacitor/android": "^7.6.10",
+    "@capacitor/android": "^9.1.1",
     "@capacitor/core": "^7.6.10",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
