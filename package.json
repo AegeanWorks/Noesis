@@ -50,6 +50,6 @@
   "overrides": {
     "tar": "^7.5.22",
     "glob": "^14.0.9",
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.13"
   }
 }
