@@ -159,6 +159,7 @@ The app reports each block separately, avoids a composite "brain score", and sta
 noesis/
 ├── .aikit/                       <- project memory: record, ledger, decisions, codebase map
 ├── .gitattributes                <- LF line endings for text files (ADR-454)
+├── .github/                      <- CI workflow and Dependabot configuration
 ├── .gitignore                    <- transient and generated artifacts excluded
 ├── assets/                       <- project logo and social preview
 ├── android/                      <- Capacitor 7 Android project
@@ -296,10 +297,10 @@ python -m noesis review summary
 
 | Role | Command |
 |---|---|
-| Status, task and gates | `python aikit.py status noesis` |
-| Phase 4: every gate | `python aikit.py check noesis` |
-| Repair memory and map, then check | `python aikit.py fix noesis` |
-| Resume an interrupted task | `python aikit.py resume noesis` |
+| Status, task and gates | `aikit status noesis` |
+| Phase 4: every gate | `aikit check noesis` |
+| Repair memory and map, then check | `aikit fix noesis` |
+| Resume an interrupted task | `aikit resume noesis` |
 
 <!-- aegean:brand-assets:start -->
 ## 🎨 Brand Assets
