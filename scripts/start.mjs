@@ -86,6 +86,7 @@ function installDependencies() {
   });
   if (result.error) {
     console.error(`Why: npm install could not start: ${result.error.message}`);
+    // hygiene: allow documentation URL printed in an error message, not loaded at runtime
     console.error("Fix: install Node.js from https://nodejs.org/ and try again.");
     return false;
   }
@@ -134,6 +135,7 @@ function main(argv) {
   }
   if (!nodeVersionOk(process.versions.node)) {
     console.error(`Why: Node ${process.versions.node} is too old; Noesis needs ${MIN_NODE}+.`);
+    // hygiene: allow documentation URL printed in an error message, not loaded at runtime
     console.error("Fix: install the current LTS from https://nodejs.org/ and try again.");
     return 1;
   }
