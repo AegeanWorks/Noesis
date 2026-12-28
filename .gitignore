@@ -1,4 +1,5 @@
 # AIKit transient state
+.aikit/cache/
 .aikit/*.lock
 .aikit/*.bak
 .aikit/*.tmp_*

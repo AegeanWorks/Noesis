@@ -1,4 +1,4 @@
-﻿// Scripted level-aware best/near-best playthrough: seeds a level-1 and a level-3 best,
+// Scripted level-aware best/near-best playthrough: seeds a level-1 and a level-3 best,
 // plays a level-1 N-back block to 85%, and reads the home best claim and near-best cue.
 // Usage: node scripts/level-best-proof.mjs <before|after> [shotDir]
 import { chromium } from "playwright-core";
