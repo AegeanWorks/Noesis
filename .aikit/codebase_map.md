@@ -1,7 +1,8 @@
 # Codebase Map & Symbol Catalog 🗺️
 
-> **AUTO-GENERATED & VERIFIED BY `scripts/update_knowledge_base.py`**
-> This document catalogues Python modules, classes, and exported functions. See Map Coverage for any stack it does not index.
+> **AUTO-GENERATED & VERIFIED BY `aikit update-kb`**
+> This document catalogues source modules, types, and exported functions. See Map Coverage for any stack it does not index.
+<!-- codebase-map-format: 1 -->
 
 ---
 
@@ -16,7 +17,7 @@
 - **Indexed**: python (`9` module(s))
 - **Not indexed by this map**: java (`3` file(s)), typescript (`150` file(s))
 
-> Only Python symbols are catalogued. A language above is reported as not indexed, never as verified by this map.
+> Only the languages listed under Indexed are catalogued. A language above is reported as not indexed, never as verified by this map.
 
 ---
 
