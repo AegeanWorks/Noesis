@@ -4031,5 +4031,40 @@
     "surface": "app",
     "surface_digest": "bf59ac507fec9d5221995ab70e776fd73dcbfdca666486cf9a5bf9ed9d349adb",
     "visual_change": true
+  },
+  {
+    "allowed_removals": [],
+    "allowed_tests": [],
+    "baseline_commit": "35e6ae0",
+    "baseline_digest": "bf59ac507fec9d5221995ab70e776fd73dcbfdca666486cf9a5bf9ed9d349adb",
+    "budget_reason": "Upstream dependabot merge touches only package.json/package-lock.json; no app source changed",
+    "budget_waived_findings": [
+      "diff budget: 664 changed lines; the limit is 300."
+    ],
+    "changed_paths": [],
+    "contract_hash": "195d590c9f422d97dd8d9e3cf307ef847c590b0549afc520f0a3d411a6132684",
+    "final_snapshot_digest": "",
+    "final_snapshot_entries": 0,
+    "finished_at": 1798846893.40324,
+    "mode": "visual",
+    "no_change_reason": "Dependabot dev-dependency bumps (jsdom, typescript, npm group) after 35e6ae0; app UI unchanged, package.json surface refreshed, fast proof passed",
+    "no_visual_reason": "",
+    "retroactive_since": "35e6ae0",
+    "review": {
+      "reviewed_at": 1798846893.40323,
+      "reviewer": "kilo:t3",
+      "snapshot_digest": "",
+      "snapshot_entries": 0,
+      "surface": "app",
+      "surface_digest": "024540b5f976a89af3ad0ad3d6dd7e8d363f5d920fb107d731dc2aa6530f5f79",
+      "visual": true
+    },
+    "reviewer": "kilo:t3",
+    "schema": 1,
+    "started_at": 1798846863.98519,
+    "strikes": 2,
+    "surface": "app",
+    "surface_digest": "024540b5f976a89af3ad0ad3d6dd7e8d363f5d920fb107d731dc2aa6530f5f79",
+    "visual_change": true
   }
 ]
