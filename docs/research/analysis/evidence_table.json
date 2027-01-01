@@ -13572,6 +13572,67 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the neurofeedback boundary: even sham-controlled trials of closed-loop brain training show null-spanning confidence intervals and no synthesizable specificity, so the app makes no neurofeedback-treatment or specificity claim."
+  },
+  {
+   "pmid": "42318508",
+   "doi": "10.3389/fphys.2026.1746298",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Frontiers in Physiology",
+   "title": "The effects of brain endurance training on mental fatigue, endurance, and cognitive function: a systematic review and meta-analysis",
+   "modality": "multimodal",
+   "design": "sr_ma",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": 11,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "physical_activity",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.87,
+     "ci_low": 0.61,
+     "ci_high": 1.13,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "11 studies: brain endurance training improved endurance most under fatigue (SMD 0.87) and trained-task reaction times (Stroop-RT, PVT-RT)"
+    },
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "mean_difference",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Cognitive gains were in trained measures (Stroop/PVT reaction time); subgroup differences were non-significant with overlapping CIs and limited power"
+    }
+   ],
+   "findings": [
+    "Endurance and trained-task reaction-time gains came from protocols pairing cognitive with physical training",
+    "Subgroup differences were non-significant with overlapping confidence intervals",
+    "Findings preliminary and protocol-dependent"
+   ],
+   "limitations": [
+    "Small evidence base",
+    "Overlapping confidence intervals",
+    "Limited statistical power"
+   ],
+   "flags": [
+    "motor_component",
+    "trained_task_only",
+    "preliminary"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-motor-component boundary: brain endurance training gains came from protocols that paired cognitive training with physical exercise, which the screen-only app does not include, so it makes no motor or endurance claim."
   }
  ]
 }

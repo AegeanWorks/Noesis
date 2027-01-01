@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 75);
+    expect(links).toHaveLength(mechanicCitations + 76);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -59,6 +59,7 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/validated screening tests need formal accuracy evidence/i)).toBeTruthy();
     expect(screen.getByText(/even clinical mood training had small, highly variable effects/i)).toBeTruthy();
     expect(screen.getByText(/daily-living gains were small and did not last/i)).toBeTruthy();
+    expect(screen.getByText(/endurance gains required pairing mental training with physical exercise/i)).toBeTruthy();
     expect(notSupported.textContent).toMatch(/dementia prevention claim/i);
     expect(notSupported.textContent).toMatch(/broad transfer to untrained domains/i);
     expect(notSupported.textContent).toMatch(/domain-specific leisure-game gains/i);

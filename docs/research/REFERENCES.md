@@ -498,3 +498,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Neurofeedback specificity evidence (2026-11-24 targeted update)
 
 - Is There Evidence for the Specificity of Closed-Loop Brain Training in the Treatment of Internalizing Disorders? A Systematic Review *Frontiers in Neuroscience*. 2022. PMID: [35360168](https://pubmed.ncbi.nlm.nih.gov/35360168/). DOI: [10.3389/fnins.2022.821136](https://doi.org/10.3389/fnins.2022.821136).
+
+## Brain-endurance evidence (2026-11-24 targeted update)
+
+- The effects of brain endurance training on mental fatigue, endurance, and cognitive function: a systematic review and meta-analysis *Frontiers in Physiology*. 2026. PMID: [42318508](https://pubmed.ncbi.nlm.nih.gov/42318508/). DOI: [10.3389/fphys.2026.1746298](https://doi.org/10.3389/fphys.2026.1746298).
