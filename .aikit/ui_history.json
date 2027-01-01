@@ -3987,5 +3987,49 @@
     "surface": "app",
     "surface_digest": "c5bbecef64c552a310e1d619f763961ee74c10c6c5d830c6fd9bca7b281b2429",
     "visual_change": true
+  },
+  {
+    "allowed_removals": [],
+    "allowed_tests": [
+      {
+        "path": "tests/test_review_snapshot.py",
+        "reason": "Brain-endurance citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/ui/evidence-citations.test.tsx",
+        "reason": "Brain-endurance citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/storage/export.test.ts",
+        "reason": "Brain-endurance citation test, snapshot counts and version pin"
+      }
+    ],
+    "baseline_commit": "HEAD",
+    "baseline_digest": "bf59ac507fec9d5221995ab70e776fd73dcbfdca666486cf9a5bf9ed9d349adb",
+    "changed_paths": [],
+    "contract_hash": "195d590c9f422d97dd8d9e3cf307ef847c590b0549afc520f0a3d411a6132684",
+    "final_snapshot_digest": "",
+    "final_snapshot_entries": 0,
+    "finished_at": 1798846445.50206,
+    "mode": "visual",
+    "no_change_reason": "Reviewed Evidence screen in Edge: brain-endurance citation renders on no-motor boundary, corpus count 230, no console errors",
+    "no_visual_reason": "",
+    "retroactive_since": "HEAD",
+    "review": {
+      "reviewed_at": 1798846445.50205,
+      "reviewer": "kilo:t3",
+      "snapshot_digest": "",
+      "snapshot_entries": 0,
+      "surface": "app",
+      "surface_digest": "bf59ac507fec9d5221995ab70e776fd73dcbfdca666486cf9a5bf9ed9d349adb",
+      "visual": true
+    },
+    "reviewer": "kilo:t3",
+    "schema": 1,
+    "started_at": 1798844173.46883,
+    "strikes": 2,
+    "surface": "app",
+    "surface_digest": "bf59ac507fec9d5221995ab70e776fd73dcbfdca666486cf9a5bf9ed9d349adb",
+    "visual_change": true
   }
 ]
