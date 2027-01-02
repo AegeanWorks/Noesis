@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 231 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 232 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -470,6 +470,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/28086133/"
               label="Even clinical mood training had small, highly variable effects"
               pmid="28086133"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/32053021/"
+              label="Casual videogame mood evidence is early: 13 unpooled studies"
+              pmid="32053021"
             />
           </li>
           <li>

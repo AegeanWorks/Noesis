@@ -13694,6 +13694,75 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the active-control boundary: a digital-sham review found only 21.7% of comparative digital-therapeutic studies used a sham, shams were unvalidated and varied widely in design, so digital-training effects are often judged against weak or inconsistent controls and the app makes no efficacy claim beyond near transfer."
+  },
+  {
+   "pmid": "32053021",
+   "doi": "10.1089/g4h.2019.0132",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Games for Health Journal",
+   "title": "The Effects of Casual Videogames on Anxiety, Depression, Stress, and Low Mood: A Systematic Review",
+   "modality": "engagement",
+   "design": "sr",
+   "populations": [
+    "adults",
+    "clinical_symptoms"
+   ],
+   "k": 13,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "anxiety",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "6 of 13 studies examined anxiety; the review reported promising effects for casual videogames but gave no pooled estimate"
+    },
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "evidence_sparsity",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only 2 of 13 studies examined depression; the review reported early promise without a meta-analytic estimate"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "4 of 13 studies examined stress or low mood; effects were described as promising but not pooled"
+    }
+   ],
+   "findings": [
+    "13 studies evaluated 9 casual videogames for anxiety, depression, stress or low mood",
+    "6 studies targeted anxiety, 2 depression and 4 stress or low mood",
+    "Authors reported promising effects but no pooled estimates"
+   ],
+   "limitations": [
+    "Small evidence base: 13 studies across 9 casual games",
+    "No meta-analytic pooling; findings are short-term and preliminary",
+    "Casual videogames, not cognitive-training games"
+   ],
+   "flags": [
+    "mood_boundary",
+    "narrative_only",
+    "small_trials"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: casual videogame mood evidence is early (13 studies, 9 games, no pooled effects), so the app makes no mood-disorder treatment claim and frames rest periods as optional breaks only."
   }
  ]
 }

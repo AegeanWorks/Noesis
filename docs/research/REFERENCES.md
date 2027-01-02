@@ -506,3 +506,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Digital sham evidence (2027-01-02 targeted update)
 
 - Challenges With the Use of Digital Sham: Systematic Review and Recommendations *Journal of Medical Internet Research*. 2023. PMID: [37874638](https://pubmed.ncbi.nlm.nih.gov/37874638/). DOI: [10.2196/44764](https://doi.org/10.2196/44764).
+
+## Casual videogame mood evidence (2027-01-02 targeted update)
+
+- The Effects of Casual Videogames on Anxiety, Depression, Stress, and Low Mood: A Systematic Review *Games for Health Journal*. 2020. PMID: [32053021](https://pubmed.ncbi.nlm.nih.gov/32053021/). DOI: [10.1089/g4h.2019.0132](https://doi.org/10.1089/g4h.2019.0132).
