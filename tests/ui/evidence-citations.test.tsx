@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 84);
+    expect(links).toHaveLength(mechanicCitations + 85);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -66,6 +66,7 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/even clinical mood training had small, highly variable effects/i)).toBeTruthy();
     expect(screen.getByText(/casual videogame mood evidence is early: 13 unpooled studies/i)).toBeTruthy();
     expect(screen.getByText(/no mood-disorder treatment claim: depression biofeedback meta-analysis relied on self-reported symptoms/i)).toBeTruthy();
+    expect(screen.getByText(/no mood-disorder treatment claim: MDD neurofeedback trials mostly missed stringent quality standards/i)).toBeTruthy();
     expect(screen.getByText(/daily-living gains were small and did not last/i)).toBeTruthy();
     expect(screen.getByText(/endurance gains required pairing mental training with physical exercise/i)).toBeTruthy();
     expect(notSupported.textContent).toMatch(/dementia prevention claim/i);
@@ -80,7 +81,7 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/no clinical benefit claim/i)).toBeTruthy();
     expect(screen.getByText(/training did not improve general cognition/i)).toBeTruthy();
     expect(screen.getByText(/only 7 of 18 commercial programs/i)).toBeTruthy();
-    expect(notSupported.querySelectorAll("a")).toHaveLength(39);
+    expect(notSupported.querySelectorAll("a")).toHaveLength(40);
     expect(screen.getByText(/lacked everyday-function indicators/i)).toBeTruthy();
     expect(screen.getByText(/game scores correlate only moderately/i)).toBeTruthy();
     expect(screen.getByText(/behavior gains lacked active controls/i)).toBeTruthy();

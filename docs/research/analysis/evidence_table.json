@@ -14212,6 +14212,68 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-dementia-prevention claim: a meta-analysis of 14 small elderly memory trials found short-term neurofeedback gains after >300 min training, but only 1 trial was double-blind and durability was unknown, so the app makes no dementia-prevention claim and offers no neurofeedback."
+  },
+  {
+   "pmid": "33587957",
+   "doi": "10.1016/j.neubiorev.2021.02.015",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Neuroscience and Biobehavioral Reviews",
+   "title": "Neurofeedback training in major depressive disorder: A systematic review of clinical efficacy, study quality and reporting practices",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "clinical:depression",
+    "adults"
+   ],
+   "k": 24,
+   "n": 674,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "24 EEG/fMRI neurofeedback studies (480 experimental, 194 control completers) in MDD; most studies reported symptom improvement superior to control groups, but controls mixed and no pooled estimate reported"
+    },
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "reporting_quality",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Most articles did not comply with the most stringent study quality and reporting practices; authors closed with best-practice recommendations for experimental design and reporting"
+    }
+   ],
+   "findings": [
+    "585 initially screened studies; 24 included (N=480 experimental, N=194 control completing the primary endpoint) using EEG or fMRI neurofeedback in MDD",
+    "In most studies MDD patients showed symptom improvement superior to the control group(s), with results grouped by control-condition category",
+    "Most articles did not comply with the most stringent study quality and reporting practices; authors recommended design and reporting standards"
+   ],
+   "limitations": [
+    "Control-condition categories in the field affect group comparisons; most studies did not meet the most stringent quality and reporting practices",
+    "Clinical MDD samples, not consumer or healthy-user apps",
+    "Abstract does not report pooled effect sizes"
+   ],
+   "flags": [
+    "mood_boundary",
+    "methodology_caution",
+    "reporting_gap",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: an MDD neurofeedback systematic review found most studies reported greater symptom improvement than controls, but most did not meet the most stringent quality and reporting practices, so the app makes no mood-disorder treatment claim."
   }
  ]
 }

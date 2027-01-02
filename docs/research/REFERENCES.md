@@ -534,3 +534,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## EEG-neurofeedback elderly memory evidence (2027-01-02 targeted update)
 
 - Effectiveness of Electroencephalography Neurofeedback for Improving Working Memory and Episodic Memory in the Elderly: A Meta-Analysis *Medicina (Kaunas)*. 2024. PMID: [38541096](https://pubmed.ncbi.nlm.nih.gov/38541096/). DOI: [10.3390/medicina60030369](https://doi.org/10.3390/medicina60030369).
+
+## Major depressive disorder neurofeedback quality evidence (2027-01-02 targeted update)
+
+- Neurofeedback training in major depressive disorder: A systematic review of clinical efficacy, study quality and reporting practices *Neuroscience and Biobehavioral Reviews*. 2021. PMID: [33587957](https://pubmed.ncbi.nlm.nih.gov/33587957/). DOI: [10.1016/j.neubiorev.2021.02.015](https://doi.org/10.1016/j.neubiorev.2021.02.015).

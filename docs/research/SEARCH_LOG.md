@@ -120,15 +120,15 @@ These records are retained in `analysis/screening_reviews.csv`; they were not fu
 
 | Dimension | Count |
 |---|---:|
-| Records | 238 |
-| Outcomes | 526 |
+| Records | 239 |
+| Outcomes | 528 |
 | Primary outcomes | 258 |
 | Systematic reviews/meta-analyses | 137 |
 | Network meta-analyses | 20 |
-| Other systematic reviews | 59 |
+| Other systematic reviews | 60 |
 | RCTs | 19 |
 | Umbrella reviews | 3 |
-| DOI verified | 227 |
+| DOI verified | 228 |
 | DOI is a preprint | 4 |
 | DOI unverified (PMID only) | 7 |
 | Publication years | 2002-2026 |
@@ -139,7 +139,7 @@ By modality:
 |---|---:|
 | cct | 110 |
 | multimodal | 20 |
-| neurofeedback | 28 |
+| neurofeedback | 29 |
 | ave | 7 |
 | multi_intervention | 17 |
 | safety | 8 |
@@ -153,10 +153,10 @@ Final table status:
 
 | Status | Records |
 |---|---:|
-| DOI verified | 227 |
+| DOI verified | 228 |
 | DOI matches a preprint version | 4 |
 | DOI unverified (cited by PMID only) | 7 |
-| **Total** | **238** |
+| **Total** | **239** |
 
 The verification files are `records/metadata_verification*.json`. A verified DOI is not evidence of inclusion; it only confirms the record's identity.
 
@@ -394,6 +394,8 @@ A 2027-01-02 depression-biofeedback update added Fernández-Alvarez et al. 2022 
 
 A 2027-01-02 neurofeedback-elderly-memory update added Lin et al. 2024 (PMID 38541096, *Medicina (Kaunas)*; DOI 10.3390/medicina60030369), verified via E-utilities `efetch` and the PMC full text. Across 14 clinical trials (n=284; 186 neurofeedback, 98 control) in healthy elderly and MCI, EEG neurofeedback was associated with improved working memory (k=11, Hedges g=0.665, 95% CI 0.473-0.858, I²=0) and episodic memory (k=12, g=0.595, 95% CI 0.333-0.856). Training time over 300 min was associated with gains while under 300 min was not significant. Only 1 of 14 trials was a double-blind RCT (JADAD 4); most were open-label or single-blind with small samples, and long-term sustainability was unknown. The Evidence screen's no-dementia-prevention row now cites it (ADR-176). D7 residuals fall to 897; the review is now 238 records and 526 outcomes, revision v2.89.
 
+A 2027-01-02 MDD-neurofeedback update added Trambaiolli et al. 2021 (PMID 33587957, *Neuroscience and Biobehavioral Reviews*; DOI 10.1016/j.neubiorev.2021.02.015), verified via E-utilities `efetch`. The systematic review screened 585 studies and included 24 EEG/fMRI neurofeedback studies in MDD (N=480 experimental, N=194 control completing the primary endpoint). In most studies MDD patients showed symptom improvement superior to control groups (grouped by control-condition category), but most articles did not comply with the most stringent study quality and reporting practices; the authors closed with best-practice recommendations for designs and reporting. The Evidence screen's no-mood-treatment row now cites it (ADR-177). D7 residuals fall to 896; the review is now 239 records and 528 outcomes, revision v2.90.
+
 One engagement-prompts record joined the table the same day (PMID 26747176, 14 trials, RR 1.27 with caution): technology prompts beat no strategy, best for new content sent early. No push channel is built: the evidence is borderline-heterogeneous and unsolicited push would trade against the autonomy the design protects; the in-app notices (milestones, far-check due, goal nudges) already implement the supported mechanism. See BEHAVIORAL 6.24.
 
 One interleaving record joined the table the same day (PMID 31556629, 59 studies, g=0.42, blocking wins for word lists at g=-0.39): identifier confirmed via esummary, DOI matched. It grounds the default mixed lineup and the blocked far-check study phase (R52).
@@ -419,7 +421,7 @@ One adherence record joined the table the same day (PMID 35612886, 99 studies, e
 | D4 | Independent GRADE not performed | Certainty would require full-text appraisal of every review | Certainty is recorded **as reported by the source** and is provisional |
 | D5 | PsycINFO, Embase, CINAHL and ERIC not searched directly | No institutional access in this environment | OpenAlex and PubMed citation coverage mitigate but do not close the gap |
 | D6 | English-language restriction | Feasibility | Language bias cannot be excluded |
-| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 76 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory) | Prioritisation by modality × population × outcome cell | 897 eligible reviews remain logged but not synthesised; partially closed |
+| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 77 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory, 1 mdd-neurofeedback-quality) | Prioritisation by modality × population × outcome cell | 896 eligible reviews remain logged but not synthesised; partially closed |
 | D8 | PubMed DOI fields unreliable | XML metadata inconsistency | Crossref verification used; 7 records are PMID-only and 4 carry preprint DOIs |
 | D9 | Preprint identifiers retained for four records | Crossref matched a preprint version | Flagged `preprint`; conclusions do not rely solely on them |
 | D10 | Initial 997-review corpus query omitted working-memory training, cognitive stimulation/rehabilitation, serious-game and VR-cognitive terms | Gap detected during screening | Query expanded to 1,495 reviews; final denominator and screening counts use the expanded corpus |
