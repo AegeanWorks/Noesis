@@ -5138,5 +5138,85 @@
     "surface": "app",
     "surface_digest": "9ddbf785ecded2c28d97ee7ad2e247807e5f298589c61c6c553e66abf694368c",
     "visual_change": true
+  },
+  {
+    "allowed_removals": [],
+    "allowed_tests": [
+      {
+        "path": "tests/test_review_snapshot.py",
+        "reason": "Neurofeedback ADHD EF citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/ui/evidence-citations.test.tsx",
+        "reason": "Neurofeedback ADHD EF citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/storage/export.test.ts",
+        "reason": "Neurofeedback ADHD EF citation test, snapshot counts and version pin"
+      }
+    ],
+    "baseline_commit": "dd44922667c693a019a6313c029192795c934e78",
+    "baseline_digest": "9ddbf785ecded2c28d97ee7ad2e247807e5f298589c61c6c553e66abf694368c",
+    "budget_reason": "Evidence-table row, references, counts and review-version docs are required alongside the cited Evidence-screen lines",
+    "budget_waived_findings": [
+      "diff budget: 15 files changed; the limit is 12."
+    ],
+    "changed_paths": [
+      ".aikit/decisions.md",
+      "README.md",
+      "docs/research/DESIGN_IMPLICATIONS.md",
+      "docs/research/PROTOCOL.md",
+      "docs/research/README.md",
+      "docs/research/REFERENCES.bib",
+      "docs/research/REFERENCES.md",
+      "docs/research/SEARCH_LOG.md",
+      "docs/research/SYNTHESIS.md",
+      "docs/research/analysis/evidence_table.json",
+      "src/content/appMeta.ts",
+      "src/ui/screens/EvidenceScreen.tsx",
+      "tests/storage/export.test.ts",
+      "tests/test_review_snapshot.py",
+      "tests/ui/evidence-citations.test.tsx"
+    ],
+    "contract_hash": "195d590c9f422d97dd8d9e3cf307ef847c590b0549afc520f0a3d411a6132684",
+    "final_snapshot_digest": "",
+    "final_snapshot_entries": 0,
+    "finished_at": 1798890913.16392,
+    "mode": "visual",
+    "no_visual_reason": "",
+    "review": {
+      "reviewed_at": 1798890913.15772,
+      "reviewer": "kilo:t3",
+      "scoped_digest": "794d14e42ea72205dab20e1996291c72eda09fa1681a4ac73efdf9a6f091e01a",
+      "scoped_paths": [
+        ".aikit/decisions.md",
+        "README.md",
+        "docs/research/DESIGN_IMPLICATIONS.md",
+        "docs/research/PROTOCOL.md",
+        "docs/research/README.md",
+        "docs/research/REFERENCES.bib",
+        "docs/research/REFERENCES.md",
+        "docs/research/SEARCH_LOG.md",
+        "docs/research/SYNTHESIS.md",
+        "docs/research/analysis/evidence_table.json",
+        "src/content/appMeta.ts",
+        "src/ui/screens/EvidenceScreen.tsx",
+        "tests/storage/export.test.ts",
+        "tests/test_review_snapshot.py",
+        "tests/ui/evidence-citations.test.tsx"
+      ],
+      "snapshot_digest": "",
+      "snapshot_entries": 0,
+      "surface": "app",
+      "surface_digest": "9d304e9b8a71d2b4d6fe2e67d7c23e807fff44908d90c7bf3d3ef4d284872426",
+      "visual": true
+    },
+    "reviewer": "kilo:t3",
+    "schema": 1,
+    "started_at": 1798890459.60515,
+    "strikes": 1,
+    "surface": "app",
+    "surface_digest": "9d304e9b8a71d2b4d6fe2e67d7c23e807fff44908d90c7bf3d3ef4d284872426",
+    "visual_change": true
   }
 ]

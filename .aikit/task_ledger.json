@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798890194.19283,
-    "completed_head": "d9f495364f0a4f5d766145b53f0194fa9542f0ff",
-    "completed_tree": "a5ed48926e4281a7e431b705720e5a475006e6cf",
+    "completed_at": 1798891024.83626,
+    "completed_head": "8c56ab8f0540ed1cd887fb09bb29fc9981bcb915",
+    "completed_tree": "6b051a2d7624d26913a04d0dd0b52f0a829f8936",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798897372.77492,
+    "lease_until": 1798898207.25831,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-youth-digital-mental-health-boundary",
-    "updated_at": 1798890172.77492,
+    "task_id": "noesis-nf-adhd-executive-function",
+    "updated_at": 1798891007.25831,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 238/526 records, 489 tests, gates 7/7, elderly neurofeedback memory citation verified in Edge, ADR-176",
-      "files_affected": [],
-      "head": "5d7ba16a47fdc0370a3c5649387407ea4d51f006",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-nf-elderly-memory-boundary",
-      "timestamp": 1798879967.91098,
-      "timestamp_str": "2027-01-02 11:52:47",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-nf-elderly-memory-boundary' completed successfully.",
-      "head": "f7af293ed5ec5d58f99a878a89c4d0a3bf8fbb41",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-nf-elderly-memory-boundary",
-      "timestamp": 1798880087.56656,
-      "timestamp_str": "2027-01-02 11:54:47"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Trambaiolli 2021 neurofeedback in MDD systematic review as context and cite it on the no-mood-treatment row",
-      "files_affected": [],
-      "head": "0931ca554c9387f256c4b6d8e765c4be23e5022f",
-      "impact_assessment": {
-        "benefits": "Adds MDD neurofeedback study-quality context to the no-mood-treatment boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-mood-treatment boundary needed a verified source on neurofeedback trial quality in major depressive disorder: Trambaiolli 2021 reviewed 24 studies (N=480 experimental, 194 control) and found most reported symptom improvement superior to controls, but most articles did not comply with the most stringent study quality and reporting practices."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "0fb030882b798dac8eaab6babbdea74ff6a7f354ab103c86f562def1df7d1de9",
-      "status": "in_progress",
-      "task_id": "noesis-md-neurofeedback-quality",
-      "timestamp": 1798881079.22148,
-      "timestamp_str": "2027-01-02 12:11:19",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-youth-digital-mental-health-boundary",
       "timestamp": 1798890194.19283,
       "timestamp_str": "2027-01-02 14:43:14"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Louthrenoo 2022 neurofeedback executive-function ADHD children meta-analysis as context and cite it on the no-ADHD-treatment row",
+      "files_affected": [],
+      "head": "dd44922667c693a019a6313c029192795c934e78",
+      "impact_assessment": {
+        "benefits": "Adds objective EF outcome evidence to the no-ADHD-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-ADHD-treatment boundary needed an objective neuropsychological-test meta-analysis of neurofeedback in children with ADHD: Louthrenoo 2022 pooled 10 RCTs and found no neurofeedback effects on response inhibition, sustained attention or working memory."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "b29bc85cfc3200682a982befc9cb0da0f3ecb2cdc109d496f705ea143ab5a276",
+      "status": "in_progress",
+      "task_id": "noesis-nf-adhd-executive-function",
+      "timestamp": 1798890443.68488,
+      "timestamp_str": "2027-01-02 14:47:23",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 245/543 records, 489 tests, gates 7/7, neurofeedback ADHD EF citation verified in Edge, ADR-183",
+      "files_affected": [],
+      "head": "dd44922667c693a019a6313c029192795c934e78",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-nf-adhd-executive-function",
+      "timestamp": 1798891007.25831,
+      "timestamp_str": "2027-01-02 14:56:47",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-nf-adhd-executive-function' completed successfully.",
+      "head": "8c56ab8f0540ed1cd887fb09bb29fc9981bcb915",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-nf-adhd-executive-function",
+      "timestamp": 1798891024.83626,
+      "timestamp_str": "2027-01-02 14:57:04"
     }
   ],
   "version": 1
