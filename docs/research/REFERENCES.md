@@ -514,3 +514,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Neurofeedback ADHD follow-up evidence (2027-01-02 targeted update)
 
 - Sustained effects of neurofeedback in ADHD: a systematic review and meta-analysis *European Child & Adolescent Psychiatry*. 2019. PMID: [29445867](https://pubmed.ncbi.nlm.nih.gov/29445867/). DOI: [10.1007/s00787-018-1121-4](https://doi.org/10.1007/s00787-018-1121-4).
+
+## Neurofeedback versus methylphenidate head-to-head evidence (2027-01-02 targeted update)
+
+- Effects of neurofeedback versus methylphenidate for the treatment of ADHD: systematic review and meta-analysis of head-to-head trials *Evidence-Based Mental Health*. 2019. PMID: [31221690](https://pubmed.ncbi.nlm.nih.gov/31221690/). DOI: [10.1136/ebmental-2019-300088](https://doi.org/10.1136/ebmental-2019-300088).

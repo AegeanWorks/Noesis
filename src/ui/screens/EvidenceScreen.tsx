@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 233 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 234 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -402,6 +402,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/29445867/"
               label="No ADHD treatment claim: neurofeedback follow-up gains came from unblinded parent ratings"
               pmid="29445867"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/31221690/"
+              label="No ADHD treatment claim: methylphenidate beat neurofeedback head-to-head in pooled trials"
+              pmid="31221690"
             />
           </li>
           <li>

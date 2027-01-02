@@ -13835,6 +13835,90 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-ADHD-treatment boundary: neurofeedback's apparent follow-up durability in ADHD came from unblinded parent ratings, trailed active medication, and did not control non-specific effects, so the app makes no ADHD treatment claim."
+  },
+  {
+   "pmid": "31221690",
+   "doi": "10.1136/ebmental-2019-300088",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "Evidence-Based Mental Health",
+   "title": "Effects of neurofeedback versus methylphenidate for the treatment of ADHD: systematic review and meta-analysis of head-to-head trials",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:adhd",
+    "children",
+    "adults"
+   ],
+   "k": 18,
+   "n": 1535,
+   "comparators": [
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.578,
+     "ci_low": -1.063,
+     "ci_high": -0.092,
+     "favors": "control",
+     "certainty": "low",
+     "note": "Head-to-head RCTs favored methylphenidate over neurofeedback on combined ADHD core symptoms at first endpoint; negative SMD favors control"
+    },
+    {
+     "domain": "attention",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.959,
+     "ci_low": -1.711,
+     "ci_high": -0.208,
+     "favors": "control",
+     "certainty": "low",
+     "note": "Neuropsychological inattention favored methylphenidate over neurofeedback"
+    },
+    {
+     "domain": "inhibition",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.469,
+     "ci_low": -0.872,
+     "ci_high": -0.066,
+     "favors": "control",
+     "certainty": "low",
+     "note": "Neuropsychological inhibition favored methylphenidate over neurofeedback"
+    },
+    {
+     "domain": "adherence",
+     "transfer": "na",
+     "measure": "OR",
+     "value": 0.412,
+     "ci_low": 0.186,
+     "ci_high": 0.913,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Dropouts were lower with neurofeedback than with methylphenidate"
+    }
+   ],
+   "findings": [
+    "18 head-to-head RCTs (778 neurofeedback, 757 methylphenidate) compared the two treatments",
+    "Methylphenidate outperformed neurofeedback on combined ADHD core symptoms (SMD -0.578) and on inattention and inhibition",
+    "Dropouts were lower with neurofeedback than methylphenidate (OR 0.412)",
+    "Removing Chinese and non-funded studies left no difference between treatments, though few studies remained; follow-up findings were mixed across raters"
+   ],
+   "limitations": [
+    "13 of 18 included trials were published in Chinese",
+    "Results lost significance in sensitivity analyses excluding Chinese and non-funded studies",
+    "Risk of bias in included trials and inconsistent follow-up findings"
+   ],
+   "flags": [
+    "comparator_boundary",
+    "clinical_specific",
+    "sensitivity_brittle"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: in head-to-head ADHD trials methylphenidate outperformed neurofeedback on core symptoms and attention, and the difference vanished in sensitivity analyses, so the app makes no ADHD treatment claim."
   }
  ]
 }
