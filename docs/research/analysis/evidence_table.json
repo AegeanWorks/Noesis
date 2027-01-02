@@ -14599,6 +14599,76 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-mood-treatment boundary: youth digital mental-health promotion across apps, VR and serious games shows a moderate pooled effect (g=0.43) from just 10 experimental studies and an early, uneven evidence base, so the app makes no mood-disorder treatment claim."
+  },
+  {
+   "pmid": "34697957",
+   "doi": "10.1177/10870547211045738",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Journal of Attention Disorders",
+   "title": "The Effects of Neurofeedback on Executive Functioning in Children With ADHD: A Meta-Analysis",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:adhd",
+    "children"
+   ],
+   "k": 10,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "inhibition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "10 randomized controlled studies in children aged 5-18 with ADHD: neurofeedback showed no effect on response inhibition assessed by neuropsychological tests; meta-regression showed only a non-significant trend with more sessions (p=.06); abstract reports no effect sizes"
+    },
+    {
+     "domain": "attention",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No neurofeedback effect on sustained attention assessed by neuropsychological tests in the 10 included RCTs"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "low",
+     "note": "No neurofeedback effect on working memory assessed by neuropsychological tests in the 10 included RCTs"
+    }
+   ],
+   "findings": [
+    "10 randomized controlled studies of children aged 5-18 years were included in a random-effects meta-analysis",
+    "Neurofeedback showed no effects on three domains of executive functioning: response inhibition, sustained attention and working memory, assessed by neuropsychological tests",
+    "Meta-regression revealed only a trend toward more neurofeedback sessions being associated with response inhibition (p=.06)",
+    "Authors concluded results did not show benefits of neurofeedback on executive functions assessed by neuropsychological tests"
+   ],
+   "limitations": [
+    "Only 10 RCTs were available; no effect sizes or confidence intervals are reported in the abstract",
+    "Outcome domains limited to response inhibition, sustained attention and working memory on neuropsychological tests",
+    "Author-called need for standard neurofeedback protocols and neuropsychological outcomes"
+   ],
+   "flags": [
+    "clinical_specific",
+    "null_result",
+    "near_transfer_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: a meta-analysis of 10 RCTs in children with ADHD found neurofeedback did not improve tested executive functions, so the app makes no ADHD treatment claim and offers no neurofeedback."
   }
  ]
 }

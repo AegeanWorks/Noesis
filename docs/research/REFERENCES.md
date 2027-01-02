@@ -558,3 +558,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Youth digital mental health promotion evidence (2027-01-02 targeted update)
 
 - Promoting mental health in children and adolescents through digital technology: a systematic review and meta-analysis *Frontiers in Psychology*. 2024. PMID: [38533221](https://pubmed.ncbi.nlm.nih.gov/38533221/). DOI: [10.3389/fpsyg.2024.1356554](https://doi.org/10.3389/fpsyg.2024.1356554).
+
+## Neurofeedback executive-function ADHD evidence (2027-01-02 targeted update)
+
+- The Effects of Neurofeedback on Executive Functioning in Children With ADHD: A Meta-Analysis *Journal of Attention Disorders*. 2022. PMID: [34697957](https://pubmed.ncbi.nlm.nih.gov/34697957/). DOI: [10.1177/10870547211045738](https://doi.org/10.1177/10870547211045738).
