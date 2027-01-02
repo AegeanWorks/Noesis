@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 87);
+    expect(links).toHaveLength(mechanicCitations + 88);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -46,6 +46,7 @@ describe("evidence citation rows", () => {
     expect(notSupported.textContent).toMatch(/ADHD symptom treatment/i);
     expect(notSupported.textContent).toMatch(/no ADHD treatment claim: neurofeedback follow-up gains came from unblinded parent ratings/i);
     expect(notSupported.textContent).toMatch(/no ADHD treatment claim: methylphenidate beat neurofeedback head-to-head in pooled trials/i);
+    expect(notSupported.textContent).toMatch(/no ADHD treatment claim: theta\/beta neurofeedback beat waitlist but not stimulant medication/i);
     expect(notSupported.textContent).toMatch(/Everyday-function benefit/i);
     expect(notSupported.textContent).toMatch(/combining exercise/i);
     expect(notSupported.textContent).toMatch(/baseline expectancy/i);
@@ -83,7 +84,7 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/no clinical benefit claim/i)).toBeTruthy();
     expect(screen.getByText(/training did not improve general cognition/i)).toBeTruthy();
     expect(screen.getByText(/only 7 of 18 commercial programs/i)).toBeTruthy();
-    expect(notSupported.querySelectorAll("a")).toHaveLength(41);
+    expect(notSupported.querySelectorAll("a")).toHaveLength(42);
     expect(screen.getByText(/lacked everyday-function indicators/i)).toBeTruthy();
     expect(screen.getByText(/game scores correlate only moderately/i)).toBeTruthy();
     expect(screen.getByText(/behavior gains lacked active controls/i)).toBeTruthy();

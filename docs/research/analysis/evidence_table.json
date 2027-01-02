@@ -14394,6 +14394,68 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-motor-component boundary: older-adult videogame health gains (20/23 studies reported physical benefits; 14/23 mental) came mostly from exergames that pair movement with play, so a static screen-based app makes no gait, balance or fall-prevention claim."
+  },
+  {
+   "pmid": "35471754",
+   "doi": "10.1007/s10578-022-01361-4",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Child Psychiatry and Human Development",
+   "title": "The Effects of Theta/Beta-based Neurofeedback Training on Attention in Children with Attention Deficit Hyperactivity Disorder: A Systematic Review and Meta-analysis",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:adhd",
+    "children"
+   ],
+   "k": 19,
+   "n": null,
+   "comparators": [
+    "passive",
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "attention",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "19 studies met review criteria and 12 entered meta-analysis; within-group effects were medium at post-treatment and large at follow-up; between-group T/B NF was superior to waitlist control and physical activities"
+    },
+    {
+     "domain": "attention",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Between-group theta/beta neurofeedback was not superior to stimulant medication; authors said T/B NF has benefits for attention in children with ADHD but caution is needed when interpreting findings"
+    }
+   ],
+   "findings": [
+    "19 studies met selection criteria and 12 were included in the meta-analysis of theta/beta neurofeedback for attention in children with ADHD",
+    "Within-group effects were medium at post-treatment and large at follow-up",
+    "Between-group analyses showed T/B NF superior to waitlist control and physical activities, but not to stimulant medication",
+    "Authors concluded T/B NF has benefits for attention in ADHD children but cautioned interpretation"
+   ],
+   "limitations": [
+    "Mixed comparators across studies (waitlist, physical activity, stimulant medication)",
+    "Authors explicitly urge caution when interpreting the findings",
+    "Abstract reports no pooled effect sizes or confidence intervals"
+   ],
+   "flags": [
+    "clinical_specific",
+    "comparator_boundary",
+    "methodology_caution"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: in children with ADHD, theta/beta neurofeedback beat waitlist and physical activity but not stimulant medication, and the authors urge caution, so the app makes no ADHD treatment claim."
   }
  ]
 }

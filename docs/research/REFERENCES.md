@@ -546,3 +546,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Digital videogames for the aging population evidence (2027-01-02 targeted update)
 
 - Health Benefits of Digital Videogames for the Aging Population: A Systematic Review *Games for Health Journal*. 2020. PMID: [32589482](https://pubmed.ncbi.nlm.nih.gov/32589482/). DOI: [10.1089/g4h.2019.0130](https://doi.org/10.1089/g4h.2019.0130).
+
+## Theta/beta neurofeedback ADHD attention evidence (2027-01-02 targeted update)
+
+- The Effects of Theta/Beta-based Neurofeedback Training on Attention in Children with Attention Deficit Hyperactivity Disorder: A Systematic Review and Meta-analysis *Child Psychiatry and Human Development*. 2023. PMID: [35471754](https://pubmed.ncbi.nlm.nih.gov/35471754/). DOI: [10.1007/s10578-022-01361-4](https://doi.org/10.1007/s10578-022-01361-4).
