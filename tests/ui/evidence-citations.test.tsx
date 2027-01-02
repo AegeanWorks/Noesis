@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 80);
+    expect(links).toHaveLength(mechanicCitations + 81);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -51,6 +51,7 @@ describe("evidence citation rows", () => {
     expect(notSupported.textContent).toMatch(/mood-disorder treatment/i);
     expect(notSupported.textContent).toMatch(/active controls/i);
     expect(notSupported.textContent).toMatch(/21\.7% of comparative digital-therapeutic studies used a sham/i);
+    expect(notSupported.textContent).toMatch(/no anxiety-treatment claim: biofeedback beat wait-list but not active or sham controls/i);
     expect(notSupported.textContent).toMatch(/dementia-prevention/i);
     expect(notSupported.textContent).toMatch(/validated screening tool/i);
     expect(notSupported.textContent).toMatch(/replace established interventions/i);
@@ -76,7 +77,7 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/no clinical benefit claim/i)).toBeTruthy();
     expect(screen.getByText(/training did not improve general cognition/i)).toBeTruthy();
     expect(screen.getByText(/only 7 of 18 commercial programs/i)).toBeTruthy();
-    expect(notSupported.querySelectorAll("a")).toHaveLength(36);
+    expect(notSupported.querySelectorAll("a")).toHaveLength(37);
     expect(screen.getByText(/lacked everyday-function indicators/i)).toBeTruthy();
     expect(screen.getByText(/game scores correlate only moderately/i)).toBeTruthy();
     expect(screen.getByText(/behavior gains lacked active controls/i)).toBeTruthy();

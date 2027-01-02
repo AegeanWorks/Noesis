@@ -518,3 +518,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Neurofeedback versus methylphenidate head-to-head evidence (2027-01-02 targeted update)
 
 - Effects of neurofeedback versus methylphenidate for the treatment of ADHD: systematic review and meta-analysis of head-to-head trials *Evidence-Based Mental Health*. 2019. PMID: [31221690](https://pubmed.ncbi.nlm.nih.gov/31221690/). DOI: [10.1136/ebmental-2019-300088](https://doi.org/10.1136/ebmental-2019-300088).
+
+## Biofeedback anxiety evidence (2027-01-02 targeted update)
+
+- Biofeedback and Neurofeedback for Anxiety Disorders: A Quantitative and Qualitative Systematic Review *Advances in Experimental Medicine and Biology*. 2020. PMID: [32002934](https://pubmed.ncbi.nlm.nih.gov/32002934/). DOI: [10.1007/978-981-32-9705-0_16](https://doi.org/10.1007/978-981-32-9705-0_16).

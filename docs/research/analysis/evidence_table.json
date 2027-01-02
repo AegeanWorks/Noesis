@@ -13919,6 +13919,80 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-ADHD-treatment boundary: in head-to-head ADHD trials methylphenidate outperformed neurofeedback on core symptoms and attention, and the difference vanished in sensitivity analyses, so the app makes no ADHD treatment claim."
+  },
+  {
+   "pmid": "32002934",
+   "doi": "10.1007/978-981-32-9705-0_16",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Advances in Experimental Medicine and Biology",
+   "title": "Biofeedback and Neurofeedback for Anxiety Disorders: A Quantitative and Qualitative Systematic Review",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical",
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "passive",
+    "active",
+    "sham"
+   ],
+   "outcomes": [
+    {
+     "domain": "anxiety",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Meta-analysis of RCTs in DSM anxiety disorders found biofeedback broadly defined superior to wait-list; the abstract reports no trial count or pooled effect size"
+    },
+    {
+     "domain": "anxiety",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Biofeedback was not shown superior to active treatment conditions or to training physiological responding in a countertherapeutic direction, so specific effects could not be distinguished from nonspecific effects"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "risk_of_bias",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Most included trials received a weak quality rating on the EPHPP assessment"
+    }
+   ],
+   "findings": [
+    "Randomized trials of biofeedback for DSM-defined anxiety disorders found broad biofeedback superior to wait-list",
+    "Biofeedback was not shown superior to active treatment or to countertherapeutic physiological training, so specific effects could not be separated from nonspecific effects",
+    "Most included trials received a weak quality rating on the EPHPP scale"
+   ],
+   "limitations": [
+    "Biofeedback was defined broadly, mixing EEG neurofeedback with EMG, EDA, heart-rate, HRV, respiratory and fMRI variants",
+    "Majority of included trials rated weak quality",
+    "Abstract does not report trial count or pooled effect sizes"
+   ],
+   "flags": [
+    "active_control_null",
+    "methodology_caution",
+    "low_quality_evidence",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the active-control and no-anxiety-treatment boundary: biofeedback for anxiety disorders beat wait-list but not active treatment or countertherapeutic training, and most trials were weak, so the app makes no anxiety treatment claim and treats any calm feeling as a non-specific rest effect."
   }
  ]
 }
