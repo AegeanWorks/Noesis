@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 240 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 241 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -222,6 +222,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/31800322/"
               label="Balance gains came from movement-based exergames, not screen-only tasks"
               pmid="31800322"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/32589482/"
+              label="20 of 23 aging videogame studies found physical gains, mostly from exergames"
+              pmid="32589482"
             />{" "}
             <CitationLink
               href="https://pubmed.ncbi.nlm.nih.gov/42525971/"

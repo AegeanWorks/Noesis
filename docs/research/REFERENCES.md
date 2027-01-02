@@ -542,3 +542,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Digital game-based child training evidence (2027-01-02 targeted update)
 
 - Effectiveness of digital game-based trainings in children with neurodevelopmental disorders: A meta-analysis *Research in Developmental Disabilities*. 2023. PMID: [36603312](https://pubmed.ncbi.nlm.nih.gov/36603312/). DOI: [10.1016/j.ridd.2022.104418](https://doi.org/10.1016/j.ridd.2022.104418).
+
+## Digital videogames for the aging population evidence (2027-01-02 targeted update)
+
+- Health Benefits of Digital Videogames for the Aging Population: A Systematic Review *Games for Health Journal*. 2020. PMID: [32589482](https://pubmed.ncbi.nlm.nih.gov/32589482/). DOI: [10.1089/g4h.2019.0130](https://doi.org/10.1089/g4h.2019.0130).

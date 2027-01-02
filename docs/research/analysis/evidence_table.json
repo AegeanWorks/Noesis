@@ -14335,6 +14335,65 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-child-outcome boundary: a meta-analysis of 29 studies in children with neurodevelopmental disorders found near cognitive gains from digital game-based training, but this is clinical NDD training rather than healthy child development and retention evidence is limited, so the app makes no child-development or academic claim."
+  },
+  {
+   "pmid": "32589482",
+   "doi": "10.1089/g4h.2019.0130",
+   "doi_status": "verified",
+   "year": 2020,
+   "journal": "Games for Health Journal",
+   "title": "Health Benefits of Digital Videogames for the Aging Population: A Systematic Review",
+   "modality": "multi_intervention",
+   "design": "sr",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 23,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "gait_balance",
+     "transfer": "far",
+     "measure": "study_count",
+     "value": 20,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "20 of 23 included studies reported significant physical-health impact of videogame interventions (balance, mobility, strength, physical fitness, walking performance/gait parameters); exergame was the most popular game type"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "na",
+     "measure": "study_count",
+     "value": 14,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "14 of 23 studies reported mental-health effects (balance confidence, executive functions, reaction time, processing speed); narrative synthesis, no pooled estimates"
+    }
+   ],
+   "findings": [
+    "806 articles screened; 23 studies of videogame interventions in adults aged 65 or older included",
+    "20 of 23 studies reported significant physical-health impact (balance, mobility, strength, physical fitness, walking performance/gait parameters)",
+    "14 of 23 studies reported mental-health effects (balance confidence, executive functions, reaction time, processing speed)",
+    "Exergame was the most popular type of game used in these interventions"
+   ],
+   "limitations": [
+    "Narrative synthesis only; no pooled effect estimates",
+    "Exergames (movement-based) dominated the included interventions",
+    "Authors note the field needs better study quality and propose design guidelines"
+   ],
+   "flags": [
+    "motor_intervention",
+    "narrative_only",
+    "clinical_specific"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-motor-component boundary: older-adult videogame health gains (20/23 studies reported physical benefits; 14/23 mental) came mostly from exergames that pair movement with play, so a static screen-based app makes no gait, balance or fall-prevention claim."
   }
  ]
 }
