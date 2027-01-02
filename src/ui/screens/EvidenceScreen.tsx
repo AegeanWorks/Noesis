@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 243 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 244 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -515,6 +515,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/33587957/"
               label="No mood-disorder treatment claim: MDD neurofeedback trials mostly missed stringent quality standards"
               pmid="33587957"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/38533221/"
+              label="No mood-disorder treatment claim: youth digital mental-health effect g=0.43 came from 10 experimental studies"
+              pmid="38533221"
             />
           </li>
           <li>

@@ -14528,6 +14528,77 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the mechanism boundary: even adding tDCS to working-memory training gave only a small net gain on transfer measures, strongest on non-trained working-memory tasks, so electrical stimulation is not a consumer-app feature and the app makes no enhancement claim."
+  },
+  {
+   "pmid": "38533221",
+   "doi": "10.3389/fpsyg.2024.1356554",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Frontiers in Psychology",
+   "title": "Promoting mental health in children and adolescents through digital technology: a systematic review and meta-analysis",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "adolescents"
+   ],
+   "k": 59,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": 0.43,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Meta-analysis of 10 qualified experimental studies found a moderate significant pooled effect (g=0.43) of digital technology interventions for promoting mental health in children and adolescents; 95% CI not reported in abstract"
+    },
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "59-study systematic review (2013-2023): common targets included depression, anxiety, bullying, lack of social-emotional competence and COVID-19-related mental-health issues; mobile apps were most used, followed by virtual reality, serious games and telemedicine; no per-condition pooled estimates"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "evidence_gap",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Review reported an upward research trend mostly of experimental/quasi-experimental designs and identified evidence gaps in the age group most affected by these mental-health issues"
+    }
+   ],
+   "findings": [
+    "59 empirical studies (2013-2023) were synthesised; 10 qualified experimental studies entered the meta-analysis",
+    "Digital technology interventions showed a moderate, significant pooled effect (g=0.43) for promoting youth mental health",
+    "Mobile applications were used most frequently, followed by virtual reality, serious games and telemedicine services",
+    "Common mental-health targets were depression, anxiety, bullying, lack of social-emotional competence and COVID-19-related issues"
+   ],
+   "limitations": [
+    "Only 10 experimental studies were poolable for the meta-analysis",
+    "Most studies were experimental or quasi-experimental designs",
+    "Abstract does not report comparator types, confidence intervals or heterogeneity",
+    "Broad digital technologies (apps, VR, serious games, telemedicine), not a single consumer cognitive-training product"
+   ],
+   "flags": [
+    "mood_boundary",
+    "child_population",
+    "small_evidence_base"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: youth digital mental-health promotion across apps, VR and serious games shows a moderate pooled effect (g=0.43) from just 10 experimental studies and an early, uneven evidence base, so the app makes no mood-disorder treatment claim."
   }
  ]
 }

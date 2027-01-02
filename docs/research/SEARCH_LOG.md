@@ -120,15 +120,15 @@ These records are retained in `analysis/screening_reviews.csv`; they were not fu
 
 | Dimension | Count |
 |---|---:|
-| Records | 243 |
-| Outcomes | 537 |
+| Records | 244 |
+| Outcomes | 540 |
 | Primary outcomes | 258 |
-| Systematic reviews/meta-analyses | 140 |
+| Systematic reviews/meta-analyses | 141 |
 | Network meta-analyses | 20 |
 | Other systematic reviews | 61 |
 | RCTs | 19 |
 | Umbrella reviews | 3 |
-| DOI verified | 232 |
+| DOI verified | 233 |
 | DOI is a preprint | 4 |
 | DOI unverified (PMID only) | 7 |
 | Publication years | 2002-2026 |
@@ -141,7 +141,7 @@ By modality:
 | multimodal | 21 |
 | neurofeedback | 30 |
 | ave | 7 |
-| multi_intervention | 18 |
+| multi_intervention | 19 |
 | safety | 8 |
 | engagement | 48 |
 
@@ -153,10 +153,10 @@ Final table status:
 
 | Status | Records |
 |---|---:|
-| DOI verified | 232 |
+| DOI verified | 233 |
 | DOI matches a preprint version | 4 |
 | DOI unverified (cited by PMID only) | 7 |
-| **Total** | **243** |
+| **Total** | **244** |
 
 The verification files are `records/metadata_verification*.json`. A verified DOI is not evidence of inclusion; it only confirms the record's identity.
 
@@ -404,6 +404,8 @@ A 2027-01-02 theta-beta-ADHD update added Lee et al. 2023 (PMID 35471754, *Child
 
 A 2027-01-02 tdcs-wmt-transfer update added Pergher et al. 2022 (PMID 36460294, *Brain Stimulation*; DOI 10.1016/j.brs.2022.11.008), verified via E-utilities `efetch`. Across 265 transfer measures in 18 studies of healthy adults comparing working-memory training with tDCS against working-memory training with sham, robust variance estimation found a small positive net effect of tDCS on overall transfer performance. Effects were sustained at follow-up ranging from 1 week to 1 year (median 1 month) and, although there were no significant differences by transfer distance, were most pronounced for non-trained working-memory tasks. The Evidence screen's mechanism-evidence block now cites it (ADR-181). D7 residuals fall to 892; the review is now 243 records and 537 outcomes, revision v2.94.
 
+A 2027-01-02 youth-digital-mental-health update added Chen et al. 2024 (PMID 38533221, *Frontiers in Psychology*; DOI 10.3389/fpsyg.2024.1356554), verified via E-utilities `efetch`. The review synthesised 59 empirical studies from 2013-2023 on digital technology for youth mental health and meta-analysed 10 qualified experimental studies, finding a moderate significant pooled effect (Hedges g=0.43). Common targets were depression, anxiety, bullying, lack of social-emotional competence and COVID-19-related issues; mobile apps were used most frequently, followed by virtual reality, serious games and telemedicine. The Evidence screen's no-mood-treatment row now cites it (ADR-182). D7 residuals fall to 891; the review is now 244 records and 540 outcomes, revision v2.95.
+
 One engagement-prompts record joined the table the same day (PMID 26747176, 14 trials, RR 1.27 with caution): technology prompts beat no strategy, best for new content sent early. No push channel is built: the evidence is borderline-heterogeneous and unsolicited push would trade against the autonomy the design protects; the in-app notices (milestones, far-check due, goal nudges) already implement the supported mechanism. See BEHAVIORAL 6.24.
 
 One interleaving record joined the table the same day (PMID 31556629, 59 studies, g=0.42, blocking wins for word lists at g=-0.39): identifier confirmed via esummary, DOI matched. It grounds the default mixed lineup and the blocked far-check study phase (R52).
@@ -429,7 +431,7 @@ One adherence record joined the table the same day (PMID 35612886, 99 studies, e
 | D4 | Independent GRADE not performed | Certainty would require full-text appraisal of every review | Certainty is recorded **as reported by the source** and is provisional |
 | D5 | PsycINFO, Embase, CINAHL and ERIC not searched directly | No institutional access in this environment | OpenAlex and PubMed citation coverage mitigate but do not close the gap |
 | D6 | English-language restriction | Feasibility | Language bias cannot be excluded |
-| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 81 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory, 1 mdd-neurofeedback-quality, 1 digital-game-child-training, 1 exergame-aging-health, 1 theta-beta-adhd, 1 tdcs-wmt-transfer) | Prioritisation by modality × population × outcome cell | 892 eligible reviews remain logged but not synthesised; partially closed |
+| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 82 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory, 1 mdd-neurofeedback-quality, 1 digital-game-child-training, 1 exergame-aging-health, 1 theta-beta-adhd, 1 tdcs-wmt-transfer, 1 youth-digital-mental-health) | Prioritisation by modality × population × outcome cell | 891 eligible reviews remain logged but not synthesised; partially closed |
 | D8 | PubMed DOI fields unreliable | XML metadata inconsistency | Crossref verification used; 7 records are PMID-only and 4 carry preprint DOIs |
 | D9 | Preprint identifiers retained for four records | Crossref matched a preprint version | Flagged `preprint`; conclusions do not rely solely on them |
 | D10 | Initial 997-review corpus query omitted working-memory training, cognitive stimulation/rehabilitation, serious-game and VR-cognitive terms | Gap detected during screening | Query expanded to 1,495 reviews; final denominator and screening counts use the expanded corpus |

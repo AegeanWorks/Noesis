@@ -554,3 +554,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Simultaneous tDCS and working-memory training evidence (2027-01-02 targeted update)
 
 - The benefits of simultaneous tDCS and working memory training on transfer outcomes: A systematic review and meta-analysis *Brain Stimulation*. 2022. PMID: [36460294](https://pubmed.ncbi.nlm.nih.gov/36460294/). DOI: [10.1016/j.brs.2022.11.008](https://doi.org/10.1016/j.brs.2022.11.008).
+
+## Youth digital mental health promotion evidence (2027-01-02 targeted update)
+
+- Promoting mental health in children and adolescents through digital technology: a systematic review and meta-analysis *Frontiers in Psychology*. 2024. PMID: [38533221](https://pubmed.ncbi.nlm.nih.gov/38533221/). DOI: [10.3389/fpsyg.2024.1356554](https://doi.org/10.3389/fpsyg.2024.1356554).
