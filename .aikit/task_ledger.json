@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798896236.51324,
-    "completed_head": "b4da02995d4e036cc815d0e593bea5e8c3635e9c",
-    "completed_tree": "842478035edd84c0b7eed92c57450d83412eeb80",
+    "completed_at": 1798900460.73283,
+    "completed_head": "2201cf58fa4f3e164bb406eb4f2097ad3852a81e",
+    "completed_tree": "4fc2b863499c38550976b0c847b74b3ba674bbb0",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798903324.89945,
+    "lease_until": 1798907575.43564,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-exergame-balance-fall-prevention",
-    "updated_at": 1798896124.89945,
+    "task_id": "noesis-computerized-training-adhd-ef",
+    "updated_at": 1798900375.43564,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 241/532 records, 489 tests, gates 7/7, aging exergame citation verified in Edge, ADR-179",
-      "files_affected": [],
-      "head": "b63a0a5eaf2ebd057736414fca1627f61d525064",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-exergame-aging-health-boundary",
-      "timestamp": 1798885449.66357,
-      "timestamp_str": "2027-01-02 13:24:09",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-exergame-aging-health-boundary' completed successfully.",
-      "head": "7c5df67ecf3a4c08dc8434a260ba7ae3e5fb51a4",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-exergame-aging-health-boundary",
-      "timestamp": 1798885470.27773,
-      "timestamp_str": "2027-01-02 13:24:30"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Lee 2023 theta/beta neurofeedback for ADHD children attention meta-analysis as context and cite it on the no-ADHD-treatment row",
-      "files_affected": [],
-      "head": "31ac4ac94d9946b9e3aca28a6865f0169615ddcb",
-      "impact_assessment": {
-        "benefits": "Adds child-specific theta/beta neurofeedback context to the no-ADHD-treatment boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-ADHD-treatment boundary needed child-specific theta/beta neurofeedback evidence: Lee 2023 reviewed 19 studies (12 in meta-analysis), found between-group superiority over waitlist and physical activity but not stimulant medication, and urged caution interpreting findings."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "cdaf1022e6188e98fd058194a3ca0a5db4939cc3d9f3aa961c2432a11cf7961e",
-      "status": "in_progress",
-      "task_id": "noesis-theta-beta-nf-adhd-boundary",
-      "timestamp": 1798885907.92187,
-      "timestamp_str": "2027-01-02 13:31:47",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-exergame-balance-fall-prevention",
       "timestamp": 1798896236.51324,
       "timestamp_str": "2027-01-02 16:23:56"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Robledo-Castro 2023 computerized cognitive training EF in ADHD children review as context and cite it on the no-ADHD-treatment row",
+      "files_affected": [],
+      "head": "b073cf589b5bfb30be31a65ffa7fbd1d7ceb899b",
+      "impact_assessment": {
+        "benefits": "Adds computerized EF-training context to the no-ADHD-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-ADHD-treatment boundary needed a child computerized-training evidence source beyond neurofeedback: Robledo-Castro 2023 reviewed 20 articles and found widely heterogeneous, mixed effects on working memory, attention, inhibition and planning with important risk of bias, concluding evidence is not consistent about general EF benefits."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "c9402980b9d437ebde4e19bfab7a650188a5931d442e33507ce9f9884ab0c877",
+      "status": "in_progress",
+      "task_id": "noesis-computerized-training-adhd-ef",
+      "timestamp": 1798899219.91421,
+      "timestamp_str": "2027-01-02 17:13:39",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 248/553 records, 489 tests, gates 7/7, computerized-training ADHD EF citation verified in Edge, ADR-186",
+      "files_affected": [],
+      "head": "b073cf589b5bfb30be31a65ffa7fbd1d7ceb899b",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-computerized-training-adhd-ef",
+      "timestamp": 1798900375.43564,
+      "timestamp_str": "2027-01-02 17:32:55",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-computerized-training-adhd-ef' completed successfully.",
+      "head": "2201cf58fa4f3e164bb406eb4f2097ad3852a81e",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-computerized-training-adhd-ef",
+      "timestamp": 1798900460.73283,
+      "timestamp_str": "2027-01-02 17:34:20"
     }
   ],
   "version": 1
