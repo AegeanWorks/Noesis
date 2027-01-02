@@ -562,3 +562,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Neurofeedback executive-function ADHD evidence (2027-01-02 targeted update)
 
 - The Effects of Neurofeedback on Executive Functioning in Children With ADHD: A Meta-Analysis *Journal of Attention Disorders*. 2022. PMID: [34697957](https://pubmed.ncbi.nlm.nih.gov/34697957/). DOI: [10.1177/10870547211045738](https://doi.org/10.1177/10870547211045738).
+
+## Older-adult digital mental health evidence (2027-01-02 targeted update)
+
+- Efficacy of Digital Mental Health Interventions for Depression and Anxiety in Older Adults: A Systematic Review and Meta-Analysis *Worldviews on Evidence-Based Nursing*. 2026. PMID: [41705303](https://pubmed.ncbi.nlm.nih.gov/41705303/). DOI: [10.1111/wvn.70119](https://doi.org/10.1111/wvn.70119).

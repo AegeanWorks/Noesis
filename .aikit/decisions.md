@@ -4,12 +4,12 @@
 
 ## ADR Index (generated)
 
-183 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
+184 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
 
 Entries are listed under every subject their title names, so a number can appear more than once.
 
 - **gates** (20): 14, 24, 40, 45, 46, 47, 48, 50, 51, 54, 55, 56, 61, 69, 71, 100, 111, 150, 161, 162
-- **git** (10): 69, 100, 103, 108, 109, 118, 169, 178, 179, 182
+- **git** (11): 69, 100, 103, 108, 109, 118, 169, 178, 179, 182, 184
 - **knowledge** (2): 23, 110
 - **ledger** (6): 45, 52, 57, 93, 94, 118
 - **other** (111): 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 27, 29, 30, 33, 34, 35, 38, 39, 41, 42, 43, 44, 53, 58, 59, 62, 63, 64, 66, 67, 68, 70, 72, 73, 74, 75, 77, 79, 80, 81, 82, 84, 85, 86, 88, 89, 91, 92, 95, 96, 97, 98, 99, 101, 104, 105, 112, 113, 114, 115, 117, 121, 122, 123, 125, 130, 131, 132, 133, 134, 135, 136, 142, 143, 144, 145, 147, 148, 149, 151, 152, 153, 154, 155, 156, 157, 159, 160, 163, 164, 165, 166, 167, 168, 170, 171, 172, 173, 174, 175, 177, 180, 183
@@ -1312,6 +1312,13 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Context**: The no-ADHD-treatment boundary needed an objective neuropsychological-test meta-analysis of neurofeedback in children with ADHD; 10 RCTs found no neurofeedback effects on response inhibition, sustained attention or working memory.
 - **Decision**: Add Louthrenoo et al. 2022 as a context record and a citation on the no-ADHD-treatment row with R189; bump the review version to v2.96.
 - **Consequences**: The review moves to 245 records and 543 outcomes (revision v2.96), D7 residuals fall to 890, and the no-ADHD-treatment row gains objective executive-function outcome evidence.
+
+### ADR-184: Older-Adult Digital Mental Health Evidence
+- **Date**: 2027-01-02
+- **Status**: Accepted
+- **Context**: The no-mood-treatment boundary needed older-adult evidence; 19 RCTs (n=718, aged 50+) found digital mental-health interventions reduced depression symptoms (SMD -0.656) and anxiety symptoms (SMD -0.559) with high heterogeneity, and immersive or physically engaging modalities outperformed app-based approaches.
+- **Decision**: Add Ibrahim et al. 2026 as a context record and a citation on the no-mood-treatment row with R190; bump the review version to v2.97.
+- **Consequences**: The review moves to 246 records and 546 outcomes (revision v2.97), D7 residuals fall to 889, and the no-mood-treatment row gains older-adult digital mental-health context.
 
 
 

@@ -14669,6 +14669,77 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-ADHD-treatment boundary: a meta-analysis of 10 RCTs in children with ADHD found neurofeedback did not improve tested executive functions, so the app makes no ADHD treatment claim and offers no neurofeedback."
+  },
+  {
+   "pmid": "41705303",
+   "doi": "10.1111/wvn.70119",
+   "doi_status": "verified",
+   "year": 2026,
+   "journal": "Worldviews on Evidence-Based Nursing",
+   "title": "Efficacy of Digital Mental Health Interventions for Depression and Anxiety in Older Adults: A Systematic Review and Meta-Analysis",
+   "modality": "multi_intervention",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "adults"
+   ],
+   "k": 19,
+   "n": 718,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.656,
+     "ci_low": -0.932,
+     "ci_high": -0.38,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "19 RCTs (n=718, mean ages 50.9-84.7) in adults aged 50+: digital mental health interventions reduced depressive symptoms (p<0.001); heterogeneity moderate to high (I² ≈ 69.6%-97%)"
+    },
+    {
+     "domain": "anxiety",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.559,
+     "ci_low": -0.74,
+     "ci_high": -0.38,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "Anxiety symptoms also reduced (p<0.0001); heterogeneity moderate to high (I² ≈ 69.6%-97%)"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "subgroup_moderation",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Immersive and physically engaging modalities (e.g., VR, exergaming) outperformed app-based approaches; target conditions mixed (depression and anxiety)"
+    }
+   ],
+   "findings": [
+    "19 RCTs (n=718; mean ages 50.9-84.7 years) evaluated digital mental health interventions including immersive VR, exergaming/physical digital platforms, mobile apps and digital cognitive training",
+    "Digital mental health interventions significantly reduced depressive symptoms (SMD -0.656, 95% CI -0.932 to -0.380) and anxiety symptoms (SMD -0.559, 95% CI -0.740 to -0.380)",
+    "Immersive and physically engaging modalities (VR, exergaming) outperformed app-based approaches",
+    "Heterogeneity ranged from moderate to high (I² ≈ 69.6%-97%)"
+   ],
+   "limitations": [
+    "Moderate to high heterogeneity (I² ≈ 69.6%-97%) across the 19 RCTs",
+    "Interventions mixed VR, exergaming, mobile apps and digital cognitive training; not a single app",
+    "Targeted depression and anxiety symptoms in adults aged 50+ under clinical/adjunctive framing, not healthy-user cognitive training"
+   ],
+   "flags": [
+    "mood_boundary",
+    "aging_population",
+    "heterogeneous",
+    "multi_modality"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: in 19 RCTs of adults aged 50+ digital mental-health interventions reduced depression and anxiety symptoms, but with high heterogeneity and immersive or physically engaging modalities (VR, exergaming) outperforming app-based approaches, so the app makes no mood-disorder treatment claim."
   }
  ]
 }

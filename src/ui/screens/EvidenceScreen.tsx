@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 245 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 246 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -525,6 +525,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/38533221/"
               label="No mood-disorder treatment claim: youth digital mental-health effect g=0.43 came from 10 experimental studies"
               pmid="38533221"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/41705303/"
+              label="No mood-disorder treatment claim: older-adult digital mental-health gains were heterogeneous and strongest for VR or exergaming"
+              pmid="41705303"
             />
           </li>
           <li>
