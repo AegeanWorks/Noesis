@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 92);
+    expect(links).toHaveLength(mechanicCitations + 93);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -84,6 +84,7 @@ describe("evidence citation rows", () => {
     expect(notSupported.textContent).toMatch(/digital game-based training helped NDD children on trained cognitive tasks; retention uncertain/i);
     expect(screen.getByText(/balance gains came from movement-based exergames/i)).toBeTruthy();
     expect(screen.getByText(/20 of 23 aging videogame studies found physical gains, mostly from exergames/i)).toBeTruthy();
+    expect(screen.getByText(/exergame intervention outperformed physical training for balance and reduced falls/i)).toBeTruthy();
     expect(notSupported.textContent).toMatch(/everyday-life generalization remains unresolved/i);
     expect(screen.getByText(/no clinical benefit claim/i)).toBeTruthy();
     expect(screen.getByText(/training did not improve general cognition/i)).toBeTruthy();

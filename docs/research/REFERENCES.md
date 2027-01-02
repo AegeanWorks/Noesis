@@ -566,3 +566,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Older-adult digital mental health evidence (2027-01-02 targeted update)
 
 - Efficacy of Digital Mental Health Interventions for Depression and Anxiety in Older Adults: A Systematic Review and Meta-Analysis *Worldviews on Evidence-Based Nursing*. 2026. PMID: [41705303](https://pubmed.ncbi.nlm.nih.gov/41705303/). DOI: [10.1111/wvn.70119](https://doi.org/10.1111/wvn.70119).
+
+## Exergame balance and fall-prevention evidence (2027-01-02 targeted update)
+
+- Comparison between the effects of exergame intervention and traditional physical training on improving balance and fall prevention in healthy older adults: a systematic review and meta-analysis *Journal of NeuroEngineering and Rehabilitation*. 2021. PMID: [34819097](https://pubmed.ncbi.nlm.nih.gov/34819097/). DOI: [10.1186/s12984-021-00917-0](https://doi.org/10.1186/s12984-021-00917-0).
