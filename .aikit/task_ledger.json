@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798886451.4381,
-    "completed_head": "770291b7bc17eb5cf173bb3087cbe2ca251f9d9a",
-    "completed_tree": "ba0088438ab08dea04c7ae77d9a0cbeb54ad6c87",
+    "completed_at": 1798888216.53607,
+    "completed_head": "c0c20ca296a54fdb304d73347deb7f596f18450a",
+    "completed_tree": "141b2475efb979ed00822ee3684da8495a78bfc9",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798893619.46482,
+    "lease_until": 1798895402.87669,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-theta-beta-nf-adhd-boundary",
-    "updated_at": 1798886419.46482,
+    "task_id": "noesis-tdcs-wmt-transfer-boundary",
+    "updated_at": 1798888202.87669,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 236/519 records, 489 tests, gates 7/7, healthy-adult EF neurofeedback citation verified in Edge, ADR-174",
-      "files_affected": [],
-      "head": "0fcac69c0b7162ff0eabaa3f1909a35f5d64f61d",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-neurofeedback-healthy-ef",
-      "timestamp": 1798877178.05864,
-      "timestamp_str": "2027-01-02 11:06:18",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-neurofeedback-healthy-ef' completed successfully.",
-      "head": "b5f39c9033d862a982248123eb499ed123dd586e",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-neurofeedback-healthy-ef",
-      "timestamp": 1798877195.09116,
-      "timestamp_str": "2027-01-02 11:06:35"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Fernandez-Alvarez 2022 bio- and neurofeedback for depression meta-analysis as context and cite it on the no-mood-treatment boundary",
-      "files_affected": [],
-      "head": "7fcb17c85d7a61720800b013e877ae70c25e81d0",
-      "impact_assessment": {
-        "benefits": "Adds clinical mood bio-/neurofeedback meta-analytic context to the no-mood-treatment boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-mood-treatment boundary needed a verified meta-analytic source on biofeedback and neurofeedback for depression; Fernandez-Alvarez 2022 found self-reported depression reductions (MDD between-group g=1.050; other conditions g=0.303) but concluded research quality still has large room for improvement."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "11e39831762356c604e161fce7176608baade6da89d4b93ca5e26dee81965a2f",
-      "status": "in_progress",
-      "task_id": "noesis-depression-biofeedback-meta",
-      "timestamp": 1798877779.63906,
-      "timestamp_str": "2027-01-02 11:16:19",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-theta-beta-nf-adhd-boundary",
       "timestamp": 1798886451.4381,
       "timestamp_str": "2027-01-02 13:40:51"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Pergher 2022 simultaneous tDCS plus working-memory training meta-analysis as context and cite it on the mechanism-evidence block",
+      "files_affected": [],
+      "head": "bf6853f7780eef22f1a8ed7f2f19f1b518598a5e",
+      "impact_assessment": {
+        "benefits": "Adds brain-stimulation transfer context to the mechanism block and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The mechanism boundary needed a verified meta-analytic source on whether direct brain stimulation added to working-memory training yields broad transfer: Pergher 2022 pooled 18 studies (265 transfer measures) and found only a small net effect, strongest on non-trained working-memory tasks, with no significant difference by transfer distance."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "8a9677c4000a5bfb569390e08a69521e4e9350e0727f8190a486fe3d2418bd71",
+      "status": "in_progress",
+      "task_id": "noesis-tdcs-wmt-transfer-boundary",
+      "timestamp": 1798887659.06036,
+      "timestamp_str": "2027-01-02 14:00:59",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 243/537 records, 489 tests, gates 7/7, tDCS+WMT citation verified in Edge, ADR-181",
+      "files_affected": [],
+      "head": "bf6853f7780eef22f1a8ed7f2f19f1b518598a5e",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-tdcs-wmt-transfer-boundary",
+      "timestamp": 1798888202.87669,
+      "timestamp_str": "2027-01-02 14:10:02",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-tdcs-wmt-transfer-boundary' completed successfully.",
+      "head": "c0c20ca296a54fdb304d73347deb7f596f18450a",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-tdcs-wmt-transfer-boundary",
+      "timestamp": 1798888216.53607,
+      "timestamp_str": "2027-01-02 14:10:16"
     }
   ],
   "version": 1
