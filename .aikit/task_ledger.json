@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798888216.53607,
-    "completed_head": "c0c20ca296a54fdb304d73347deb7f596f18450a",
-    "completed_tree": "141b2475efb979ed00822ee3684da8495a78bfc9",
+    "completed_at": 1798890194.19283,
+    "completed_head": "d9f495364f0a4f5d766145b53f0194fa9542f0ff",
+    "completed_tree": "a5ed48926e4281a7e431b705720e5a475006e6cf",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798895402.87669,
+    "lease_until": 1798897372.77492,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-tdcs-wmt-transfer-boundary",
-    "updated_at": 1798888202.87669,
+    "task_id": "noesis-youth-digital-mental-health-boundary",
+    "updated_at": 1798890172.77492,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 237/522 records, 489 tests, gates 7/7, depression biofeedback citation verified in Edge, ADR-175",
-      "files_affected": [],
-      "head": "7fcb17c85d7a61720800b013e877ae70c25e81d0",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-depression-biofeedback-meta",
-      "timestamp": 1798878329.42626,
-      "timestamp_str": "2027-01-02 11:25:29",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-depression-biofeedback-meta' completed successfully.",
-      "head": "b9c586366150a758a26a14004b7be2104ae9990c",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-depression-biofeedback-meta",
-      "timestamp": 1798878346.53671,
-      "timestamp_str": "2027-01-02 11:25:46"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Lin 2024 EEG-neurofeedback elderly memory meta-analysis as context and cite it on the no-dementia-prevention row",
-      "files_affected": [],
-      "head": "5d7ba16a47fdc0370a3c5649387407ea4d51f006",
-      "impact_assessment": {
-        "benefits": "Adds an elderly neurofeedback memory source to the no-dementia-prevention boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch/PMC, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-dementia-prevention boundary needed a verified meta-analytic source on neurofeedback memory gains in older adults: Lin 2024 pooled 14 small trials (n=284) reporting moderate working-memory (g=0.665) and episodic-memory (g=0.595) gains after >300 min training, but only 1 of 14 was a double-blind RCT and long-term durability was unknown."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "20e84cdf1156e945a6a32dbaba1597a3f7c9374d46fc795405786342ea3fe4e8",
-      "status": "in_progress",
-      "task_id": "noesis-nf-elderly-memory-boundary",
-      "timestamp": 1798878915.64631,
-      "timestamp_str": "2027-01-02 11:35:15",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-tdcs-wmt-transfer-boundary",
       "timestamp": 1798888216.53607,
       "timestamp_str": "2027-01-02 14:10:16"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Chen 2024 digital technology mental health promotion in children/adolescents review as context and cite it on the no-mood-treatment row",
+      "files_affected": [],
+      "head": "5e6dcb221a6e61a884b6fc2843ff9f2620510af1",
+      "impact_assessment": {
+        "benefits": "Adds youth digital mental-health context to the no-mood-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-mood-treatment boundary needed youth-specific digital mental-health evidence: Chen 2024 reviewed 59 studies (10 meta-analysed), reported a moderate pooled effect g=0.43 for promoting youth mental health, mostly mobile apps, VR and serious games, and flagged research gaps for the most affected age group."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "4aff20320bcb570d916e707ac0cf6651784088bcbf80fae6631bd236ae031efc",
+      "status": "in_progress",
+      "task_id": "noesis-youth-digital-mental-health-boundary",
+      "timestamp": 1798889777.2188,
+      "timestamp_str": "2027-01-02 14:36:17",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 244/540 records, 489 tests, gates 7/7, youth digital mental-health citation verified in Edge, ADR-182",
+      "files_affected": [],
+      "head": "5e6dcb221a6e61a884b6fc2843ff9f2620510af1",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-youth-digital-mental-health-boundary",
+      "timestamp": 1798890172.77492,
+      "timestamp_str": "2027-01-02 14:42:52",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-youth-digital-mental-health-boundary' completed successfully.",
+      "head": "d9f495364f0a4f5d766145b53f0194fa9542f0ff",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-youth-digital-mental-health-boundary",
+      "timestamp": 1798890194.19283,
+      "timestamp_str": "2027-01-02 14:43:14"
     }
   ],
   "version": 1
