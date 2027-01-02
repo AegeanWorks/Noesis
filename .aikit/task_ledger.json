@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798893766.63124,
-    "completed_head": "e172ed79257ccb15d423edff649b7b82c0665f8d",
-    "completed_tree": "30b815629676debddb6a65fa257632975d3bdb2b",
+    "completed_at": 1798896236.51324,
+    "completed_head": "b4da02995d4e036cc815d0e593bea5e8c3635e9c",
+    "completed_tree": "842478035edd84c0b7eed92c57450d83412eeb80",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798900914.99849,
+    "lease_until": 1798903324.89945,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-older-adult-dmhi-mood-boundary",
-    "updated_at": 1798893714.99849,
+    "task_id": "noesis-exergame-balance-fall-prevention",
+    "updated_at": 1798896124.89945,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 240/530 records, 489 tests, gates 7/7, digital game-based child training citation verified in Edge, ADR-178",
-      "files_affected": [],
-      "head": "41a6a6c441001ed87f6b5b1279479ece9a0a7af8",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-digital-game-training-children-ndd",
-      "timestamp": 1798883742.91022,
-      "timestamp_str": "2027-01-02 12:55:42",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-digital-game-training-children-ndd' completed successfully.",
-      "head": "34aacd63c53fde81bb62f970c881d0d37cca6616",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-digital-game-training-children-ndd",
-      "timestamp": 1798883771.11418,
-      "timestamp_str": "2027-01-02 12:56:11"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Xu 2020 digital videogames for the aging population systematic review as context and cite it on the no-motor-component row",
-      "files_affected": [],
-      "head": "b63a0a5eaf2ebd057736414fca1627f61d525064",
-      "impact_assessment": {
-        "benefits": "Adds an aging exergame source to the no-motor-component boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-motor-component boundary needed a verified source showing older-adult videogame health gains come mainly from exergames: Xu 2020 reviewed 23 studies in adults 65+, exergame was the most popular type, 20 studies reported physical-health gains (balance, mobility, strength, fitness, gait) and 14 mental-health gains."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "c996a87ce6d061e6209fbc6d8fdf98b65e1d72ad930cd651bc21fb161797e1ba",
-      "status": "in_progress",
-      "task_id": "noesis-exergame-aging-health-boundary",
-      "timestamp": 1798884453.46175,
-      "timestamp_str": "2027-01-02 13:07:33",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-older-adult-dmhi-mood-boundary",
       "timestamp": 1798893766.63124,
       "timestamp_str": "2027-01-02 15:42:46"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Chen 2021 exergame vs traditional physical training balance/fall-prevention meta-analysis as context and cite it on the no-motor row",
+      "files_affected": [],
+      "head": "c528c374cff7ea39a102ec3c60f6a283696d0ad9",
+      "impact_assessment": {
+        "benefits": "Strengthens the movement-based exergame evidence on the no-motor boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-motor-component boundary needed a quantitative exergame-versus-physical-training meta-analysis: Chen 2021 pooled 20 studies (845 healthy older adults) and found exergame intervention produced greater postural control (sway path SMD -0.66) and dynamic balance (SMD -0.19) gains than traditional physical training, with 90-119 min/week over 8+ weeks reducing falls."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "9e0f6567ef9dd625f6a99c1ccfe1a7328f4dc11ff75c67e246dc49466293f3fe",
+      "status": "in_progress",
+      "task_id": "noesis-exergame-balance-fall-prevention",
+      "timestamp": 1798894866.27041,
+      "timestamp_str": "2027-01-02 16:01:06",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 247/550 records, 489 tests, gates 7/7, exergame balance/fall citation verified in Edge, ADR-185",
+      "files_affected": [],
+      "head": "c528c374cff7ea39a102ec3c60f6a283696d0ad9",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-exergame-balance-fall-prevention",
+      "timestamp": 1798896124.89945,
+      "timestamp_str": "2027-01-02 16:22:04",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-exergame-balance-fall-prevention' completed successfully.",
+      "head": "b4da02995d4e036cc815d0e593bea5e8c3635e9c",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-exergame-balance-fall-prevention",
+      "timestamp": 1798896236.51324,
+      "timestamp_str": "2027-01-02 16:23:56"
     }
   ],
   "version": 1
