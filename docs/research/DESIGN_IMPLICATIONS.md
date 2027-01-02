@@ -267,6 +267,7 @@ Adverse-event capture (R18) landed 2026-11-02: a post-session symptom check-in w
 | R174 | The no-motor-component boundary cites a meta-analysis showing endurance and trained-task gains required pairing cognitive with physical training. | Yu 2026 found brain endurance training improved endurance (SMD 0.87 under fatigue) and Stroop/PVT reaction times only in protocols with a physical component. | 42318508; ADR-168 |
 | R175 | The active-control boundary cites a digital-sham review showing most comparative digital-therapeutic trials lacked a sham and used unvalidated, widely varying shams. | Bos 2023 found only 68 of 313 comparative studies (21.7%) used a sham; shams were rarely validated and sham engagement/impact reporting was infrequent. | 37874638; ADR-169 |
 | R176 | The no-mood-treatment boundary cites a systematic review showing casual videogame mood evidence is early and unpooled. | Pine 2020 found 13 studies across 9 casual videogames (6 anxiety, 2 depression, 4 stress/low mood) reporting promising but unpooled effects. | 32053021; ADR-170 |
+| R177 | The no-ADHD-treatment boundary cites a follow-up meta-analysis showing neurofeedback's apparent durability came from unblinded parent ratings and trailed active medication. | Van Doren 2019 found between-group parent-rated inattention gains versus non-active controls (SMD 0.57 at follow-up) but active treatments had larger effects and favored active controls at pre-post (-0.44). | 29445867; ADR-171 |
 
 ---
 

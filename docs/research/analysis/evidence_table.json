@@ -13763,6 +13763,78 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-mood-treatment boundary: casual videogame mood evidence is early (13 studies, 9 games, no pooled effects), so the app makes no mood-disorder treatment claim and frames rest periods as optional breaks only."
+  },
+  {
+   "pmid": "29445867",
+   "doi": "10.1007/s00787-018-1121-4",
+   "doi_status": "verified",
+   "year": 2019,
+   "journal": "European Child & Adolescent Psychiatry",
+   "title": "Sustained effects of neurofeedback in ADHD: a systematic review and meta-analysis",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:adhd",
+    "children"
+   ],
+   "k": 10,
+   "n": 506,
+   "comparators": [
+    "passive",
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": 0.57,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Between-group parent-rated inattention at 2-12 month follow-up for neurofeedback versus non-active controls (post-treatment SMD 0.38); unblinded ratings"
+    },
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": 0.39,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Between-group parent-rated hyperactivity/impulsivity at follow-up for neurofeedback versus non-active controls (post-treatment SMD 0.25); unblinded ratings"
+    },
+    {
+     "domain": "adhd_symptoms",
+     "transfer": "na",
+     "measure": "SMD",
+     "value": -0.44,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "control",
+     "certainty": "very_low",
+     "note": "Between-group inattention favored active controls (mainly methylphenidate) at pre-post (SMD -0.44); active treatments had larger within-group effects (1.08 post, 1.06 follow-up)"
+    }
+   ],
+   "findings": [
+    "Ten follow-up RCTs (NF n=256; control n=250) examined parent behavior ratings 2-12 months after treatment",
+    "Neurofeedback beat non-active controls on parent-rated inattention (SMD 0.38 post, 0.57 follow-up) and hyperactivity/impulsivity (0.25 post, 0.39 follow-up)",
+    "Active treatments, mainly methylphenidate, showed larger effects and favored active controls for inattention at pre-post; non-specific effects remained uncontrolled"
+   ],
+   "limitations": [
+    "Outcomes were unblinded parent behavior ratings",
+    "Small follow-up samples and heterogeneous control treatments",
+    "Authors called for powered follow-up comparisons against active treatments"
+   ],
+   "flags": [
+    "clinical_specific",
+    "unblinded_outcomes",
+    "comparator_boundary"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: neurofeedback's apparent follow-up durability in ADHD came from unblinded parent ratings, trailed active medication, and did not control non-specific effects, so the app makes no ADHD treatment claim."
   }
  ]
 }

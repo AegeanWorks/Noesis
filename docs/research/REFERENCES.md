@@ -510,3 +510,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Casual videogame mood evidence (2027-01-02 targeted update)
 
 - The Effects of Casual Videogames on Anxiety, Depression, Stress, and Low Mood: A Systematic Review *Games for Health Journal*. 2020. PMID: [32053021](https://pubmed.ncbi.nlm.nih.gov/32053021/). DOI: [10.1089/g4h.2019.0132](https://doi.org/10.1089/g4h.2019.0132).
+
+## Neurofeedback ADHD follow-up evidence (2027-01-02 targeted update)
+
+- Sustained effects of neurofeedback in ADHD: a systematic review and meta-analysis *European Child & Adolescent Psychiatry*. 2019. PMID: [29445867](https://pubmed.ncbi.nlm.nih.gov/29445867/). DOI: [10.1007/s00787-018-1121-4](https://doi.org/10.1007/s00787-018-1121-4).
