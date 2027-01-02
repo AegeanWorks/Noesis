@@ -4097,5 +4097,86 @@
     "surface": "app",
     "surface_digest": "68d1f7c3a7ae1ace2b2273cb1e8874734c23c35ee33b6b52a5fd0240fb42726d",
     "visual_change": true
+  },
+  {
+    "allowed_removals": [],
+    "allowed_tests": [
+      {
+        "path": "tests/test_review_snapshot.py",
+        "reason": "Casual-game mood citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/ui/evidence-citations.test.tsx",
+        "reason": "Casual-game mood citation test, snapshot counts and version pin"
+      },
+      {
+        "path": "tests/storage/export.test.ts",
+        "reason": "Casual-game mood citation test, snapshot counts and version pin"
+      }
+    ],
+    "baseline_commit": "6573b3ec72b166cdda36e9a24e857b07b52325ac",
+    "baseline_digest": "68d1f7c3a7ae1ace2b2273cb1e8874734c23c35ee33b6b52a5fd0240fb42726d",
+    "budget_reason": "Evidence-table row, references, counts and review-version docs are required alongside the two cited Evidence-screen lines",
+    "budget_waived_findings": [
+      "diff budget: 15 files changed; the limit is 12."
+    ],
+    "changed_paths": [
+      ".aikit/decisions.md",
+      "README.md",
+      "docs/research/DESIGN_IMPLICATIONS.md",
+      "docs/research/PROTOCOL.md",
+      "docs/research/README.md",
+      "docs/research/REFERENCES.bib",
+      "docs/research/REFERENCES.md",
+      "docs/research/SEARCH_LOG.md",
+      "docs/research/SYNTHESIS.md",
+      "docs/research/analysis/evidence_table.json",
+      "src/content/appMeta.ts",
+      "src/ui/screens/EvidenceScreen.tsx",
+      "tests/storage/export.test.ts",
+      "tests/test_review_snapshot.py",
+      "tests/ui/evidence-citations.test.tsx"
+    ],
+    "contract_hash": "195d590c9f422d97dd8d9e3cf307ef847c590b0549afc520f0a3d411a6132684",
+    "final_snapshot_digest": "",
+    "final_snapshot_entries": 0,
+    "finished_at": 1798871759.91761,
+    "mode": "visual",
+    "no_visual_reason": "",
+    "retroactive_since": "6573b3ec72b166cdda36e9a24e857b07b52325ac",
+    "review": {
+      "reviewed_at": 1798871759.91173,
+      "reviewer": "kilo:t3",
+      "scoped_digest": "6a698eb7f00dcec8fb6a23c0e775ecba8a99d7207a18c2dca439dbfb5345a930",
+      "scoped_paths": [
+        ".aikit/decisions.md",
+        "README.md",
+        "docs/research/DESIGN_IMPLICATIONS.md",
+        "docs/research/PROTOCOL.md",
+        "docs/research/README.md",
+        "docs/research/REFERENCES.bib",
+        "docs/research/REFERENCES.md",
+        "docs/research/SEARCH_LOG.md",
+        "docs/research/SYNTHESIS.md",
+        "docs/research/analysis/evidence_table.json",
+        "src/content/appMeta.ts",
+        "src/ui/screens/EvidenceScreen.tsx",
+        "tests/storage/export.test.ts",
+        "tests/test_review_snapshot.py",
+        "tests/ui/evidence-citations.test.tsx"
+      ],
+      "snapshot_digest": "",
+      "snapshot_entries": 0,
+      "surface": "app",
+      "surface_digest": "156d56874afc21252633ea112507a5321d6c3bdd6816fa65a08c41380dd4b654",
+      "visual": true
+    },
+    "reviewer": "kilo:t3",
+    "schema": 1,
+    "started_at": 1798871689.35297,
+    "strikes": 1,
+    "surface": "app",
+    "surface_digest": "156d56874afc21252633ea112507a5321d6c3bdd6816fa65a08c41380dd4b654",
+    "visual_change": true
   }
 ]

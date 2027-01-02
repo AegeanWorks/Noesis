@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798868317.19221,
-    "completed_head": "d9f94f057973a176b19d055893bd23a0e6901135",
-    "completed_tree": "f5da62a8045213df49c3ce82fe2e9d2882cfb582",
+    "completed_at": 1798871986.18032,
+    "completed_head": "a58c9f0613f7a727b9bde679637629f4de98e493",
+    "completed_tree": "1f6be2ecfe68b7ed390afd4e38a754c02335a99c",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798875510.33212,
+    "lease_until": 1798879164.52109,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-digital-sham-boundary",
-    "updated_at": 1798868310.33212,
+    "task_id": "noesis-casual-games-mood-boundary",
+    "updated_at": 1798871964.52109,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,65 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "opencode:hy4-flash-free",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 225/492 records, 489 tests, gates 7/7, gamification adherence citation verified in Edge, ADR-163",
-      "files_affected": [],
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-gamification-adherence",
-      "timestamp": 1795525400.030931,
-      "timestamp_str": "2026-11-24 16:03:20",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          "."
-        ]
-      },
-      "description": "Task 'noesis-gamification-adherence' completed successfully.",
-      "head": "3ebde650750c2cf7cef9680a63fbba2b44c32bbd",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-gamification-adherence",
-      "timestamp": 1795525739.4547486,
-      "timestamp_str": "2026-11-24 16:08:59"
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "description": "[1/2] Plan: add Mowszowski 2016 strategy-based cognitive training review as context and cite it on the near-transfer/task-specific claim",
-      "files_affected": [],
-      "impact_assessment": {
-        "benefits": "Adds a 13-study strategy-training source to the transfer-support section and reduces D7.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "A verified 2016 systematic review found strategy-based training improved the trained executive functions in 11/13 trials but had sparse far-transfer and everyday-function evidence, grounding the app's task-specific near-transfer claim with a far-transfer boundary."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "9b5dc4a3251fd76bfba66b9a49814af533fd8bdcae6f104fbf1bb8377e6ba8b1",
-      "status": "in_progress",
-      "task_id": "noesis-strategy-training-boundary",
-      "timestamp": 1795526366.8873253,
-      "timestamp_str": "2026-11-24 16:19:26",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "opencode:hy4-flash-free",
       "checklists": "passed",
@@ -412,6 +353,67 @@
       "task_id": "noesis-digital-sham-boundary",
       "timestamp": 1798868317.19221,
       "timestamp_str": "2027-01-02 08:38:37"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Pine 2020 casual videogame mood systematic review as context and cite it on the no-mood-treatment boundary",
+      "files_affected": [],
+      "head": "6573b3ec72b166cdda36e9a24e857b07b52325ac",
+      "impact_assessment": {
+        "benefits": "Adds a casual-game mood source to the no-mood-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-mood-treatment boundary needed a verified source on whether casual short-burst videogames help anxiety, depression, stress or low mood; Pine 2020 found 13 studies across 9 casual games reporting only promising, unpooled effects."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "879ccc40b4cf34ca8df314771e130c23123fa9672d6aef51e298752d1a9b6e58",
+      "status": "in_progress",
+      "task_id": "noesis-casual-games-mood-boundary",
+      "timestamp": 1798869573.52742,
+      "timestamp_str": "2027-01-02 08:59:33",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 232/507 records, 489 tests, gates 7/7, casual-game mood citation verified in Edge, ADR-170",
+      "files_affected": [],
+      "head": "6573b3ec72b166cdda36e9a24e857b07b52325ac",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-casual-games-mood-boundary",
+      "timestamp": 1798871964.52109,
+      "timestamp_str": "2027-01-02 09:39:24",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-casual-games-mood-boundary' completed successfully.",
+      "head": "a58c9f0613f7a727b9bde679637629f4de98e493",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-casual-games-mood-boundary",
+      "timestamp": 1798871986.18032,
+      "timestamp_str": "2027-01-02 09:39:46"
     }
   ],
   "version": 1
