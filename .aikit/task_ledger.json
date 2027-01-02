@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798891024.83626,
-    "completed_head": "8c56ab8f0540ed1cd887fb09bb29fc9981bcb915",
-    "completed_tree": "6b051a2d7624d26913a04d0dd0b52f0a829f8936",
+    "completed_at": 1798893766.63124,
+    "completed_head": "e172ed79257ccb15d423edff649b7b82c0665f8d",
+    "completed_tree": "30b815629676debddb6a65fa257632975d3bdb2b",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798898207.25831,
+    "lease_until": 1798900914.99849,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-nf-adhd-executive-function",
-    "updated_at": 1798891007.25831,
+    "task_id": "noesis-older-adult-dmhi-mood-boundary",
+    "updated_at": 1798893714.99849,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 239/528 records, 489 tests, gates 7/7, MDD neurofeedback quality citation verified in Edge, ADR-177",
-      "files_affected": [],
-      "head": "0931ca554c9387f256c4b6d8e765c4be23e5022f",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-md-neurofeedback-quality",
-      "timestamp": 1798881726.82734,
-      "timestamp_str": "2027-01-02 12:22:06",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-md-neurofeedback-quality' completed successfully.",
-      "head": "1f55d1a0d5460f0c83dfb0dfb06715ec8aaf8873",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-md-neurofeedback-quality",
-      "timestamp": 1798881759.38519,
-      "timestamp_str": "2027-01-02 12:22:39"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Ren 2023 digital game-based training in children with neurodevelopmental disorders meta-analysis as context and cite it on the no-child-outcome row",
-      "files_affected": [],
-      "head": "41a6a6c441001ed87f6b5b1279479ece9a0a7af8",
-      "impact_assessment": {
-        "benefits": "Adds a neurodevelopmental-disorder child game-training source to the no-child-outcome boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-child-outcome boundary needed a verified meta-analytic source on game-based cognitive training in children with neurodevelopmental disorders: Ren 2023 pooled 29 studies (1,535 children), found significant gains in core cognitive abilities that could be delivered remotely and were maintained short-term, while retention still needs study."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "de37ff5444f6797011898f3e439ebf5aff5150c802b037d6214ff0004871ecd9",
-      "status": "in_progress",
-      "task_id": "noesis-digital-game-training-children-ndd",
-      "timestamp": 1798882915.20667,
-      "timestamp_str": "2027-01-02 12:41:55",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-nf-adhd-executive-function",
       "timestamp": 1798891024.83626,
       "timestamp_str": "2027-01-02 14:57:04"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Ibrahim 2026 digital mental-health interventions for older adults meta-analysis as context and cite it on the no-mood-treatment row",
+      "files_affected": [],
+      "head": "9a57a0d6d1ad71e96e796c9d5e61c38395b24244",
+      "impact_assessment": {
+        "benefits": "Adds older-adult digital mental-health context to the no-mood-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-mood-treatment boundary needed older-adult evidence: Ibrahim 2026 pooled 19 RCTs (n=718, aged 50+) and found significant reductions in depressive (SMD -0.656) and anxiety (-0.559) symptoms, with high heterogeneity and immersive/physical modalities (VR, exergaming) outperforming app-based approaches."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "9c9c3e07a18e175aef798b6e023a7130c1c95f5def76ccee8c89e8dd47dd8423",
+      "status": "in_progress",
+      "task_id": "noesis-older-adult-dmhi-mood-boundary",
+      "timestamp": 1798892829.18939,
+      "timestamp_str": "2027-01-02 15:27:09",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 246/546 records, 489 tests, gates 7/7, older-adult digital mental-health citation verified in Edge, ADR-184",
+      "files_affected": [],
+      "head": "9a57a0d6d1ad71e96e796c9d5e61c38395b24244",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-older-adult-dmhi-mood-boundary",
+      "timestamp": 1798893714.99849,
+      "timestamp_str": "2027-01-02 15:41:54",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-older-adult-dmhi-mood-boundary' completed successfully.",
+      "head": "e172ed79257ccb15d423edff649b7b82c0665f8d",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-older-adult-dmhi-mood-boundary",
+      "timestamp": 1798893766.63124,
+      "timestamp_str": "2027-01-02 15:42:46"
     }
   ],
   "version": 1
