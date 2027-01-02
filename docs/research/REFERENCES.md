@@ -526,3 +526,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## EEG-neurofeedback healthy-adult executive-function evidence (2027-01-02 targeted update)
 
 - EEG-neurofeedback and executive function enhancement in healthy adults: A systematic review *Psychophysiology*. 2021. PMID: [34117795](https://pubmed.ncbi.nlm.nih.gov/34117795/). DOI: [10.1111/psyp.13874](https://doi.org/10.1111/psyp.13874).
+
+## Depression biofeedback meta-analysis evidence (2027-01-02 targeted update)
+
+- Efficacy of bio- and neurofeedback for depression: a meta-analysis *Psychological Medicine*. 2022. PMID: [34776024](https://pubmed.ncbi.nlm.nih.gov/34776024/). DOI: [10.1017/S0033291721004396](https://doi.org/10.1017/S0033291721004396).

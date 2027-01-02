@@ -14051,6 +14051,80 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the mechanism section: a healthy-adult EEG-neurofeedback review could not meta-analyse its few executive-function studies and found the evidence promising but methodologically weak, so the app makes no neurofeedback enhancement claim."
+  },
+  {
+   "pmid": "34776024",
+   "doi": "10.1017/S0033291721004396",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Psychological Medicine",
+   "title": "Efficacy of bio- and neurofeedback for depression: a meta-analysis",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "clinical:depression",
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [
+    "active",
+    "passive"
+   ],
+   "outcomes": [
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": 1.05,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Between-group effect on depressive symptoms in major depressive disorder studies; within-group analysis gave g=0.717; 95% CI not reported in the abstract"
+    },
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "Hedges g",
+     "value": 0.303,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Small between-group effect for depressive symptomatology in other mental or medical conditions; CI not reported in the abstract"
+    },
+    {
+     "domain": "depression",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Treatment efficacy was significant only when accounting for experimental design (RCTs versus non-RCTs), and the authors said the field still has large room for improvement in research quality"
+    }
+   ],
+   "findings": [
+    "In major depressive disorder studies, bio- and neurofeedback yielded a within-group Hedges g of 0.717 and a between-group g of 1.050 on depressive symptoms",
+    "In other mental or medical conditions, the between-group effect on depressive symptomatology was small (g=0.303)",
+    "Treatment efficacy was significant only when accounting for experimental design in favor of RCTs over non-RCTs; type of neurofeedback, sessions, age, sex and study quality did not moderate effects",
+    "Authors concluded HRV biofeedback and neurofeedback are associated with reduced self-reported depression and may become complementary strategies, while the field still has large room for improvement in research quality"
+   ],
+   "limitations": [
+    "Outcomes are self-reported depression ratings",
+    "Authors report the field has large room for improvement in terms of research quality",
+    "Abstract does not report study counts, sample sizes or confidence intervals"
+   ],
+   "flags": [
+    "mood_boundary",
+    "self_report",
+    "methodology_caution"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-mood-treatment boundary: a depression meta-analysis of bio- and neurofeedback reported self-reported symptom reductions (between-group g=1.050 in MDD) but said research quality has large room for improvement and efficacy was significant only when accounting for RCT versus non-RCT design, so the app makes no mood-disorder treatment claim."
   }
  ]
 }
