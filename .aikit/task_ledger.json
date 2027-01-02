@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798873705.91867,
-    "completed_head": "cec7a5be4d8847e1ebc4a0099eb8137c6883769c",
-    "completed_tree": "d9d5710decaacbf75425c1d0fd14fb79c69221da",
+    "completed_at": 1798875945.20692,
+    "completed_head": "7311c455f541bfe536a33c5f0a1303128c25ada4",
+    "completed_tree": "05ad3c20c6af868375db5236de544555a32efb00",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798880886.82298,
+    "lease_until": 1798883127.19641,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-neurofeedback-mph-headtohead",
-    "updated_at": 1798873686.82298,
+    "task_id": "noesis-biofeedback-anxiety-boundary",
+    "updated_at": 1798875927.19641,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,65 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "opencode:hy4-flash-free",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 228/498 records, 489 tests, gates 7/7, ADL durability citation verified in Edge, ADR-166",
-      "files_affected": [],
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-adl-durability-boundary",
-      "timestamp": 1795529714.4447262,
-      "timestamp_str": "2026-11-24 17:15:14",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          "."
-        ]
-      },
-      "description": "Task 'noesis-adl-durability-boundary' completed successfully.",
-      "head": "e222bbd34a57e329eaa0aaafe36bbca4c279c34c",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-adl-durability-boundary",
-      "timestamp": 1795529823.8641317,
-      "timestamp_str": "2026-11-24 17:17:03"
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "description": "[1/2] Plan: add Perez 2022 closed-loop brain training specificity review as context and cite it in the neurofeedback mechanism section",
-      "files_affected": [],
-      "impact_assessment": {
-        "benefits": "Adds a sham-controlled methodological-caution source to the neurofeedback boundary and reduces D7.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "A verified 2022 review of only randomized double-blind sham-controlled trials found EEG-neurofeedback effects for internalizing disorders had wide CIs spanning the null and no quantitative synthesis was possible, grounding the app's conservative neurofeedback boundary."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "d5ed774574b5672f0e24766e2f15e729259625a4d0216588e2658414c03d5973",
-      "status": "in_progress",
-      "task_id": "noesis-nf-specificity-boundary",
-      "timestamp": 1795530149.7772224,
-      "timestamp_str": "2026-11-24 17:22:29",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "opencode:hy4-flash-free",
       "checklists": "passed",
@@ -418,6 +359,67 @@
       "task_id": "noesis-neurofeedback-mph-headtohead",
       "timestamp": 1798873705.91867,
       "timestamp_str": "2027-01-02 10:08:25"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Tolin 2020 biofeedback and neurofeedback for anxiety disorders systematic review as context and cite it on the active-control boundary",
+      "files_affected": [],
+      "head": "f2ab307f87b0a7e6a61428968021ca638c1f6cd0",
+      "impact_assessment": {
+        "benefits": "Adds an anxiety-disorder biofeedback source to the active-control boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The active-control boundary needed a verified source showing whether physiological biofeedback/neurofeedback for anxiety beats active or countertherapeutic controls; Tolin 2020 found broad biofeedback beat wait-list but not active treatment or countertherapeutic physiological training, so specific effects could not be separated from nonspecific effects, and most trials were rated weak."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "0e3dbc06a36948edc981dab7f2951685ee1026697fd81e37845e53c304ec97bf",
+      "status": "in_progress",
+      "task_id": "noesis-biofeedback-anxiety-boundary",
+      "timestamp": 1798874456.2902,
+      "timestamp_str": "2027-01-02 10:20:56",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 235/517 records, 489 tests, gates 7/7, biofeedback anxiety citation verified in Edge, ADR-173",
+      "files_affected": [],
+      "head": "f2ab307f87b0a7e6a61428968021ca638c1f6cd0",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-biofeedback-anxiety-boundary",
+      "timestamp": 1798875927.19641,
+      "timestamp_str": "2027-01-02 10:45:27",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-biofeedback-anxiety-boundary' completed successfully.",
+      "head": "7311c455f541bfe536a33c5f0a1303128c25ada4",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-biofeedback-anxiety-boundary",
+      "timestamp": 1798875945.20692,
+      "timestamp_str": "2027-01-02 10:45:45"
     }
   ],
   "version": 1
