@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798883771.11418,
-    "completed_head": "34aacd63c53fde81bb62f970c881d0d37cca6616",
-    "completed_tree": "dbd01725859602f2ffc95950a563edd75a74e4ab",
+    "completed_at": 1798885470.27773,
+    "completed_head": "7c5df67ecf3a4c08dc8434a260ba7ae3e5fb51a4",
+    "completed_tree": "9b1a2d77715ed536182f1cfbe3b9b342aa0b697e",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798890942.91022,
+    "lease_until": 1798892649.66357,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-digital-game-training-children-ndd",
-    "updated_at": 1798883742.91022,
+    "task_id": "noesis-exergame-aging-health-boundary",
+    "updated_at": 1798885449.66357,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 234/514 records, 489 tests, gates 7/7, head-to-head ADHD citation verified in Edge, ADR-172",
-      "files_affected": [],
-      "head": "5e707d1055374e072caffeccba15cdfb5b1c4ddb",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-neurofeedback-mph-headtohead",
-      "timestamp": 1798873686.82298,
-      "timestamp_str": "2027-01-02 10:08:06",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-neurofeedback-mph-headtohead' completed successfully.",
-      "head": "cec7a5be4d8847e1ebc4a0099eb8137c6883769c",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-neurofeedback-mph-headtohead",
-      "timestamp": 1798873705.91867,
-      "timestamp_str": "2027-01-02 10:08:25"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Tolin 2020 biofeedback and neurofeedback for anxiety disorders systematic review as context and cite it on the active-control boundary",
-      "files_affected": [],
-      "head": "f2ab307f87b0a7e6a61428968021ca638c1f6cd0",
-      "impact_assessment": {
-        "benefits": "Adds an anxiety-disorder biofeedback source to the active-control boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The active-control boundary needed a verified source showing whether physiological biofeedback/neurofeedback for anxiety beats active or countertherapeutic controls; Tolin 2020 found broad biofeedback beat wait-list but not active treatment or countertherapeutic physiological training, so specific effects could not be separated from nonspecific effects, and most trials were rated weak."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "0e3dbc06a36948edc981dab7f2951685ee1026697fd81e37845e53c304ec97bf",
-      "status": "in_progress",
-      "task_id": "noesis-biofeedback-anxiety-boundary",
-      "timestamp": 1798874456.2902,
-      "timestamp_str": "2027-01-02 10:20:56",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-digital-game-training-children-ndd",
       "timestamp": 1798883771.11418,
       "timestamp_str": "2027-01-02 12:56:11"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Xu 2020 digital videogames for the aging population systematic review as context and cite it on the no-motor-component row",
+      "files_affected": [],
+      "head": "b63a0a5eaf2ebd057736414fca1627f61d525064",
+      "impact_assessment": {
+        "benefits": "Adds an aging exergame source to the no-motor-component boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-motor-component boundary needed a verified source showing older-adult videogame health gains come mainly from exergames: Xu 2020 reviewed 23 studies in adults 65+, exergame was the most popular type, 20 studies reported physical-health gains (balance, mobility, strength, fitness, gait) and 14 mental-health gains."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "c996a87ce6d061e6209fbc6d8fdf98b65e1d72ad930cd651bc21fb161797e1ba",
+      "status": "in_progress",
+      "task_id": "noesis-exergame-aging-health-boundary",
+      "timestamp": 1798884453.46175,
+      "timestamp_str": "2027-01-02 13:07:33",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 241/532 records, 489 tests, gates 7/7, aging exergame citation verified in Edge, ADR-179",
+      "files_affected": [],
+      "head": "b63a0a5eaf2ebd057736414fca1627f61d525064",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-exergame-aging-health-boundary",
+      "timestamp": 1798885449.66357,
+      "timestamp_str": "2027-01-02 13:24:09",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-exergame-aging-health-boundary' completed successfully.",
+      "head": "7c5df67ecf3a4c08dc8434a260ba7ae3e5fb51a4",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-exergame-aging-health-boundary",
+      "timestamp": 1798885470.27773,
+      "timestamp_str": "2027-01-02 13:24:30"
     }
   ],
   "version": 1
