@@ -13633,6 +13633,67 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-motor-component boundary: brain endurance training gains came from protocols that paired cognitive training with physical exercise, which the screen-only app does not include, so it makes no motor or endurance claim."
+  },
+  {
+   "pmid": "37874638",
+   "doi": "10.2196/44764",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Journal of Medical Internet Research",
+   "title": "Challenges With the Use of Digital Sham: Systematic Review and Recommendations",
+   "modality": "multi_intervention",
+   "design": "sr",
+   "populations": [
+    "clinical_symptoms",
+    "adults"
+   ],
+   "k": 68,
+   "n": null,
+   "comparators": [
+    "sham",
+    "active"
+   ],
+   "outcomes": [
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "sham_use_rate",
+     "value": 0.217,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "461 neuroscience studies covered 213 unique digital therapeutics; of 313 comparative studies, only 68 (21.7%) used a sham control"
+    },
+    {
+     "domain": "clinical_symptoms",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Digital shams were rarely validated before use, varied widely in design (from nearly identical to separate software), and sham engagement, satisfaction and outcome impact were infrequently reported"
+    }
+   ],
+   "findings": [
+    "Only 68 of 313 comparative digital-therapeutic studies (21.7%) used a sham control",
+    "Digital shams were rarely validated before use and varied widely in design",
+    "Sham engagement, satisfaction and outcome impact were infrequently reported"
+   ],
+   "limitations": [
+    "Methodological review of sham use, not a pooled efficacy estimate",
+    "Neuroscience digital therapeutics only",
+    "Most included DTx were extended reality or mobile-device based"
+   ],
+   "flags": [
+    "methodology_caution",
+    "reporting_gap",
+    "sham_quality_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the active-control boundary: a digital-sham review found only 21.7% of comparative digital-therapeutic studies used a sham, shams were unvalidated and varied widely in design, so digital-training effects are often judged against weak or inconsistent controls and the app makes no efficacy claim beyond near transfer."
   }
  ]
 }

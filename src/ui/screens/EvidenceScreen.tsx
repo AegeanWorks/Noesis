@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 230 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 231 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -477,6 +477,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/42356174/"
               label="No significant digital-training benefit over active controls"
               pmid="42356174"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/37874638/"
+              label="Only 21.7% of comparative digital-therapeutic studies used a sham; shams were unvalidated"
+              pmid="37874638"
             />
           </li>
           <li>

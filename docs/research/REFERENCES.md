@@ -502,3 +502,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Brain-endurance evidence (2026-11-24 targeted update)
 
 - The effects of brain endurance training on mental fatigue, endurance, and cognitive function: a systematic review and meta-analysis *Frontiers in Physiology*. 2026. PMID: [42318508](https://pubmed.ncbi.nlm.nih.gov/42318508/). DOI: [10.3389/fphys.2026.1746298](https://doi.org/10.3389/fphys.2026.1746298).
+
+## Digital sham evidence (2027-01-02 targeted update)
+
+- Challenges With the Use of Digital Sham: Systematic Review and Recommendations *Journal of Medical Internet Research*. 2023. PMID: [37874638](https://pubmed.ncbi.nlm.nih.gov/37874638/). DOI: [10.2196/44764](https://doi.org/10.2196/44764).

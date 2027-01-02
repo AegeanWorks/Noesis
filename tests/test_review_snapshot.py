@@ -76,13 +76,13 @@ class ReviewSnapshotTest(unittest.TestCase):
         )
 
     def test_record_and_outcome_totals(self):
-        self.assertEqual(len(self.entries), 230)
-        self.assertEqual(sum(len(entry.outcomes) for entry in self.entries), 502)
+        self.assertEqual(len(self.entries), 231)
+        self.assertEqual(sum(len(entry.outcomes) for entry in self.entries), 504)
 
     def test_synthesis_role_split(self):
         roles = Counter(entry.synthesis_role for entry in self.entries)
         self.assertEqual(roles["primary"], 103)
-        self.assertEqual(roles["context"], 127)
+        self.assertEqual(roles["context"], 128)
 
     def test_modality_split(self):
         modalities = Counter(entry.modality for entry in self.entries)
@@ -90,13 +90,13 @@ class ReviewSnapshotTest(unittest.TestCase):
         self.assertEqual(modalities["neurofeedback"], 22)
         self.assertEqual(modalities["multimodal"], 20)
         self.assertEqual(modalities["ave"], 7)
-        self.assertEqual(modalities["multi_intervention"], 16)
+        self.assertEqual(modalities["multi_intervention"], 17)
         self.assertEqual(modalities["safety"], 8)
         self.assertEqual(modalities["engagement"], 47)
 
     def test_identifier_status_split(self):
         status = Counter(entry.doi_status for entry in self.entries)
-        self.assertEqual(status["verified"], 219)
+        self.assertEqual(status["verified"], 220)
         self.assertEqual(status["preprint"], 4)
         self.assertEqual(status["unverified"], 7)
 
