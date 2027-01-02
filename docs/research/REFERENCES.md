@@ -550,3 +550,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Theta/beta neurofeedback ADHD attention evidence (2027-01-02 targeted update)
 
 - The Effects of Theta/Beta-based Neurofeedback Training on Attention in Children with Attention Deficit Hyperactivity Disorder: A Systematic Review and Meta-analysis *Child Psychiatry and Human Development*. 2023. PMID: [35471754](https://pubmed.ncbi.nlm.nih.gov/35471754/). DOI: [10.1007/s10578-022-01361-4](https://doi.org/10.1007/s10578-022-01361-4).
+
+## Simultaneous tDCS and working-memory training evidence (2027-01-02 targeted update)
+
+- The benefits of simultaneous tDCS and working memory training on transfer outcomes: A systematic review and meta-analysis *Brain Stimulation*. 2022. PMID: [36460294](https://pubmed.ncbi.nlm.nih.gov/36460294/). DOI: [10.1016/j.brs.2022.11.008](https://doi.org/10.1016/j.brs.2022.11.008).

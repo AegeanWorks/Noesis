@@ -14,7 +14,7 @@ describe("evidence citation rows", () => {
       (count, meta) => count + meta.citations.length,
       0,
     );
-    expect(links).toHaveLength(mechanicCitations + 88);
+    expect(links).toHaveLength(mechanicCitations + 89);
     for (const link of links) {
       expect(link.textContent).toMatch(/PMID \d+/);
       expect(link.getAttribute("href")).toMatch(
@@ -34,10 +34,11 @@ describe("evidence citation rows", () => {
     expect(screen.getByText(/strategy training improved trained EF/i)).toBeTruthy();
     const mechanism = screen.getByTestId("mechanism-evidence");
     expect(mechanism.textContent).toMatch(/mechanism markers/i);
-    expect(mechanism.querySelectorAll("a")).toHaveLength(8);
+    expect(mechanism.querySelectorAll("a")).toHaveLength(9);
     expect(screen.getByText(/gamified mHealth raised activity short-term/i)).toBeTruthy();
     expect(mechanism.textContent).toMatch(/neurofeedback of neural signals rarely improved/i);
     expect(screen.getByText(/healthy-adult EF neurofeedback review: too few studies to meta-analyse/i)).toBeTruthy();
+    expect(screen.getByText(/adding tDCS to working-memory training gave only a small transfer gain/i)).toBeTruthy();
     expect(screen.getByText(/lacked protocol guidance and process checks/i)).toBeTruthy();
     expect(screen.getByText(/insufficient evidence neurofeedback treats fatigue/i)).toBeTruthy();
     expect(screen.getByText(/blind placebo-controlled neurofeedback showed no neurocognitive gain/i)).toBeTruthy();

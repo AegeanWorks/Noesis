@@ -14456,6 +14456,78 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-ADHD-treatment boundary: in children with ADHD, theta/beta neurofeedback beat waitlist and physical activity but not stimulant medication, and the authors urge caution, so the app makes no ADHD treatment claim."
+  },
+  {
+   "pmid": "36460294",
+   "doi": "10.1016/j.brs.2022.11.008",
+   "doi_status": "verified",
+   "year": 2022,
+   "journal": "Brain Stimulation",
+   "title": "The benefits of simultaneous tDCS and working memory training on transfer outcomes: A systematic review and meta-analysis",
+   "modality": "multimodal",
+   "design": "sr_ma",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": 18,
+   "n": null,
+   "comparators": [
+    "sham"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "18 studies, 265 transfer measures in healthy adults comparing WMT+tDCS with WMT+sham; robust variance estimation found a small positive net effect of tDCS on overall transfer performance (abstract reports no numeric effect size)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Effects were sustained at follow-up ranging from 1 week to 1 year (median 1 month) and were most pronounced for non-trained working-memory tasks"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "far",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "No significant differences as a function of transfer distance; the strongest signal was on dissimilar working-memory tasks rather than broad far transfer"
+    }
+   ],
+   "findings": [
+    "18 studies with 265 transfer measures in healthy adults compared working-memory training with tDCS against working-memory training with sham",
+    "A small positive net effect of tDCS on overall transfer performance was found using robust variance estimation",
+    "Effects were sustained at follow-up from 1 week to 1 year (median 1 month)",
+    "No significant differences by transfer distance, though effects were most pronounced for non-trained working-memory tasks"
+   ],
+   "limitations": [
+    "Healthy adults only; requires tDCS hardware not present in a consumer screen app",
+    "Abstract reports no numeric effect size or confidence interval",
+    "Effects were small and concentrated on untrained working-memory tasks"
+   ],
+   "flags": [
+    "brain_stimulation",
+    "near_transfer_only",
+    "small_effect"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism boundary: even adding tDCS to working-memory training gave only a small net gain on transfer measures, strongest on non-trained working-memory tasks, so electrical stimulation is not a consumer-app feature and the app makes no enhancement claim."
   }
  ]
 }

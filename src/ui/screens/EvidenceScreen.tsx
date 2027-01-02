@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 242 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 243 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -381,6 +381,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
             href="https://pubmed.ncbi.nlm.nih.gov/34117795/"
             label="Healthy-adult EF neurofeedback review: too few studies to meta-analyse"
             pmid="34117795"
+          />{" "}
+          <CitationLink
+            href="https://pubmed.ncbi.nlm.nih.gov/36460294/"
+            label="Adding tDCS to working-memory training gave only a small transfer gain"
+            pmid="36460294"
           />
         </p>
         <h3 data-testid="not-supported-heading">What the review does not support</h3>
