@@ -522,3 +522,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Biofeedback anxiety evidence (2027-01-02 targeted update)
 
 - Biofeedback and Neurofeedback for Anxiety Disorders: A Quantitative and Qualitative Systematic Review *Advances in Experimental Medicine and Biology*. 2020. PMID: [32002934](https://pubmed.ncbi.nlm.nih.gov/32002934/). DOI: [10.1007/978-981-32-9705-0_16](https://doi.org/10.1007/978-981-32-9705-0_16).
+
+## EEG-neurofeedback healthy-adult executive-function evidence (2027-01-02 targeted update)
+
+- EEG-neurofeedback and executive function enhancement in healthy adults: A systematic review *Psychophysiology*. 2021. PMID: [34117795](https://pubmed.ncbi.nlm.nih.gov/34117795/). DOI: [10.1111/psyp.13874](https://doi.org/10.1111/psyp.13874).

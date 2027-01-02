@@ -13993,6 +13993,64 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the active-control and no-anxiety-treatment boundary: biofeedback for anxiety disorders beat wait-list but not active treatment or countertherapeutic training, and most trials were weak, so the app makes no anxiety treatment claim and treats any calm feeling as a non-specific rest effect."
+  },
+  {
+   "pmid": "34117795",
+   "doi": "10.1111/psyp.13874",
+   "doi_status": "verified",
+   "year": 2021,
+   "journal": "Psychophysiology",
+   "title": "EEG-neurofeedback and executive function enhancement in healthy adults: A systematic review",
+   "modality": "neurofeedback",
+   "design": "sr",
+   "populations": [
+    "healthy_adults",
+    "adults"
+   ],
+   "k": null,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "executive_function",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "Qualitative review found promising evidence for NFT effectiveness on healthy adults' executive functions but concluded more rigorous studies are needed to overcome methodological weaknesses; evidence for clear cognitive enhancement is still lacking"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "na",
+     "measure": "evidence_sparsity",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "The limited number of retrieved studies did not allow meta-analytical comparisons"
+    }
+   ],
+   "findings": [
+    "Evidence that EEG-neurofeedback produces clear cognitive enhancements in healthy adults is still lacking",
+    "The review was qualitative because the limited number of retrieved studies did not allow meta-analytical comparisons",
+    "Authors reported promising evidence for executive-function effects but called for more rigorous studies to overcome methodological weaknesses"
+   ],
+   "limitations": [
+    "Qualitative synthesis only; no pooled effect estimates",
+    "Too few retrieved studies for meta-analysis",
+    "Authors report methodological weaknesses across included studies"
+   ],
+   "flags": [
+    "narrative_only",
+    "methodology_caution",
+    "small_trials"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism section: a healthy-adult EEG-neurofeedback review could not meta-analyse its few executive-function studies and found the evidence promising but methodologically weak, so the app makes no neurofeedback enhancement claim."
   }
  ]
 }
