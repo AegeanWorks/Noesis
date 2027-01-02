@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798881759.38519,
-    "completed_head": "1f55d1a0d5460f0c83dfb0dfb06715ec8aaf8873",
-    "completed_tree": "d07869d1f96cbb8b363d1d8547d0a8bc9210c314",
+    "completed_at": 1798883771.11418,
+    "completed_head": "34aacd63c53fde81bb62f970c881d0d37cca6616",
+    "completed_tree": "dbd01725859602f2ffc95950a563edd75a74e4ab",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798888926.82734,
+    "lease_until": 1798890942.91022,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-md-neurofeedback-quality",
-    "updated_at": 1798881726.82734,
+    "task_id": "noesis-digital-game-training-children-ndd",
+    "updated_at": 1798883742.91022,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 233/510 records, 489 tests, gates 7/7, neurofeedback ADHD follow-up citation verified in Edge, ADR-171",
-      "files_affected": [],
-      "head": "d3a97362fbf44b0cc459f49a2bda19226d481f11",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-neurofeedback-adhd-followup",
-      "timestamp": 1798872762.97572,
-      "timestamp_str": "2027-01-02 09:52:42",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-neurofeedback-adhd-followup' completed successfully.",
-      "head": "88b4a34aadef408badddfd3d43364f4e79f357a6",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-neurofeedback-adhd-followup",
-      "timestamp": 1798872827.08519,
-      "timestamp_str": "2027-01-02 09:53:47"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Yan 2019 neurofeedback versus methylphenidate head-to-head meta-analysis as context and cite it on the no-ADHD-treatment boundary",
-      "files_affected": [],
-      "head": "5e707d1055374e072caffeccba15cdfb5b1c4ddb",
-      "impact_assessment": {
-        "benefits": "Adds head-to-head comparative context to the ADHD boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-ADHD-treatment boundary needed head-to-head evidence comparing neurofeedback with methylphenidate; Yan 2019 pooled 18 RCTs and found methylphenidate more efficacious on core ADHD symptoms, inattention and inhibition, with lower dropout for neurofeedback."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "44196498a83e4ed16bd1b56765a18fc578718e65edc9973e260e54390ad6651f",
-      "status": "in_progress",
-      "task_id": "noesis-neurofeedback-mph-headtohead",
-      "timestamp": 1798873127.82945,
-      "timestamp_str": "2027-01-02 09:58:47",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-md-neurofeedback-quality",
       "timestamp": 1798881759.38519,
       "timestamp_str": "2027-01-02 12:22:39"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Ren 2023 digital game-based training in children with neurodevelopmental disorders meta-analysis as context and cite it on the no-child-outcome row",
+      "files_affected": [],
+      "head": "41a6a6c441001ed87f6b5b1279479ece9a0a7af8",
+      "impact_assessment": {
+        "benefits": "Adds a neurodevelopmental-disorder child game-training source to the no-child-outcome boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-child-outcome boundary needed a verified meta-analytic source on game-based cognitive training in children with neurodevelopmental disorders: Ren 2023 pooled 29 studies (1,535 children), found significant gains in core cognitive abilities that could be delivered remotely and were maintained short-term, while retention still needs study."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "de37ff5444f6797011898f3e439ebf5aff5150c802b037d6214ff0004871ecd9",
+      "status": "in_progress",
+      "task_id": "noesis-digital-game-training-children-ndd",
+      "timestamp": 1798882915.20667,
+      "timestamp_str": "2027-01-02 12:41:55",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 240/530 records, 489 tests, gates 7/7, digital game-based child training citation verified in Edge, ADR-178",
+      "files_affected": [],
+      "head": "41a6a6c441001ed87f6b5b1279479ece9a0a7af8",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-digital-game-training-children-ndd",
+      "timestamp": 1798883742.91022,
+      "timestamp_str": "2027-01-02 12:55:42",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-digital-game-training-children-ndd' completed successfully.",
+      "head": "34aacd63c53fde81bb62f970c881d0d37cca6616",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-digital-game-training-children-ndd",
+      "timestamp": 1798883771.11418,
+      "timestamp_str": "2027-01-02 12:56:11"
     }
   ],
   "version": 1
