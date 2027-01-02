@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798878346.53671,
-    "completed_head": "b9c586366150a758a26a14004b7be2104ae9990c",
-    "completed_tree": "f774ff39abbd6b7291952fbe17374130b9aaeef6",
+    "completed_at": 1798880087.56656,
+    "completed_head": "f7af293ed5ec5d58f99a878a89c4d0a3bf8fbb41",
+    "completed_tree": "6578495e00cdebe46fd59d506e267b9316c61e32",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798885529.42626,
+    "lease_until": 1798887167.91098,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-depression-biofeedback-meta",
-    "updated_at": 1798878329.42626,
+    "task_id": "noesis-nf-elderly-memory-boundary",
+    "updated_at": 1798879967.91098,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,67 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 231/504 records, 489 tests, gates 7/7, digital-sham citation verified in Edge, ADR-169",
-      "files_affected": [],
-      "head": "d9f94f057973a176b19d055893bd23a0e6901135",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-digital-sham-boundary",
-      "timestamp": 1798868310.33212,
-      "timestamp_str": "2027-01-02 08:38:30",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-digital-sham-boundary' completed successfully.",
-      "head": "d9f94f057973a176b19d055893bd23a0e6901135",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-digital-sham-boundary",
-      "timestamp": 1798868317.19221,
-      "timestamp_str": "2027-01-02 08:38:37"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Pine 2020 casual videogame mood systematic review as context and cite it on the no-mood-treatment boundary",
-      "files_affected": [],
-      "head": "6573b3ec72b166cdda36e9a24e857b07b52325ac",
-      "impact_assessment": {
-        "benefits": "Adds a casual-game mood source to the no-mood-treatment boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The no-mood-treatment boundary needed a verified source on whether casual short-burst videogames help anxiety, depression, stress or low mood; Pine 2020 found 13 studies across 9 casual games reporting only promising, unpooled effects."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "879ccc40b4cf34ca8df314771e130c23123fa9672d6aef51e298752d1a9b6e58",
-      "status": "in_progress",
-      "task_id": "noesis-casual-games-mood-boundary",
-      "timestamp": 1798869573.52742,
-      "timestamp_str": "2027-01-02 08:59:33",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -421,6 +360,67 @@
       "task_id": "noesis-depression-biofeedback-meta",
       "timestamp": 1798878346.53671,
       "timestamp_str": "2027-01-02 11:25:46"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Lin 2024 EEG-neurofeedback elderly memory meta-analysis as context and cite it on the no-dementia-prevention row",
+      "files_affected": [],
+      "head": "5d7ba16a47fdc0370a3c5649387407ea4d51f006",
+      "impact_assessment": {
+        "benefits": "Adds an elderly neurofeedback memory source to the no-dementia-prevention boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch/PMC, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-dementia-prevention boundary needed a verified meta-analytic source on neurofeedback memory gains in older adults: Lin 2024 pooled 14 small trials (n=284) reporting moderate working-memory (g=0.665) and episodic-memory (g=0.595) gains after >300 min training, but only 1 of 14 was a double-blind RCT and long-term durability was unknown."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "20e84cdf1156e945a6a32dbaba1597a3f7c9374d46fc795405786342ea3fe4e8",
+      "status": "in_progress",
+      "task_id": "noesis-nf-elderly-memory-boundary",
+      "timestamp": 1798878915.64631,
+      "timestamp_str": "2027-01-02 11:35:15",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 238/526 records, 489 tests, gates 7/7, elderly neurofeedback memory citation verified in Edge, ADR-176",
+      "files_affected": [],
+      "head": "5d7ba16a47fdc0370a3c5649387407ea4d51f006",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-nf-elderly-memory-boundary",
+      "timestamp": 1798879967.91098,
+      "timestamp_str": "2027-01-02 11:52:47",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-nf-elderly-memory-boundary' completed successfully.",
+      "head": "f7af293ed5ec5d58f99a878a89c4d0a3bf8fbb41",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-nf-elderly-memory-boundary",
+      "timestamp": 1798880087.56656,
+      "timestamp_str": "2027-01-02 11:54:47"
     }
   ],
   "version": 1
