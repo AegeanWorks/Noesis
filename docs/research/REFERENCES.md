@@ -530,3 +530,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Depression biofeedback meta-analysis evidence (2027-01-02 targeted update)
 
 - Efficacy of bio- and neurofeedback for depression: a meta-analysis *Psychological Medicine*. 2022. PMID: [34776024](https://pubmed.ncbi.nlm.nih.gov/34776024/). DOI: [10.1017/S0033291721004396](https://doi.org/10.1017/S0033291721004396).
+
+## EEG-neurofeedback elderly memory evidence (2027-01-02 targeted update)
+
+- Effectiveness of Electroencephalography Neurofeedback for Improving Working Memory and Episodic Memory in the Elderly: A Meta-Analysis *Medicina (Kaunas)*. 2024. PMID: [38541096](https://pubmed.ncbi.nlm.nih.gov/38541096/). DOI: [10.3390/medicina60030369](https://doi.org/10.3390/medicina60030369).

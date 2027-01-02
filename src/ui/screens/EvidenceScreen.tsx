@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 237 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 238 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -566,6 +566,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/39842256/"
               label="No general claim from domain-specific leisure-game gains"
               pmid="39842256"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/38541096/"
+              label="No dementia claim: elderly neurofeedback memory trials were short-term and mostly unblinded"
+              pmid="38541096"
             />
           </li>
           <li>

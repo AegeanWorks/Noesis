@@ -4,7 +4,7 @@
 
 ## ADR Index (generated)
 
-175 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
+176 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
 
 Entries are listed under every subject their title names, so a number can appear more than once.
 
@@ -13,7 +13,7 @@ Entries are listed under every subject their title names, so a number can appear
 - **knowledge** (2): 23, 110
 - **ledger** (6): 45, 52, 57, 93, 94, 118
 - **other** (108): 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 27, 29, 30, 33, 34, 35, 38, 39, 41, 42, 43, 44, 53, 58, 59, 62, 63, 64, 66, 67, 68, 70, 72, 73, 74, 75, 77, 79, 80, 81, 82, 84, 85, 86, 88, 89, 91, 92, 95, 96, 97, 98, 99, 101, 104, 105, 112, 113, 114, 115, 117, 121, 122, 123, 125, 130, 131, 132, 133, 134, 135, 136, 142, 143, 144, 145, 147, 148, 149, 151, 152, 153, 154, 155, 156, 157, 159, 160, 163, 164, 165, 166, 167, 168, 170, 171, 172, 173, 174, 175
-- **projects** (6): 50, 60, 106, 111, 116, 129
+- **projects** (7): 50, 60, 106, 111, 116, 129, 176
 - **reforge** (11): 78, 107, 111, 116, 127, 128, 137, 139, 140, 141, 146
 - **state** (11): 2, 9, 17, 26, 28, 32, 37, 65, 102, 126, 138
 - **ui** (16): 1, 31, 36, 49, 61, 76, 83, 87, 90, 108, 118, 119, 120, 124, 146, 158
@@ -1256,6 +1256,13 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Context**: The no-mood-treatment boundary needed a verified meta-analytic source on bio- and neurofeedback for depression; self-reported depression fell (MDD between-group g=1.050; other conditions g=0.303), but efficacy was significant only when accounting for RCT versus non-RCT design and research quality still has large room for improvement.
 - **Decision**: Add Fernández-Alvarez et al. 2022 as a context record and a citation on the no-mood-treatment boundary with R181; bump the review version to v2.88.
 - **Consequences**: The review moves to 237 records and 522 outcomes (revision v2.88), D7 residuals fall to 898, and the no-mood-treatment boundary gains clinical biofeedback depression context.
+
+### ADR-176: EEG-Neurofeedback Elderly Memory Evidence
+- **Date**: 2027-01-02
+- **Status**: Accepted
+- **Context**: The no-dementia-prevention boundary needed a verified meta-analytic source on neurofeedback memory gains in older adults; 14 small trials reported moderate working- and episodic-memory gains, but only 1 trial was double-blind and durability was unknown.
+- **Decision**: Add Lin et al. 2024 as a context record and a citation on the no-dementia-prevention row with R182; bump the review version to v2.89.
+- **Consequences**: The review moves to 238 records and 526 outcomes (revision v2.89), D7 residuals fall to 897, and the no-dementia-prevention row gains elderly neurofeedback memory context.
 
 
 

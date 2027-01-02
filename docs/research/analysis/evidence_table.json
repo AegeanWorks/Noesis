@@ -14125,6 +14125,93 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-mood-treatment boundary: a depression meta-analysis of bio- and neurofeedback reported self-reported symptom reductions (between-group g=1.050 in MDD) but said research quality has large room for improvement and efficacy was significant only when accounting for RCT versus non-RCT design, so the app makes no mood-disorder treatment claim."
+  },
+  {
+   "pmid": "38541096",
+   "doi": "10.3390/medicina60030369",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Medicina (Kaunas)",
+   "title": "Effectiveness of Electroencephalography Neurofeedback for Improving Working Memory and Episodic Memory in the Elderly: A Meta-Analysis",
+   "modality": "neurofeedback",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "mci"
+   ],
+   "k": 14,
+   "n": 284,
+   "comparators": [
+    "passive",
+    "sham"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.665,
+     "ci_low": 0.473,
+     "ci_high": 0.858,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "11 datasets across 14 trials (n=284; healthy elderly and MCI): NFB associated with improved working memory, I²=0; healthy subgroup g=0.495, MCI g=0.812"
+    },
+    {
+     "domain": "episodic_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.595,
+     "ci_low": 0.333,
+     "ci_high": 0.856,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "12 datasets: episodic memory improved with moderate heterogeneity (I²=54.7%); healthy subgroup g=0.729, MCI g=0.503"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "Hedges g",
+     "value": 0.743,
+     "ci_low": 0.51,
+     "ci_high": 0.976,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Dose subgroup >300 min cumulative training (k=6) improved working memory (episodic memory g=0.516); <300 min was not significant (g=0.388, 95% CI -0.077 to 0.853)"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "na",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Only 1 of 14 trials was a double-blind RCT (JADAD 4); most were open-label or single-blind, 3 were open-label pre-post, and long-term sustainability was unknown; authors called dementia-prevention potential preliminary"
+    }
+   ],
+   "findings": [
+    "14 clinical trials (n=284; 186 neurofeedback, 98 control) in healthy elderly and MCI; ages 64.6 to 79.2 years",
+    "NFB was associated with improved working memory (k=11, Hedges g=0.665, 95% CI 0.473-0.858) and episodic memory (k=12, g=0.595, 95% CI 0.333-0.856)",
+    "Training time over 300 minutes was associated with gains; under 300 minutes was not significant",
+    "Only 1 of 14 trials was a double-blind RCT; most were open-label or single-blind and small, and outcomes were short-term only"
+   ],
+   "limitations": [
+    "Only 1 of 14 included trials was a double-blind RCT; most were open-label or single-blind with small samples",
+    "Three trials were open-label pre-post and one non-randomized controlled",
+    "Outcomes reflect memory immediately post-intervention; long-term sustainability unknown",
+    "Authors call the dementia-prevention and rehabilitation potential preliminary"
+   ],
+   "flags": [
+    "clinical_specific",
+    "methodology_caution",
+    "small_trials",
+    "near_transfer_only",
+    "unblinded_outcome_risk"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-dementia-prevention claim: a meta-analysis of 14 small elderly memory trials found short-term neurofeedback gains after >300 min training, but only 1 trial was double-blind and durability was unknown, so the app makes no dementia-prevention claim and offers no neurofeedback."
   }
  ]
 }
