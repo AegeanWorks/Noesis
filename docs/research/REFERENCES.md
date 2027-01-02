@@ -574,3 +574,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Computerized cognitive training executive-function ADHD evidence (2027-01-02 targeted update)
 
 - Effect of Cognitive Training Programs Based on Computer Systems on Executive Functions in Children With ADHD: A Systematic Review *Journal of Attention Disorders*. 2023. PMID: [37477014](https://pubmed.ncbi.nlm.nih.gov/37477014/). DOI: [10.1177/10870547231187164](https://doi.org/10.1177/10870547231187164).
+
+## Transcranial direct current stimulation plus cognitive training older-adult working memory evidence (2027-01-02 targeted update)
+
+- A meta-analysis of the effects of transcranial direct current stimulation combined with cognitive training on working memory in healthy older adults *Frontiers in Aging Neuroscience*. 2024. PMID: [39376507](https://pubmed.ncbi.nlm.nih.gov/39376507/). DOI: [10.3389/fnagi.2024.1454755](https://doi.org/10.3389/fnagi.2024.1454755).

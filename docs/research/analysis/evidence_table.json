@@ -14894,6 +14894,66 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-ADHD-treatment boundary: a systematic review of 20 computerized cognitive-training studies in children with ADHD found mixed, heterogeneous near-domain effects on working memory, attention and inhibition with important risk of bias and inconsistent evidence on general EF benefits, so the app makes no ADHD treatment claim."
+  },
+  {
+   "pmid": "39376507",
+   "doi": "10.3389/fnagi.2024.1454755",
+   "doi_status": "verified",
+   "year": 2024,
+   "journal": "Frontiers in Aging Neuroscience",
+   "title": "A meta-analysis of the effects of transcranial direct current stimulation combined with cognitive training on working memory in healthy older adults",
+   "modality": "multimodal",
+   "design": "sr_ma",
+   "populations": [
+    "older_adults",
+    "healthy_adults"
+   ],
+   "k": 6,
+   "n": 323,
+   "comparators": [
+    "sham"
+   ],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.35,
+     "ci_low": 0.11,
+     "ci_high": 0.59,
+     "favors": "intervention",
+     "certainty": "low",
+     "note": "6 RCTs (n=323) in healthy older adults: tDCS combined with cognitive training improved working memory versus sham stimulation (SMD 0.35, 95% CI 0.11-0.59, I²=0%, p=0.004)"
+    },
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "SMD",
+     "value": 0.72,
+     "ci_low": 0.22,
+     "ci_high": 1.21,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Subgroup analysis: long-term intervention (>=10 sessions) with tDCS plus cognitive training improved working memory versus control (SMD 0.72, 95% CI 0.22-1.21, I²=0%); 2 mA stimulus intensity SMD 0.39 (0.08-0.70)"
+    }
+   ],
+   "findings": [
+    "6 RCTs (n=323) in healthy older adults compared tDCS combined with cognitive training against sham stimulation plus cognitive training",
+    "tDCS plus cognitive training significantly improved working memory (SMD 0.35, 95% CI 0.11-0.59, I²=0%, p=0.004)",
+    "Subgroup analyses favored 2 mA stimulus intensity (SMD 0.39, 0.08-0.70) and long-term intervention with >=10 sessions (SMD 0.72, 0.22-1.21)"
+   ],
+   "limitations": [
+    "Only 6 RCTs (n=323) and healthy older adults only",
+    "Requires transcranial direct current stimulation hardware, not present in a screen-only app",
+    "Working-memory outcomes only; abstract reports no far-transfer or daily-life measures"
+   ],
+   "flags": [
+    "brain_stimulation",
+    "near_transfer_only",
+    "small_evidence_base"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the mechanism boundary: in 6 small RCTs of healthy older adults, tDCS added to cognitive training improved working memory (SMD 0.35; 0.72 with >=10 sessions), but it requires a stimulator device and measured only trained working memory, so the screen-only app offers no electrical stimulation and makes no enhancement claim."
   }
  ]
 }
