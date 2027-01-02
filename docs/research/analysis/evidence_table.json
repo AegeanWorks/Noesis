@@ -14822,6 +14822,78 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-motor-component boundary: exergame intervention outperformed traditional physical training for postural control and dynamic balance and reduced falls at 90-119 min/week over 8+ weeks in healthy older adults, reinforcing that movement-based play, not a static screen, drives balance and fall-prevention gains."
+  },
+  {
+   "pmid": "37477014",
+   "doi": "10.1177/10870547231187164",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Journal of Attention Disorders",
+   "title": "Effect of Cognitive Training Programs Based on Computer Systems on Executive Functions in Children With ADHD: A Systematic Review",
+   "modality": "cct",
+   "design": "sr",
+   "populations": [
+    "clinical:adhd",
+    "children"
+   ],
+   "k": 20,
+   "n": null,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "working_memory",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "20 eligible articles on computerized cognitive training in children with ADHD; working memory and inhibitory control were the most studied executive functions, and 7 studies reported significant effects on working memory and attention while others did not"
+    },
+    {
+     "domain": "inhibition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "mixed",
+     "certainty": "very_low",
+     "note": "5 studies reported improvements in inhibitory control and 4 in planning, while others reported no significant effects; results were widely heterogeneous across training programs and measurement instruments"
+    },
+    {
+     "domain": "executive_function",
+     "transfer": "na",
+     "measure": "risk_of_bias",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "neither",
+     "certainty": "very_low",
+     "note": "Methodological quality assessment found important risk of bias among the reviewed studies; authors concluded evidence has not been consistent about the general benefits of computerized training on executive functions in children with ADHD"
+    }
+   ],
+   "findings": [
+    "20 articles met eligibility criteria in a PRISMA systematic review of computerized cognitive training programs for executive functions in children with ADHD",
+    "Working memory and inhibitory control were the most studied executive functions; 7 studies reported effects on working memory and attention, 5 on inhibitory control and 4 on planning, while other studies reported no significant effects",
+    "Results were widely heterogeneous across the variety of training programs and measurement instruments",
+    "Quality assessment found important risk of bias; authors concluded evidence has not been consistent about general benefits of computerized training on executive functions in children with ADHD"
+   ],
+   "limitations": [
+    "Clinical ADHD samples only; systematic review without pooled effect estimates",
+    "Widely heterogeneous training programs and outcome instruments",
+    "Important risk of bias across included studies",
+    "Results mixed: some trainings showed effects on working memory, attention and inhibitory control, others did not"
+   ],
+   "flags": [
+    "clinical_specific",
+    "methodology_caution",
+    "mixed_evidence",
+    "near_transfer_only"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-ADHD-treatment boundary: a systematic review of 20 computerized cognitive-training studies in children with ADHD found mixed, heterogeneous near-domain effects on working memory, attention and inhibition with important risk of bias and inconsistent evidence on general EF benefits, so the app makes no ADHD treatment claim."
   }
  ]
 }

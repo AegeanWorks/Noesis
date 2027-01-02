@@ -4,7 +4,7 @@
 
 ## ADR Index (generated)
 
-185 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
+186 decisions by subject; search the register for a number. Regenerate with `aikit update-kb`.
 
 Entries are listed under every subject their title names, so a number can appear more than once.
 
@@ -12,7 +12,7 @@ Entries are listed under every subject their title names, so a number can appear
 - **git** (11): 69, 100, 103, 108, 109, 118, 169, 178, 179, 182, 184
 - **knowledge** (2): 23, 110
 - **ledger** (6): 45, 52, 57, 93, 94, 118
-- **other** (112): 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 27, 29, 30, 33, 34, 35, 38, 39, 41, 42, 43, 44, 53, 58, 59, 62, 63, 64, 66, 67, 68, 70, 72, 73, 74, 75, 77, 79, 80, 81, 82, 84, 85, 86, 88, 89, 91, 92, 95, 96, 97, 98, 99, 101, 104, 105, 112, 113, 114, 115, 117, 121, 122, 123, 125, 130, 131, 132, 133, 134, 135, 136, 142, 143, 144, 145, 147, 148, 149, 151, 152, 153, 154, 155, 156, 157, 159, 160, 163, 164, 165, 166, 167, 168, 170, 171, 172, 173, 174, 175, 177, 180, 183, 185
+- **other** (113): 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 18, 19, 20, 21, 22, 25, 27, 29, 30, 33, 34, 35, 38, 39, 41, 42, 43, 44, 53, 58, 59, 62, 63, 64, 66, 67, 68, 70, 72, 73, 74, 75, 77, 79, 80, 81, 82, 84, 85, 86, 88, 89, 91, 92, 95, 96, 97, 98, 99, 101, 104, 105, 112, 113, 114, 115, 117, 121, 122, 123, 125, 130, 131, 132, 133, 134, 135, 136, 142, 143, 144, 145, 147, 148, 149, 151, 152, 153, 154, 155, 156, 157, 159, 160, 163, 164, 165, 166, 167, 168, 170, 171, 172, 173, 174, 175, 177, 180, 183, 185, 186
 - **projects** (8): 50, 60, 106, 111, 116, 129, 176, 181
 - **reforge** (11): 78, 107, 111, 116, 127, 128, 137, 139, 140, 141, 146
 - **state** (11): 2, 9, 17, 26, 28, 32, 37, 65, 102, 126, 138
@@ -1326,6 +1326,13 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Context**: The no-motor-component boundary needed a quantitative exergame-versus-physical-training meta-analysis; 20 studies (n=845 healthy older adults) found exergame intervention produced greater postural control and dynamic balance gains than traditional physical training and reduced falls at 90-119 min/week over 8+ weeks.
 - **Decision**: Add Chen et al. 2021 as a context record and a citation on the no-motor-component row with R191; bump the review version to v2.98.
 - **Consequences**: The review moves to 247 records and 550 outcomes (revision v2.98), D7 residuals fall to 888, and the no-motor-component row gains exergame-versus-physical-training balance and fall-prevention context.
+
+### ADR-186: Computerized Cognitive Training Executive-Function ADHD Evidence
+- **Date**: 2027-01-02
+- **Status**: Accepted
+- **Context**: The no-ADHD-treatment boundary needed a child computerized-training evidence source beyond neurofeedback; a systematic review of 20 articles found mixed, heterogeneous near-domain effects on working memory, attention, inhibition and planning with important risk of bias.
+- **Decision**: Add Robledo-Castro et al. 2023 as a context record and a citation on the no-ADHD-treatment row with R192; bump the review version to v2.99.
+- **Consequences**: The review moves to 248 records and 553 outcomes (revision v2.99), D7 residuals fall to 887, and the no-ADHD-treatment row gains computerized executive-function training context.
 
 
 

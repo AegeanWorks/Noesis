@@ -570,3 +570,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Exergame balance and fall-prevention evidence (2027-01-02 targeted update)
 
 - Comparison between the effects of exergame intervention and traditional physical training on improving balance and fall prevention in healthy older adults: a systematic review and meta-analysis *Journal of NeuroEngineering and Rehabilitation*. 2021. PMID: [34819097](https://pubmed.ncbi.nlm.nih.gov/34819097/). DOI: [10.1186/s12984-021-00917-0](https://doi.org/10.1186/s12984-021-00917-0).
+
+## Computerized cognitive training executive-function ADHD evidence (2027-01-02 targeted update)
+
+- Effect of Cognitive Training Programs Based on Computer Systems on Executive Functions in Children With ADHD: A Systematic Review *Journal of Attention Disorders*. 2023. PMID: [37477014](https://pubmed.ncbi.nlm.nih.gov/37477014/). DOI: [10.1177/10870547231187164](https://doi.org/10.1177/10870547231187164).

@@ -120,15 +120,15 @@ These records are retained in `analysis/screening_reviews.csv`; they were not fu
 
 | Dimension | Count |
 |---|---:|
-| Records | 247 |
-| Outcomes | 550 |
+| Records | 248 |
+| Outcomes | 553 |
 | Primary outcomes | 258 |
 | Systematic reviews/meta-analyses | 144 |
 | Network meta-analyses | 20 |
-| Other systematic reviews | 61 |
+| Other systematic reviews | 62 |
 | RCTs | 19 |
 | Umbrella reviews | 3 |
-| DOI verified | 236 |
+| DOI verified | 237 |
 | DOI is a preprint | 4 |
 | DOI unverified (PMID only) | 7 |
 | Publication years | 2002-2026 |
@@ -137,7 +137,7 @@ By modality:
 
 | Modality | Records |
 |---|---:|
-| cct | 111 |
+| cct | 112 |
 | multimodal | 21 |
 | neurofeedback | 31 |
 | ave | 7 |
@@ -153,10 +153,10 @@ Final table status:
 
 | Status | Records |
 |---|---:|
-| DOI verified | 236 |
+| DOI verified | 237 |
 | DOI matches a preprint version | 4 |
 | DOI unverified (cited by PMID only) | 7 |
-| **Total** | **247** |
+| **Total** | **248** |
 
 The verification files are `records/metadata_verification*.json`. A verified DOI is not evidence of inclusion; it only confirms the record's identity.
 
@@ -412,6 +412,8 @@ A 2027-01-02 older-adult-digital-mental-health update added Ibrahim et al. 2026 
 
 A 2027-01-02 exergame-balance-fall-prevention update added Chen et al. 2021 (PMID 34819097, *Journal of NeuroEngineering and Rehabilitation*; DOI 10.1186/s12984-021-00917-0), verified via E-utilities `efetch`. Across 20 studies with 845 healthy older adults, exergame intervention induced greater improvement than traditional physical training in postural control (sway path length SMD -0.66, 95% CI -0.91 to -0.41, I²=0%; sway speed SMD -0.49) and dynamic balance (SMD -0.19), and exergame intervention at 90-119 min/week for more than 8 weeks significantly reduced falls; combining exergame with physical training also improved postural control. The Evidence screen's no-motor-component row now cites it (ADR-185). D7 residuals fall to 888; the review is now 247 records and 550 outcomes, revision v2.98.
 
+A 2027-01-02 computerized-training-ADHD-EF update added Robledo-Castro et al. 2023 (PMID 37477014, *Journal of Attention Disorders*; DOI 10.1177/10870547231187164), verified via E-utilities `efetch`. The PRISMA systematic review included 20 articles on computerized cognitive training programs for executive functions in children with ADHD; working memory and inhibitory control were the most studied functions, 7 studies reported significant effects on working memory and attention, 5 reported improvements in inhibitory control and 4 in planning while other studies reported no significant effects. Results were widely heterogeneous across training programs and measurement instruments, quality assessment showed important risk of bias, and the authors concluded the evidence has not been consistent about general benefits of computerized training on executive functions in children with ADHD. The Evidence screen's no-ADHD-treatment row now cites it (ADR-186). D7 residuals fall to 887; the review is now 248 records and 553 outcomes, revision v2.99.
+
 One engagement-prompts record joined the table the same day (PMID 26747176, 14 trials, RR 1.27 with caution): technology prompts beat no strategy, best for new content sent early. No push channel is built: the evidence is borderline-heterogeneous and unsolicited push would trade against the autonomy the design protects; the in-app notices (milestones, far-check due, goal nudges) already implement the supported mechanism. See BEHAVIORAL 6.24.
 
 One interleaving record joined the table the same day (PMID 31556629, 59 studies, g=0.42, blocking wins for word lists at g=-0.39): identifier confirmed via esummary, DOI matched. It grounds the default mixed lineup and the blocked far-check study phase (R52).
@@ -437,7 +439,7 @@ One adherence record joined the table the same day (PMID 35612886, 99 studies, e
 | D4 | Independent GRADE not performed | Certainty would require full-text appraisal of every review | Certainty is recorded **as reported by the source** and is provisional |
 | D5 | PsycINFO, Embase, CINAHL and ERIC not searched directly | No institutional access in this environment | OpenAlex and PubMed citation coverage mitigate but do not close the gap |
 | D6 | English-language restriction | Feasibility | Language bias cannot be excluded |
-| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 85 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory, 1 mdd-neurofeedback-quality, 1 digital-game-child-training, 1 exergame-aging-health, 1 theta-beta-adhd, 1 tdcs-wmt-transfer, 1 youth-digital-mental-health, 1 neurofeedback-adhd-executive-function, 1 older-adult-digital-mental-health, 1 exergame-balance-fall-prevention) | Prioritisation by modality × population × outcome cell | 888 eligible reviews remain logged but not synthesised; partially closed |
+| D7 | 973 rule-eligible and 446 rule-excluded reviews not extracted; 86 eligible reviews extracted 2026-11-22/24 (8 WM, 1 adherence, 2 everyday-function, 1 ADHD, 1 game-design, 1 multimodal, 1 serious-games, 4 transfer/behaviour-change, 2 active-control/context, 2 clinical-claim, 1 prospective-memory, 2 neuroimaging-mechanism, 1 episodic-memory, 1 child-age-boundary, 1 game-design-context, 1 mood-boundary, 1 EF-taxonomy, 1 prognostic-boundary, 1 dementia-boundary, 1 prospective-ecology, 1 everyday-boundary, 1 EF-subdomain, 1 leisure-game, 1 commercial-game, 1 ADHD-boundary, 1 neural-mechanism, 1 child-WM, 1 everyday-generalization, 1 real-world, 1 clinical-value, 1 visual-safety, 1 diagnostic-boundary, 1 single-component, 1 motor-boundary, 1 exergaming-cognition, 1 SCD-intervention, 1 dementia-clinical-significance, 1 commercial-validation, 1 neurofeedback-methodology, 1 everyday-function-measurement, 1 neurofeedback-therapy, 1 serious-game-assessment, 1 child-training, 1 combined-training, 1 blinded-neurofeedback, 1 prognostic-factor, 1 binaural-beat-cognition, 1 diagnostic-test-accuracy, 1 gamification-engagement, 1 strategy-training, 1 mood-treatment-boundary, 1 ADL-durability, 1 neurofeedback-specificity, 1 brain-endurance, 1 digital-sham, 1 casual-game-mood, 1 neurofeedback-adhd-followup, 1 neurofeedback-vs-methylphenidate, 1 biofeedback-anxiety, 1 neurofeedback-healthy-ef, 1 depression-biofeedback, 1 neurofeedback-elderly-memory, 1 mdd-neurofeedback-quality, 1 digital-game-child-training, 1 exergame-aging-health, 1 theta-beta-adhd, 1 tdcs-wmt-transfer, 1 youth-digital-mental-health, 1 neurofeedback-adhd-executive-function, 1 older-adult-digital-mental-health, 1 exergame-balance-fall-prevention, 1 computerized-training-adhd-ef) | Prioritisation by modality × population × outcome cell | 887 eligible reviews remain logged but not synthesised; partially closed |
 | D8 | PubMed DOI fields unreliable | XML metadata inconsistency | Crossref verification used; 7 records are PMID-only and 4 carry preprint DOIs |
 | D9 | Preprint identifiers retained for four records | Crossref matched a preprint version | Flagged `preprint`; conclusions do not rely solely on them |
 | D10 | Initial 997-review corpus query omitted working-memory training, cognitive stimulation/rehabilitation, serious-game and VR-cognitive terms | Gap detected during screening | Query expanded to 1,495 reviews; final denominator and screening counts use the expanded corpus |
