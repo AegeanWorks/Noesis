@@ -1,17 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798877195.09116,
-    "completed_head": "b5f39c9033d862a982248123eb499ed123dd586e",
-    "completed_tree": "b4dae9aaf79ecdba330a17440c6a343eb209aeb7",
+    "completed_at": 1798878346.53671,
+    "completed_head": "b9c586366150a758a26a14004b7be2104ae9990c",
+    "completed_tree": "f774ff39abbd6b7291952fbe17374130b9aaeef6",
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798884378.05864,
+    "lease_until": 1798885529.42626,
     "owner": "kilo:t3",
     "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-neurofeedback-healthy-ef",
-    "updated_at": 1798877178.05864,
+    "task_id": "noesis-depression-biofeedback-meta",
+    "updated_at": 1798878329.42626,
     "workspaces": [
       {
         "name": "noesis",
@@ -20,68 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "kilo:t3",
-      "checklists": "passed",
-      "continued_from": "opencode:hy4-flash-free",
-      "description": "[2/2] Phase 4: 230/502 records, 489 tests, gates 7/7, brain-endurance citation verified in Edge, ADR-168",
-      "files_affected": [],
-      "head": "a9d3317d9562481030f672892f4739c1ad0d4735",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-brain-endurance-boundary",
-      "timestamp": 1798846306.67567,
-      "timestamp_str": "2027-01-02 02:31:46",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "kilo:t3",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          ""
-        ]
-      },
-      "description": "Task 'noesis-brain-endurance-boundary' completed successfully.",
-      "head": "f138b4c0d2d5830ce662d738a9f6ad0aa161cf9d",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-brain-endurance-boundary",
-      "timestamp": 1798846520.37006,
-      "timestamp_str": "2027-01-02 02:35:20"
-    },
-    {
-      "agent": "kilo:t3",
-      "description": "[1/2] Plan: add Bos 2023 digital sham systematic review as context and cite it on the active-control boundary",
-      "files_affected": [],
-      "head": "d47348a2279eebfdb7f5feeb85a1f664137bd55d",
-      "impact_assessment": {
-        "benefits": "Adds a digital-sham methodology source to the active-control boundary and reduces D7 residuals.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "The active-control boundary needed a verified source on how often digital-therapeutic studies use sham controls and whether those shams are validated; Bos 2023 found only 21.7% of comparative DTx studies in neuroscience used a sham, shams were rarely validated and varied widely."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "6e1c0a436a8cc7c915f57bc911e2237965e6534bed51d84181019b6f6d5d5b5e",
-      "status": "in_progress",
-      "task_id": "noesis-digital-sham-boundary",
-      "timestamp": 1798867488.60088,
-      "timestamp_str": "2027-01-02 08:24:48",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "kilo:t3",
       "checklists": "passed",
@@ -422,6 +360,67 @@
       "task_id": "noesis-neurofeedback-healthy-ef",
       "timestamp": 1798877195.09116,
       "timestamp_str": "2027-01-02 11:06:35"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Fernandez-Alvarez 2022 bio- and neurofeedback for depression meta-analysis as context and cite it on the no-mood-treatment boundary",
+      "files_affected": [],
+      "head": "7fcb17c85d7a61720800b013e877ae70c25e81d0",
+      "impact_assessment": {
+        "benefits": "Adds clinical mood bio-/neurofeedback meta-analytic context to the no-mood-treatment boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The no-mood-treatment boundary needed a verified meta-analytic source on biofeedback and neurofeedback for depression; Fernandez-Alvarez 2022 found self-reported depression reductions (MDD between-group g=1.050; other conditions g=0.303) but concluded research quality still has large room for improvement."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "11e39831762356c604e161fce7176608baade6da89d4b93ca5e26dee81965a2f",
+      "status": "in_progress",
+      "task_id": "noesis-depression-biofeedback-meta",
+      "timestamp": 1798877779.63906,
+      "timestamp_str": "2027-01-02 11:16:19",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 237/522 records, 489 tests, gates 7/7, depression biofeedback citation verified in Edge, ADR-175",
+      "files_affected": [],
+      "head": "7fcb17c85d7a61720800b013e877ae70c25e81d0",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-depression-biofeedback-meta",
+      "timestamp": 1798878329.42626,
+      "timestamp_str": "2027-01-02 11:25:29",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-depression-biofeedback-meta' completed successfully.",
+      "head": "b9c586366150a758a26a14004b7be2104ae9990c",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-depression-biofeedback-meta",
+      "timestamp": 1798878346.53671,
+      "timestamp_str": "2027-01-02 11:25:46"
     }
   ],
   "version": 1
