@@ -14274,6 +14274,67 @@
    ],
    "synthesis_role": "context",
    "product_use": "Context for the no-mood-treatment boundary: an MDD neurofeedback systematic review found most studies reported greater symptom improvement than controls, but most did not meet the most stringent quality and reporting practices, so the app makes no mood-disorder treatment claim."
+  },
+  {
+   "pmid": "36603312",
+   "doi": "10.1016/j.ridd.2022.104418",
+   "doi_status": "verified",
+   "year": 2023,
+   "journal": "Research in Developmental Disabilities",
+   "title": "Effectiveness of digital game-based trainings in children with neurodevelopmental disorders: A meta-analysis",
+   "modality": "cct",
+   "design": "sr_ma",
+   "populations": [
+    "children",
+    "clinical:adhd",
+    "clinical:asd"
+   ],
+   "k": 29,
+   "n": 1535,
+   "comparators": [],
+   "outcomes": [
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "29 studies with cognitive outcomes in 1,535 children with neurodevelopmental disorders (NDDs); digital game-based training significantly enhanced core cognitive abilities for each NDD type and could be delivered remotely; no pooled effect reported"
+    },
+    {
+     "domain": "global_cognition",
+     "transfer": "near",
+     "measure": "narrative_synthesis",
+     "value": null,
+     "ci_low": null,
+     "ci_high": null,
+     "favors": "intervention",
+     "certainty": "very_low",
+     "note": "Task content and game features each made unique, significant contributions to training effects; benefits could be maintained over a period, but authors said more studies are needed on retention"
+    }
+   ],
+   "findings": [
+    "29 studies with cognitive outcomes in 1,535 children with neurodevelopmental disorders (ADHD, dyslexia, dyscalculia and related conditions)",
+    "Digital game-based training significantly enhanced core cognitive abilities of children with each type of NDD and could be delivered remotely",
+    "Task content and game features each made unique, significant contributions to training effects",
+    "Benefits could be maintained over a period, though more studies are needed on retention"
+   ],
+   "limitations": [
+    "Clinical neurodevelopmental-disorder populations only; not healthy-child development",
+    "Retention evidence limited; more studies needed",
+    "Abstract reports no pooled effect sizes, confidence intervals or control types"
+   ],
+   "flags": [
+    "clinical_specific",
+    "domain_specific",
+    "near_transfer_only",
+    "retention_gap"
+   ],
+   "synthesis_role": "context",
+   "product_use": "Context for the no-child-outcome boundary: a meta-analysis of 29 studies in children with neurodevelopmental disorders found near cognitive gains from digital game-based training, but this is clinical NDD training rather than healthy child development and retention evidence is limited, so the app makes no child-development or academic claim."
   }
  ]
 }

@@ -538,3 +538,7 @@ Included evidence records. PMID is the canonical identifier; DOI is shown only w
 ## Major depressive disorder neurofeedback quality evidence (2027-01-02 targeted update)
 
 - Neurofeedback training in major depressive disorder: A systematic review of clinical efficacy, study quality and reporting practices *Neuroscience and Biobehavioral Reviews*. 2021. PMID: [33587957](https://pubmed.ncbi.nlm.nih.gov/33587957/). DOI: [10.1016/j.neubiorev.2021.02.015](https://doi.org/10.1016/j.neubiorev.2021.02.015).
+
+## Digital game-based child training evidence (2027-01-02 targeted update)
+
+- Effectiveness of digital game-based trainings in children with neurodevelopmental disorders: A meta-analysis *Research in Developmental Disabilities*. 2023. PMID: [36603312](https://pubmed.ncbi.nlm.nih.gov/36603312/). DOI: [10.1016/j.ridd.2022.104418](https://doi.org/10.1016/j.ridd.2022.104418).

@@ -29,7 +29,7 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
       <p className="eyebrow">Evidence</p>
       <h1>What each mechanic can and cannot claim</h1>
       <p className="lede">
-        The app is built from a PRISMA-style umbrella review of 239 reviews and trials. Each
+        The app is built from a PRISMA-style umbrella review of 240 reviews and trials. Each
         mechanic carries its own claim boundary; there is no combined “brain training works”
         claim.
       </p>
@@ -598,6 +598,11 @@ export function EvidenceScreen({ onHome }: EvidenceScreenProps) {
               href="https://pubmed.ncbi.nlm.nih.gov/35607814/"
               label="Isolated cognitive stimulation showed no benefit"
               pmid="35607814"
+            />{" "}
+            <CitationLink
+              href="https://pubmed.ncbi.nlm.nih.gov/36603312/"
+              label="Digital game-based training helped NDD children on trained cognitive tasks; retention uncertain"
+              pmid="36603312"
             />
           </li>
         </ul>
