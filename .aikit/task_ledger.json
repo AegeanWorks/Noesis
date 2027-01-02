@@ -1,23 +1,17 @@
 {
   "active_task": {
     "active_phase": 5,
-    "completed_at": 1798846520.37006,
-    "completed_head": "f138b4c0d2d5830ce662d738a9f6ad0aa161cf9d",
-    "completed_tree": "df924179beb6f7cb6420cb860293416b86a899e3",
-    "continuations": [
-      {
-        "agent": "kilo:t3",
-        "at": 1798846306.67567,
-        "from": "opencode:hy4-flash-free"
-      }
-    ],
+    "completed_at": 1798868317.19221,
+    "completed_head": "d9f94f057973a176b19d055893bd23a0e6901135",
+    "completed_tree": "f5da62a8045213df49c3ce82fe2e9d2882cfb582",
+    "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1798853506.67567,
+    "lease_until": 1798875510.33212,
     "owner": "kilo:t3",
-    "started_by": "opencode:hy4-flash-free",
+    "started_by": "kilo:t3",
     "status": "completed",
-    "task_id": "noesis-brain-endurance-boundary",
-    "updated_at": 1798846306.67567,
+    "task_id": "noesis-digital-sham-boundary",
+    "updated_at": 1798868310.33212,
     "workspaces": [
       {
         "name": "noesis",
@@ -26,65 +20,6 @@
     ]
   },
   "checkpoints": [
-    {
-      "agent": "opencode:hy4-flash-free",
-      "checklists": "passed",
-      "description": "[2/2] Phase 4: 224/490 records, 489 tests, gates 7/7, diagnostic accuracy citation verified in Edge, ADR-162",
-      "files_affected": [],
-      "phase": "phase 4",
-      "phase_num": 4,
-      "status": "in_progress",
-      "task_id": "noesis-diagnostic-test-accuracy",
-      "timestamp": 1795520955.7252457,
-      "timestamp_str": "2026-11-24 14:49:15",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "delivery": {
-        "forced": false,
-        "roots": [
-          "."
-        ]
-      },
-      "description": "Task 'noesis-diagnostic-test-accuracy' completed successfully.",
-      "head": "6ddc82bb4f7b7bbab24b4bfb3f2c063b423791c7",
-      "phase": "completed",
-      "phase_num": 5,
-      "status": "completed",
-      "task_id": "noesis-diagnostic-test-accuracy",
-      "timestamp": 1795521686.83888,
-      "timestamp_str": "2026-11-24 15:01:26"
-    },
-    {
-      "agent": "opencode:hy4-flash-free",
-      "description": "[1/2] Plan: add Chen 2025 gamified mHealth review as context and cite it on the Motivation-mode adherence boundary",
-      "files_affected": [],
-      "impact_assessment": {
-        "benefits": "Adds an engagement context record to the Motivation-mode boundary and reduces D7.",
-        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
-        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
-        "why": "A verified 2025 systematic review found gamified mHealth interventions increase physical-activity behavior but with small samples and no long-term follow-up, grounding the app's boundary that motivation mechanics support adherence, not cognitive or durable outcomes."
-      },
-      "phase": "phase 2",
-      "phase_num": 2,
-      "plan_digest": "17926933835c969d8e75fd0127433a8c1258334e0050630ab4bd960ec1fb0396",
-      "status": "in_progress",
-      "task_id": "noesis-gamification-adherence",
-      "timestamp": 1795523395.8151898,
-      "timestamp_str": "2026-11-24 15:29:55",
-      "workspaces": [
-        {
-          "name": "noesis",
-          "path": "projects/noesis"
-        }
-      ]
-    },
     {
       "agent": "opencode:hy4-flash-free",
       "checklists": "passed",
@@ -416,6 +351,67 @@
       "task_id": "noesis-brain-endurance-boundary",
       "timestamp": 1798846520.37006,
       "timestamp_str": "2027-01-02 02:35:20"
+    },
+    {
+      "agent": "kilo:t3",
+      "description": "[1/2] Plan: add Bos 2023 digital sham systematic review as context and cite it on the active-control boundary",
+      "files_affected": [],
+      "head": "d47348a2279eebfdb7f5feeb85a1f664137bd55d",
+      "impact_assessment": {
+        "benefits": "Adds a digital-sham methodology source to the active-control boundary and reduces D7 residuals.",
+        "mitigation": "Verify via efetch, update records/references/counts/version, add citation with tests, run suites and review UI.",
+        "risks": "contract: one context record, one UI citation, count/version updates; dependency: none; concurrency: none; state: counts, references and version must move together",
+        "why": "The active-control boundary needed a verified source on how often digital-therapeutic studies use sham controls and whether those shams are validated; Bos 2023 found only 21.7% of comparative DTx studies in neuroscience used a sham, shams were rarely validated and varied widely."
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "6e1c0a436a8cc7c915f57bc911e2237965e6534bed51d84181019b6f6d5d5b5e",
+      "status": "in_progress",
+      "task_id": "noesis-digital-sham-boundary",
+      "timestamp": 1798867488.60088,
+      "timestamp_str": "2027-01-02 08:24:48",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "checklists": "passed",
+      "description": "[2/2] Phase 4: 231/504 records, 489 tests, gates 7/7, digital-sham citation verified in Edge, ADR-169",
+      "files_affected": [],
+      "head": "d9f94f057973a176b19d055893bd23a0e6901135",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "noesis-digital-sham-boundary",
+      "timestamp": 1798868310.33212,
+      "timestamp_str": "2027-01-02 08:38:30",
+      "workspaces": [
+        {
+          "name": "noesis",
+          "path": "projects/noesis"
+        }
+      ]
+    },
+    {
+      "agent": "kilo:t3",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'noesis-digital-sham-boundary' completed successfully.",
+      "head": "d9f94f057973a176b19d055893bd23a0e6901135",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "noesis-digital-sham-boundary",
+      "timestamp": 1798868317.19221,
+      "timestamp_str": "2027-01-02 08:38:37"
     }
   ],
   "version": 1
